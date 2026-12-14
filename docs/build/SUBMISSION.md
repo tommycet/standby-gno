@@ -1,6 +1,6 @@
 # STANDBY submission copy
 
-Preparation only. No entry has been submitted. The owner approved clean-source MIT publication; exact remote URL/revision and signed-out access remain unverified and require separate verification in the publication record. The final owner-shot video, mainnet authorization and personal form/terms remain owner gates, not fabricated completion.
+Preparation only. No entry has been submitted. The clean-source MIT repository is public and its anonymous clone has passed the documented checks; see the [publication record](../release/PUBLICATION.md). The final owner-shot video, mainnet authorization and personal form/terms remain owner gates.
 
 ## Event contract
 
@@ -29,6 +29,8 @@ STANDBY exchanges when holders receive their principal without changing the sour
 Two authored Gno realms, a responsive exchange and rewards client, a loopback transaction adapter, native custody and consent checks, receipt reconciliation and reproducible evidence verification. The source reward is prefunded fixture data, not market yield. This is a prototype; the three demo accounts share the local adapter's control. The new read-only walkthrough exposes recorded proof without a signer or live API.
 
 ## Recorded deployment
+
+Public MIT source: https://github.com/tommycet/standby-gno
 
 Exchange state:
 https://onyx.testnets.gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby:state

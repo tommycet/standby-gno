@@ -14,8 +14,8 @@
     "remoteVerified": false
   },
   "fileCount": 255,
-  "totalBytes": 44083140,
-  "contentSha256": "941b41b212f37e91f920b94c54bfab53571ca813937fafb789d703dd2a35d2c7",
+  "totalBytes": 44083342,
+  "contentSha256": "f722def63be6ad70055810e07af229c45df447f6066ece6ab0c419fd90b3a44d",
   "allowlist": [
     {
       "path": "README.md"
@@ -495,8 +495,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 24960,
-      "sha256": "b5fb9a7bdff6290302988c0fd6294df9f015f2fcb99cfa8e1251d05cad5a3d28"
+      "bytes": 24871,
+      "sha256": "cb63b69cc690b46fd49e7882aee3b68407fc79a901a928090f680c8c073ac13d"
     },
     {
       "path": "apps/web/App.tsx",
@@ -725,8 +725,8 @@
     },
     {
       "path": "docs/build/SUBMISSION.md",
-      "bytes": 9928,
-      "sha256": "d484c8bd51f7afc3b3ec0e1c4df71e66790460e807a52b7d0152f2f802f10ae7"
+      "bytes": 9942,
+      "sha256": "a1923f04a5ed0b316aec7a2ce37814d1058555b950cf93e4301c36155e20c6b6"
     },
     {
       "path": "docs/build/VERIFICATION.md",
@@ -815,8 +815,8 @@
     },
     {
       "path": "docs/release/PUBLICATION.md",
-      "bytes": 820,
-      "sha256": "60a7ec930fb504c082183165ac13d7966fda21e1a36f4e4ee5a9078ec8b3cc0e"
+      "bytes": 1097,
+      "sha256": "64bc9a2e0ac1bd6685e8e0f687fba4f7a97cf111847ae5aee1449f61e9b9f322"
     },
     {
       "path": "docs/release/README.md",
@@ -1749,5 +1749,5 @@
       "sha256": "c175b10b1b7fc71257a7a9480f29a15ed2c023e00f83bae67b41524d75aac0cb"
     }
   ],
-  "metadataSha256": "b0bd55f46af3f4a07f5a60e553b35c7f51ae6fb533bff7b2815a533062371bd4"
+  "metadataSha256": "a5a91592a0e897326bde31575b04c0d12ef79345aa57be29d8cdfa3bc96147f3"
 }
