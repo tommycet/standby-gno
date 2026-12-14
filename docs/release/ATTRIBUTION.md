@@ -1,6 +1,6 @@
 # Release credits and license gate
 
-STANDBY's application source and documentation use the owner-approved MIT [LICENSE](../../LICENSE). Clean-source publication was approved on December 12, 2026, as recorded in [the publication record](PUBLICATION.md); remote publication/access is not yet verified. This application license does not relicense upstream Gno or other dependencies. Third-party notices below apply to their named works and retain their separate terms and obligations.
+STANDBY's application source and documentation use the owner-approved MIT [LICENSE](../../LICENSE). Clean-source publication was approved on December 12, 2026, and published to the public repository; see [the publication record](PUBLICATION.md) for signed-out access and clone checks. This application license does not relicense upstream Gno or other dependencies. Third-party notices below apply to their named works and retain their separate terms and obligations.
 
 ## Browser and tool dependencies
 
@@ -14,7 +14,7 @@ The browser names local system font fallbacks; no IBM Plex font files are distri
 
 **Built on [Gno.land](https://gno.land/).** The exact compatibility pin is [296f29ac3a70e2110bdc84c0975aa43625b31132](https://github.com/gnolang/gno/tree/296f29ac3a70e2110bdc84c0975aa43625b31132), as selected by [the install script](../../scripts/toolchain.mjs). The saved [Onyx status response](../../research/build/runtime/onyx-status.json) is dated evidence, not a claim about today's live node. Runtime binaries, toolchain checkout, module cache and key homes are not part of this source export.
 
-The pinned upstream [license](https://github.com/gnolang/gno/blob/296f29ac3a70e2110bdc84c0975aa43625b31132/LICENSE.md) has GNO-specific terms and a strong-attribution section. [The verbatim copyright/attribution excerpt](GNO-LICENSE-NOTICE.txt) preserves that text, including its upstream version wording. It is not an MIT dependency. The owner must confirm applicable terms, attribution and any downstream source/notice obligations before publication or hosting; this note is not a legal clearance. Installing a separate runtime does not select the application license.
+The pinned upstream [license](https://github.com/gnolang/gno/blob/296f29ac3a70e2110bdc84c0975aa43625b31132/LICENSE.md) has GNO-specific terms and a strong-attribution section. [The verbatim copyright/attribution excerpt](GNO-LICENSE-NOTICE.txt) preserves that text, including its upstream version wording. It is not an MIT dependency. Applicable terms, attribution and downstream source/notice obligations remain for owner review; this note is not a legal clearance. Installing a separate runtime does not select the application license.
 
 ## Engineering workflow attribution
 

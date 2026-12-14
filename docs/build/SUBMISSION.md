@@ -80,7 +80,7 @@ The owner supplies actual team identities, eligibility and contact answers direc
 - Disclose actual project start/existing-work history. Do not invent human authorship or dates.
 - Complete the entry before the cutoff, retain its confirmation and freeze the submitted revision/artifacts.
 
-Public repository URL/revision/access: see [remote URL/revision/access unverified](../release/PUBLICATION.md); a local export does not establish a remote.
+Public repository URL/revision/access: published and verified from a signed-out clone; see the [publication record](../release/PUBLICATION.md). Freeze the public revision used in the final entry.
 Public video URL: not hosted.
 Submission confirmation: none.
 

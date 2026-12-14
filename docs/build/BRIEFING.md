@@ -42,7 +42,7 @@ Does it support an arbitrary issuer, BUBBLE or market yield? No. This is an auth
 
 Can the public run restart? No. It is completed archived execution; current source dates have passed. Reproduce new writes only in a fresh local deployment. The read-only walkthrough does not sign anything.
 
-What remains before submission? STANDBY's application source and documentation have an owner-approved MIT [LICENSE](../../LICENSE), and clean-source publication was approved on December 12, 2026. Remote publication/access is not yet verified; separate upstream Gno/dependency terms and notices still apply. Owner-shot final video and delivery, reviewer-accessible links, mainnet deployment, eligibility answers and actual entry confirmation remain outstanding. [Publication record](../release/PUBLICATION.md) · [Attribution and upstream notices](../release/ATTRIBUTION.md) · [Recording handoff](../release/OWNER-RECORDING.md).
+What remains before submission? STANDBY's application source and documentation have an owner-approved MIT [LICENSE](../../LICENSE), and clean-source publication was approved on December 12, 2026. The public repository was verified from a signed-out clone; separate upstream Gno/dependency terms and notices still apply. Owner-shot final video and delivery, reviewer-accessible video links, mainnet deployment, eligibility answers and actual entry confirmation remain outstanding. [Publication record](../release/PUBLICATION.md) · [Attribution and upstream notices](../release/ATTRIBUTION.md) · [Recording handoff](../release/OWNER-RECORDING.md).
 
 ## AI disclosure
 

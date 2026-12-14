@@ -14,8 +14,8 @@
     "remoteVerified": false
   },
   "fileCount": 255,
-  "totalBytes": 44083342,
-  "contentSha256": "f722def63be6ad70055810e07af229c45df447f6066ece6ab0c419fd90b3a44d",
+  "totalBytes": 44083768,
+  "contentSha256": "30afadec5a64400463dc2f9a55ae3ac2c2f72141ce2e9ae8e150332fb75a7b9e",
   "allowlist": [
     {
       "path": "README.md"
@@ -630,8 +630,8 @@
     },
     {
       "path": "chain/README.md",
-      "bytes": 9179,
-      "sha256": "252440d2e19672d4a075de2a4df17f2a5a31b2c84ed09e8f350f64ac457b4bcd"
+      "bytes": 9305,
+      "sha256": "9f147bade476889d4817a277926831dddfd258837caadb354e8ba58015075b76"
     },
     {
       "path": "chain/evidence/aggregate-bound-green.txt",
@@ -710,8 +710,8 @@
     },
     {
       "path": "docs/build/BRIEFING.md",
-      "bytes": 5262,
-      "sha256": "54eecd4af4c67d9aea29bec050d183daaebedce84a51114918f23a55151eab4c"
+      "bytes": 5281,
+      "sha256": "13f45089f6ca655c1f7368a0d6455bc5708d90f11af344a53797836555f0f849"
     },
     {
       "path": "docs/build/CONTRACT.md",
@@ -725,8 +725,8 @@
     },
     {
       "path": "docs/build/SUBMISSION.md",
-      "bytes": 9942,
-      "sha256": "a1923f04a5ed0b316aec7a2ce37814d1058555b950cf93e4301c36155e20c6b6"
+      "bytes": 9983,
+      "sha256": "8bbacf64056bd843565fc06c1217e49d8ab3689f8bd67d7f36702543039d253c"
     },
     {
       "path": "docs/build/VERIFICATION.md",
@@ -765,8 +765,8 @@
     },
     {
       "path": "docs/release/ATTRIBUTION.md",
-      "bytes": 5866,
-      "sha256": "aa7a91c7217d4052e6c697c599c8119ee0d565b40534b0fe6f6a3a5dfb1e225f"
+      "bytes": 5854,
+      "sha256": "4a96f23e17c7a0f85a3d58180d8dfeb9379ad8eb2515f2b87a75ff4f936191bd"
     },
     {
       "path": "docs/release/DESIGN.md",
@@ -780,8 +780,8 @@
     },
     {
       "path": "docs/release/EVENT.md",
-      "bytes": 4453,
-      "sha256": "28f1bf60473553be113c5b96fe8583f661e249273e7c3b3b63acc95eba4b6cac"
+      "bytes": 4509,
+      "sha256": "da4f6b04224e66bd12bf489c242b406c97aa1c180115f62b3392e97b5fc4c551"
     },
     {
       "path": "docs/release/EVIDENCE-VALIDATION.md",
@@ -815,8 +815,8 @@
     },
     {
       "path": "docs/release/PUBLICATION.md",
-      "bytes": 1097,
-      "sha256": "64bc9a2e0ac1bd6685e8e0f687fba4f7a97cf111847ae5aee1449f61e9b9f322"
+      "bytes": 1293,
+      "sha256": "088d47b552ac3753e455ba8d12463969f2e0516664adda40803ed10e7b723c8c"
     },
     {
       "path": "docs/release/README.md",
@@ -1749,5 +1749,5 @@
       "sha256": "c175b10b1b7fc71257a7a9480f29a15ed2c023e00f83bae67b41524d75aac0cb"
     }
   ],
-  "metadataSha256": "a5a91592a0e897326bde31575b04c0d12ef79345aa57be29d8cdfa3bc96147f3"
+  "metadataSha256": "1b9b6c7fc1fe3376cddb576f3515caa7a25aaf5f544ebb20ac2e37d60e3c57de"
 }

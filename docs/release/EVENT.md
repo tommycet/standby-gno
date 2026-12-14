@@ -23,7 +23,7 @@ The December 14 status also says packages parked on mainnet since December 12 wo
 
 No mainnet deployment is recorded. The user's stated sequence is testnet submission and screening first, then mainnet only after GNOT reaches the testnet deployer wallet. Testnet-only operation remains the currently authorized scope; no mainnet signer, budget, permanent path choice, or broadcast has been approved. Mainnet is a hard entry gate, with a permanent realm path and storage deposit plus gas.
 
-The owner approved an MIT-licensed clean source publication. A local approved export still is not a verified public URL/revision. The owner-shot approved/hosted final video, personal eligibility/current form/terms, mainnet authorization/deployment and actual submission remain separate gates. Whether this build received the first GNOT support batch is also unverified. The current [submission checklist](../build/SUBMISSION.md) states actual publication status; no entry confirmation or screening result is claimed.
+The owner approved an MIT-licensed clean source publication, and the public repository was verified from a signed-out clone on December 14; see the [publication record](PUBLICATION.md). The owner-shot approved/hosted final video, personal eligibility/current form/terms, mainnet authorization/deployment and actual submission remain separate gates. Whether this build received the first GNOT support batch is also unverified. The current [submission checklist](../build/SUBMISSION.md) states actual publication status; no entry confirmation or screening result is claimed.
 
 ## Sources
 
