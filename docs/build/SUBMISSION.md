@@ -1,6 +1,6 @@
 # STANDBY submission copy
 
-Preparation only. No entry has been submitted. The clean-source MIT repository is public and its anonymous clone has passed the documented checks; see the [publication record](../release/PUBLICATION.md). The final owner-shot video, mainnet authorization and personal form/terms remain owner gates.
+Preparation only. No entry has been submitted. The clean-source MIT repository is public and its anonymous clone has passed the documented checks; see the [publication record](../release/PUBLICATION.md). The owner-shot video and authenticated personal form/terms remain owner gates. The owner conditionally authorized mainnet deployment after the same testnet deployer receives GNOT on `gnoland-1`; no deployment is recorded and the latest `gnoland-1` balance check was empty.
 
 ## Event contract
 
@@ -8,8 +8,8 @@ Official event: https://dorahacks.io/hackathon/gnome-tavern/detail
 Current official detail and Terms sections 1–14 read: December 14, 2026 at 00:26 UTC. The explicit mainnet update is dated December 11. Submission closes December 18, 2026 at 01:00 UTC. Recheck the event and owner-visible form before submission.
 Rubric: technical quality 40%, user appeal 20%, creativity 20%, docs/demo 20%.
 Required: working Gno testnet at submission AND working mainnet by December 18 at 01:00 UTC; mainnet link and realm path at the top of BUIDL Details; genuine realm/package, public source repository, README, demo video and short description.
-Second/final GNOT-support screening cutoff: December 16 at 01:00 UTC; distribution by 13:00 UTC. Screening/support is not an award. First-batch receipt status for this build is unverified. The December 11 notice described an improved-build/new-entry route, while the later December 14 @_gnoland status says builds without GNOT were not selected for the next review and will not be prize-eligible. Check the current authenticated BUIDL status or confirm with the organizer before assuming the new entry can qualify for prizes. The same December 14 status says new mainnet packages that pass GPAS will publish automatically from December 15; that is a package check and does not imply contest screening or GNOT allocation.
-Mainnet deployment: not performed. Testnet-only operation is currently authorized; no mainnet signer/budget is approved.
+Second/final GNOT-support screening cutoff: December 16 at 01:00 UTC; distribution by 13:00 UTC. Screening/support is not an award. The December 11 event page describes a second batch for builds passing GPAS and initial screening by the cutoff and permits an improved build as a new entry. The later December 14 @_gnoland status says builds that did not receive GNOT were not selected for the next review and will not be prize-eligible. These notices leave the improved/new-entry route's prize eligibility unclear. This build's authenticated screening/support status is unverified; confirm it in the owner's BUIDL account or with the organizer before assuming prize eligibility. The December 14 status also says new mainnet packages passing GPAS will publish automatically from December 15; that is a package check, not contest screening or GNOT allocation.
+Mainnet deployment: not performed. The owner conditionally authorized it after the same testnet deployer receives GNOT on `gnoland-1`. At 2026-12-14 19:09:59 UTC the read-only `gnoland-1` RPC returned an empty balance response for that address, so the funding condition is not met. No mainnet costs have been simulated; the exact source and exchange packages must be simulated before any broadcast.
 No official video time cap was verified. Review the current custom form in the owner's authenticated session; historical questions are not a current form schema.
 
 ## Project name
@@ -48,7 +48,7 @@ Encrypted testnet wallet recovery material is stored outside this repository; no
 
 Testnet deployer/operator address: `g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x`. This is the public address associated with both fresh realm paths and the wallet to check for any GNOT support. The encrypted private-key recovery remains outside the source repository.
 
-No mainnet deployment is recorded, and mainnet signer/spend authorization has not been granted. The user’s stated sequence is to submit this testnet build for screening on December 15, then deploy to mainnet only after the testnet deployer wallet receives GNOT. Mainnet is required by December 18 at 01:00 UTC; its link and realm path must appear at the top of BUIDL Details. Path selection is permanent, and deployment adds a storage deposit to gas.
+No mainnet deployment is recorded. The owner’s sequence is to submit this testnet build on December 15, then deploy to mainnet only after the same testnet deployer wallet receives GNOT on `gnoland-1`. The 19:09:59 UTC read-only RPC returned an empty balance response; no mainnet funding is shown. Before broadcasting, simulate both exact packages, record gas and storage costs, and confirm the total is covered by the wallet balance. Mainnet is required by December 18 at 01:00 UTC; its link and realm path must appear at the top of BUIDL Details. Path selection is permanent, and deployment adds a storage deposit to gas.
 
 ## Demonstration and evidence
 
@@ -71,7 +71,7 @@ The owner supplies actual team identities, eligibility and contact answers direc
 ## Owner-only release checklist
 
 - MIT clean-source publication: owner-approved, published and verified from a signed-out clone; see the [publication record](../release/PUBLICATION.md). Record and approve the owner-shot final video.
-- Mainnet: obtain explicit signer and spending/storage-lock authorization, deploy and verify the current build, then add its link/path at the top of BUIDL Details. This remains unmet under the current testnet-only scope.
+- Mainnet: after the same testnet deployer receives GNOT on `gnoland-1`, simulate both packages, confirm the total gas/storage cost is covered, deploy and verify the current build, then add its link/path at the top of BUIDL Details. The funding condition is currently unmet.
 - Host the owner-approved final video and, if desired, the read-only judge build. Verify exact URLs signed out and on a phone. Do not expose the loopback signer.
 - Recheck official rules, current owner-visible fields and latest event notices.
 - Confirm age, residence/jurisdiction, affiliation eligibility, contact and KYC availability. Supply a payout address only if wanted/required; never infer it from demo keys.
@@ -82,6 +82,6 @@ Public repository URL/revision/access: published and verified from a signed-out 
 Public video URL: not hosted.
 Submission confirmation: none.
 
-The remaining video, mainnet, personal-attestation and entry gates still require owner action. More local features cannot substitute for them.
+The owner still needs to approve/host the final video, complete authenticated personal/team fields, submit the BUIDL entry and retain its receipt. Mainnet deployment is conditionally authorized and waits for GNOT to reach the same deployer on `gnoland-1`; the current `gnoland-1` balance is empty. More local features cannot substitute for these gates.
 
 Official requirements and personal-attestation boundaries: [dated release summary](../release/EVENT.md) and the linked official event. Recheck the owner-visible form and notices before submitting.

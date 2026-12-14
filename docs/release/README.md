@@ -61,7 +61,7 @@ Excluded: private runtime state and all key homes, installed dependencies/toolch
 - MIT application license and clean-source publication were explicitly approved by the owner, not inferred from dependency licenses. Include LICENSE and retain third-party notices.
 - Verify runtime license/attribution obligations and the exact publication contents.
 - Confirm actual source URL/revision/access in the publication record. Final owner-shot video approval/hosting remains separate.
-- Mainnet signer/budget/deployment remain unapproved and unmet in the current testnet-only scope.
+- Mainnet deployment is conditionally authorized after the same testnet deployer receives GNOT on `gnoland-1`; that funding condition is currently unmet. Simulate the exact packages and confirm gas/storage costs fit the received balance before broadcasting.
 - Review required source/deployment/video links logged out, then complete the event form, terms and final submission.
 
 No exporter command performs or independently authorizes a remote write, mainnet transaction or submission. Private preparation and an existing testnet realm do not mean a public source repository, hosted video or hackathon entry exists.
