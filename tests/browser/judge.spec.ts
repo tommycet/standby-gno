@@ -8,6 +8,7 @@ test('recorded judge path is API-free and reveals real principal then original r
   await page.goto('/judge');
   await expect(page.getByRole('heading', { name: 'Change who waits. Keep the promise.' })).toBeVisible({ timeout: 3000 });
   await expect(page.getByText('Recorded Onyx testnet', { exact: true })).toBeVisible();
+  await expect(page.locator('.j-public')).toHaveAttribute('href', 'https://onyx.testnets.gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby:state');
   await expect(page.getByTestId('judge-ready')).toBeVisible();
   await page.getByRole('button', { name: 'See the recorded exchange' }).click();
   await expect(page.getByTestId('judge-stage')).toContainText('65 earlier');
@@ -22,6 +23,14 @@ test('recorded judge path is API-free and reveals real principal then original r
   await page.getByRole('button', { name: 'Next: original reward' }).click();
   await expect(page.getByTestId('judge-stage')).toContainText('1695976');
   await expect(page.getByTestId('judge-stage')).toContainText('A principal holder collected the source first');
+  await page.getByText('Inspect the recorded evidence and trust boundary', { exact: true }).click();
+  const realmLinks = page.locator('.j-links a[target="_blank"]');
+  await expect(realmLinks).toHaveCount(4);
+  await expect(realmLinks.nth(0)).toHaveAttribute('href', 'https://onyx.testnets.gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby:state');
+  await expect(realmLinks.nth(1)).toHaveAttribute('href', 'https://onyx.testnets.gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby_source:state');
+  await expect(realmLinks.nth(2)).toHaveAttribute('href', 'https://onyx.testnets.gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby:state');
+  await expect(realmLinks.nth(3)).toHaveAttribute('href', 'https://onyx.testnets.gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source:state');
+  await expect(page.getByText('December 7 links identify the recorded deployment.', { exact: false })).toBeVisible();
   expect(apiCalls).toBe(0);
   expect(errors).toEqual([]);
 });

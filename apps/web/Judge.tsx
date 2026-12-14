@@ -5,7 +5,8 @@ import './judge.css';
 import ReleaseRails from './ReleaseRails';
 import GnoAttribution from './GnoAttribution';
 import { deriveRecordedCosts } from './judge-costs';
-const ROOT = 'https://onyx.testnets.gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/';
+const ARCHIVE_ROOT = 'https://onyx.testnets.gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/';
+const FRESH_ROOT = 'https://onyx.testnets.gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/';
 const stages = ['The bargain', 'Rights exchanged', 'Exact consent', 'Principal paid', 'Original reward'];
 const next = ['See the recorded exchange', 'Next: exact consent', 'Next: principal paid', 'Next: original reward'];
 function time(raw: string) { return new Date(Number(raw) * 1000).toISOString().replace('T', ' ').replace('.000Z', ' UTC'); }
@@ -54,7 +55,7 @@ export default function Judge() {
     <header className="j-top">
       <a href="/judge" className="j-brand" aria-label="STANDBY recorded walkthrough"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 5h22v7H12v8h15v7H5v-7h15v-8H5z" fill="currentColor" /></svg><span>STANDBY</span></a>
       <span className="j-mode">Recorded Onyx testnet</span>
-      <a className="j-public" href={`${ROOT}standby:state`} target="_blank" rel="noreferrer">Current public realm <span aria-hidden="true">↗</span></a>
+      <a className="j-public" href={`${FRESH_ROOT}standby:state`} target="_blank" rel="noreferrer">Fresh exchange state · Dec 14 <span aria-hidden="true">↗</span></a>
     </header>
     <main id="judge-main" tabIndex={-1}>
       <div className="j-intro">
@@ -128,6 +129,6 @@ export default function Judge() {
       <p>Excluded: the two recorded deployment fees are outside this receipt table. Costs of account creation, external wallet funding and unrecorded sponsorship are unknown; all-cost profit remains unknown. Common-control team signers do not establish independent willingness, demand or a positive return.</p>
     </section>
   </details>
-  <details className="j-proof"><summary>Inspect the recorded evidence and trust boundary</summary><p>Both exact raw JSON files match source-pinned SHA-256 values before parsing. That binds this story to the retained publisher archive; it is not a fresh RPC read, independent consensus proof or third-party audit. The source includes a separate financial consistency verifier and archived transaction-byte/result matching.</p><div className="j-links"><a href="/evidence/flow-evidence-onyx.json" download>Download complete recorded flow</a><a href="/evidence/verification.json" download>Download archived block verification</a><a href={`${ROOT}standby:state`} target="_blank" rel="noreferrer">Current exchange state ↗</a><a href={`${ROOT}standby_source:state`} target="_blank" rel="noreferrer">Current source state ↗</a></div><p>Current public pages are separate observations and may be unavailable or lagging. The walkthrough remains an archive.</p><pre tabIndex={0}>{JSON.stringify(f,null,2)}</pre></details></div>}
+  <details className="j-proof"><summary>Inspect the recorded evidence and trust boundary</summary><p>Both exact raw JSON files match source-pinned SHA-256 values before parsing. That binds this story to the retained publisher archive; it is not a fresh RPC read, independent consensus proof or third-party audit. The source includes a separate financial consistency verifier and archived transaction-byte/result matching.</p><div className="j-links"><a href="/evidence/flow-evidence-onyx.json" download>Download complete recorded flow</a><a href="/evidence/verification.json" download>Download archived block verification</a><a href={`${ARCHIVE_ROOT}standby:state`} target="_blank" rel="noreferrer">Dec 7 archive exchange state</a><a href={`${ARCHIVE_ROOT}standby_source:state`} target="_blank" rel="noreferrer">Dec 7 archive source state</a><a href={`${FRESH_ROOT}standby:state`} target="_blank" rel="noreferrer">Dec 14 fresh exchange state</a><a href={`${FRESH_ROOT}standby_source:state`} target="_blank" rel="noreferrer">Dec 14 fresh source state</a></div><p>December 7 links identify the recorded deployment. December 14 links open the fresh deployment as separate live observations; public pages may be unavailable or lagging. The walkthrough remains the December 7 archive.</p><pre tabIndex={0}>{JSON.stringify(f,null,2)}</pre></details></div>}
   <section className="j-limits"><h2>What this does—and does not—show.</h2><p>Native Gno realms compose source custody, exact consent, principal rights and original rewards. Principal/yield separation and multi-party matching have prior art. This is an executed composition, not a worldwide-first financial primitive.</p><p>No external demand, independent adoption, BUBBLE integration, production wallet or net-profit claim. Live local reproduction is a separate development mode with explicit demo signers.</p></section></main><footer className="j-footer"><span>STANDBY · source-backed release rights · recorded evidence, not live execution</span><GnoAttribution /></footer></div>;
 }

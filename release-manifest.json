@@ -14,8 +14,8 @@
     "remoteVerified": false
   },
   "fileCount": 255,
-  "totalBytes": 44083768,
-  "contentSha256": "30afadec5a64400463dc2f9a55ae3ac2c2f72141ce2e9ae8e150332fb75a7b9e",
+  "totalBytes": 44088859,
+  "contentSha256": "5f3bb59f4cd8b08aea123208cd973d78f6b24d7032e201ccd113a02640a9c0ef",
   "allowlist": [
     {
       "path": "README.md"
@@ -475,13 +475,13 @@
   "files": [
     {
       "path": "CLAIMS.md",
-      "bytes": 5056,
-      "sha256": "278dd6bc1c5abb280685d4ed9f2978e828410bd7745219db74d4a0e42d1aaf7f"
+      "bytes": 5129,
+      "sha256": "eedac608b1dd0d8497ec40eade6da848c12c30dbfd6c99bfaba475fc9a2a9d10"
     },
     {
       "path": "FACTS.md",
-      "bytes": 3592,
-      "sha256": "54cd38f9d3adce62ae222400107a9fdf5561dce1056de9af9f361ca659d58890"
+      "bytes": 3682,
+      "sha256": "fd800dbc33c217fa5f1bf40f6cb1ab0add1a7ce8c3e63482f372b590003448a7"
     },
     {
       "path": "LICENSE",
@@ -510,8 +510,8 @@
     },
     {
       "path": "apps/web/Judge.tsx",
-      "bytes": 20866,
-      "sha256": "40250abb2e7acbdc1d84c6816dfd8192c067f727748e42efd1cb3af51023b399"
+      "bytes": 21318,
+      "sha256": "979d2d2c70b9c01cb31086c77884275bd5186ab7bb165234723709fe0bd9708c"
     },
     {
       "path": "apps/web/ReleaseRails.tsx",
@@ -595,13 +595,13 @@
     },
     {
       "path": "apps/web/public/judge-priced-mobile.png",
-      "bytes": 78744,
-      "sha256": "cbd1c3ca02356bc47636daa129f41fbeea2bf7c965e52295694c4839fcd514a1"
+      "bytes": 83344,
+      "sha256": "a095862d125a3c8e54f30d95882bae4d8b1cd0a0494915e3642add4398a8947a"
     },
     {
       "path": "apps/web/public/judge-priced-overview.png",
-      "bytes": 158501,
-      "sha256": "5011882097dd8723e684c674722c165a60d631366a95382ad5764a309c2c8f28"
+      "bytes": 157113,
+      "sha256": "8a85c5162c1646dada1ab6fae0261a66a8ecf939c3720e44bc9b4cddc990de8f"
     },
     {
       "path": "apps/web/public/judge-reward-phone.png",
@@ -725,13 +725,13 @@
     },
     {
       "path": "docs/build/SUBMISSION.md",
-      "bytes": 9983,
-      "sha256": "8bbacf64056bd843565fc06c1217e49d8ab3689f8bd67d7f36702543039d253c"
+      "bytes": 9870,
+      "sha256": "f33f7c38351470732b28f3023b76257d0a09d11ab9f32999a2225ad3c7452ca0"
     },
     {
       "path": "docs/build/VERIFICATION.md",
-      "bytes": 18962,
-      "sha256": "c4f9fb4bfbc0c9bd7f0fe461bda129ec3f43bd5870b7cc7b31fafb01f846d253"
+      "bytes": 19069,
+      "sha256": "e78ffa576358eafd10a48e751e008352f12e2b37ac3c7216ac4c2b5a2af4b128"
     },
     {
       "path": "docs/build/VIDEO-CLARITY.md",
@@ -1530,8 +1530,8 @@
     },
     {
       "path": "tests/browser/judge.spec.ts",
-      "bytes": 4104,
-      "sha256": "b2b37845edacfafbcb666ae33da1818628d1f0d40ddb8f779098de2a81fd341b"
+      "bytes": 5204,
+      "sha256": "52536a602e267222f7e877ef150e1dff1b82ed0806f69e20bd19350e97409aae"
     },
     {
       "path": "tests/browser/live-health.spec.ts",
@@ -1630,8 +1630,8 @@
     },
     {
       "path": "tests/license-prose.test.ts",
-      "bytes": 1596,
-      "sha256": "a8a4277e82a272acfd49aad873f6ef6a761337e3720d884f2502b1cc9b57b0bb"
+      "bytes": 1766,
+      "sha256": "0aee9ddcd2af1540ab8210c83c7b6b2b2171d51763f477398b9fc632f1352853"
     },
     {
       "path": "tests/native-cost.test.ts",
@@ -1749,5 +1749,5 @@
       "sha256": "c175b10b1b7fc71257a7a9480f29a15ed2c023e00f83bae67b41524d75aac0cb"
     }
   ],
-  "metadataSha256": "1b9b6c7fc1fe3376cddb576f3515caa7a25aaf5f544ebb20ac2e37d60e3c57de"
+  "metadataSha256": "fba58f4048171aae6b5315d30dadd76e581b54af715f01636682c3db095fb663"
 }

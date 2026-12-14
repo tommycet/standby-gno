@@ -70,10 +70,8 @@ The owner supplies actual team identities, eligibility and contact answers direc
 
 ## Owner-only release checklist
 
-- MIT clean-source publication: owner-approved. Verify the actual public URL/revision and fresh clone in the [publication record](../release/PUBLICATION.md). Record and approve the owner-shot final video.
+- MIT clean-source publication: owner-approved, published and verified from a signed-out clone; see the [publication record](../release/PUBLICATION.md). Record and approve the owner-shot final video.
 - Mainnet: obtain explicit signer and spending/storage-lock authorization, deploy and verify the current build, then add its link/path at the top of BUIDL Details. This remains unmet under the current testnet-only scope.
-- Publish only the reviewed clean export, not the whole workspace or its history.
-- Record the actual public repository URL and published revision.
 - Host the owner-approved final video and, if desired, the read-only judge build. Verify exact URLs signed out and on a phone. Do not expose the loopback signer.
 - Recheck official rules, current owner-visible fields and latest event notices.
 - Confirm age, residence/jurisdiction, affiliation eligibility, contact and KYC availability. Supply a payout address only if wanted/required; never infer it from demo keys.
@@ -84,6 +82,6 @@ Public repository URL/revision/access: published and verified from a signed-out 
 Public video URL: not hosted.
 Submission confirmation: none.
 
-These are hard remaining publication/submission gates. More local features cannot substitute for them.
+The remaining video, mainnet, personal-attestation and entry gates still require owner action. More local features cannot substitute for them.
 
 Official requirements and personal-attestation boundaries: [dated release summary](../release/EVENT.md) and the linked official event. Recheck the owner-visible form and notices before submitting.

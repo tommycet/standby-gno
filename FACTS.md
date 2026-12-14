@@ -44,7 +44,7 @@ Verified cutoff: December 18, 2026 at 01:00 UTC.
 Verified weights: technical quality 40%, user appeal 20%, creativity 20%, documentation/demo 20%.
 Required: working Gno testnet at submission AND working mainnet by December 18 at 01:00 UTC, genuine realm/package, public repository, README, video and short description. Mainnet link and realm path go at the top of BUIDL Details.
 Final support screening: December 16 at 01:00 UTC; GNOT distribution by 13:00 UTC.
-Mainnet is not deployed or authorized in this testnet-only scope. MIT clean-source publication is owner-approved; remote identity/access must be verified separately.
+Mainnet is not deployed or authorized in this testnet-only scope. MIT clean-source publication is owner-approved and the public repository was verified from a signed-out clone on December 14. The final video is not hosted and no entry confirmation exists.
 Dated verification and official links: docs/release/EVENT.md.
 No named judge roster, required video time cap or award probability is established.
 

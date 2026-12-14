@@ -23,7 +23,7 @@ This ledger distinguishes archived measurement, implemented behavior and unvalid
 | Production walkthrough makes no live API or signing calls | IMPLEMENTED | tests/browser/judge.spec.ts and judge-states.spec.ts | Read-only static build; the separate loopback dev client still signs |
 | Official deadline and rubric | SOURCED | docs/release/EVENT.md and its official event links | Recheck notices and authenticated form before submitting |
 | Users will trade waiting time voluntarily | HYPOTHESIS | No independent behavior measured | Not demand, adoption or favorable pricing |
-| Source, film and entry are public and submitted | NOT ESTABLISHED | No repository remote, hosted film URL or entry confirmation | Hard remaining owner-controlled gates |
+| Source is public; film and hackathon entry are not submitted | PARTLY VERIFIED | Public repository access checked from a signed-out clone; no hosted film URL or entry confirmation | Public source does not establish final media or submission |
 
 ## Tolerances and independent checks
 
