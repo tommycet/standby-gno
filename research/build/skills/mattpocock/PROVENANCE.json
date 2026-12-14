@@ -1,0 +1,92 @@
+{
+  "repository": "https://github.com/mattpocock/skills",
+  "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+  "retrieved_at": "2026-12-07",
+  "method": "GitHub public API and raw HTTPS; web tool returned HTTP 400 before source retrieval",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/LICENSE",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/LICENSE",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "bytes": 1068
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/README.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/README.md",
+      "sha256": "345041d56cf1411b6b3ca1cc54014d26c563890f817f4cb9e2cb193dcd771a3e",
+      "bytes": 16461
+    },
+    {
+      "path": "skills/engineering/tdd/SKILL.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/SKILL.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/SKILL.md",
+      "sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+      "bytes": 3629
+    },
+    {
+      "path": "skills/engineering/tdd/mocking.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/mocking.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/mocking.md",
+      "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+      "bytes": 1481
+    },
+    {
+      "path": "skills/engineering/tdd/tests.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/tests.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/tests.md",
+      "sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a",
+      "bytes": 2214
+    },
+    {
+      "path": "skills/engineering/codebase-design/SKILL.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/codebase-design/SKILL.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/codebase-design/SKILL.md",
+      "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+      "bytes": 6446
+    },
+    {
+      "path": "skills/engineering/codebase-design/DEEPENING.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/codebase-design/DEEPENING.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/codebase-design/DEEPENING.md",
+      "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+      "bytes": 2553
+    },
+    {
+      "path": "skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
+      "sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
+      "bytes": 2699
+    },
+    {
+      "path": "skills/engineering/code-review/SKILL.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/code-review/SKILL.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/code-review/SKILL.md",
+      "sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
+      "bytes": 6706
+    },
+    {
+      "path": "docs/engineering/tdd.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/docs/engineering/tdd.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/docs/engineering/tdd.md",
+      "sha256": "63bc8fe89693efa68ca0859398155c761f031af1fdbc4419d498b78d9cc2cdc9",
+      "bytes": 10363
+    },
+    {
+      "path": "docs/engineering/codebase-design.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/docs/engineering/codebase-design.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/docs/engineering/codebase-design.md",
+      "sha256": "06ae3f8d86a89d0a6cf98d36c36605564c6e219aebe5214aa37b476337573f3d",
+      "bytes": 12196
+    },
+    {
+      "path": "docs/engineering/code-review.md",
+      "url": "https://raw.githubusercontent.com/mattpocock/skills/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/docs/engineering/code-review.md",
+      "github_url": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/docs/engineering/code-review.md",
+      "sha256": "13ab8b21773fb141dd4ff8e6ee7ccb65e3c2c8ced31abae20c07279c39ebe2dd",
+      "bytes": 11163
+    }
+  ]
+}

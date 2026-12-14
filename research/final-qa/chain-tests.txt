@@ -1,0 +1,8 @@
+=== RUN   TestRewardPoolAcceptsRealFunding
+--- PASS: TestRewardPoolAcceptsRealFunding (0.09s)
+--- GAS:  8850306
+ok      ./standby_source 	6.71s
+=== RUN   TestCompleteExchangePaysMaraAndRetainsAliceReward
+--- PASS: TestCompleteExchangePaysMaraAndRetainsAliceReward (0.33s)
+--- GAS:  259069761
+ok      ./standby 	7.00s

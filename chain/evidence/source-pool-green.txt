@@ -1,0 +1,4 @@
+=== RUN   TestRewardPoolAcceptsRealFunding
+--- PASS: TestRewardPoolAcceptsRealFunding (0.00s)
+--- GAS:  2763542
+ok      . 	2.02s

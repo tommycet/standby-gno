@@ -1,0 +1,5 @@
+--- GAS:  465940
+=== RUN   TestCompleteExchangePaysMaraAndRetainsAliceReward
+--- PASS: TestCompleteExchangePaysMaraAndRetainsAliceReward (0.08s)
+--- GAS:  98766143
+ok      . 	2.20s

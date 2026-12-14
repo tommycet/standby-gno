@@ -1,0 +1,49 @@
+{
+  "name": "standby",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/prepare-judge.mjs && node scripts/dev.mjs",
+    "dev:web": "vite --host 127.0.0.1",
+    "dev:api": "node server/index.ts",
+    "build": "node scripts/prepare-judge.mjs && tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.ts apps/web/*.test.ts",
+    "test:port": "node --test tests/native/*.test.ts",
+    "test:chain": "node scripts/test-chain.mjs && npm run test:port",
+    "test:e2e": "node scripts/test-e2e.mjs",
+    "test:e2e:production": "node scripts/test-e2e.mjs production",
+    "test:e2e:ui:outcome": "node scripts/test-e2e.mjs ui:outcome",
+    "test:e2e:local:revoke": "node scripts/test-e2e.mjs local:revoke",
+    "test:e2e:local:flow": "node scripts/test-e2e.mjs local:flow",
+    "test:e2e:public:recovery": "node scripts/test-e2e.mjs public:recovery",
+    "toolchain:install": "node scripts/toolchain.mjs",
+    "chain:start": "node scripts/chain.mjs start",
+    "chain:stop": "node scripts/chain.mjs stop",
+    "onyx:prepare": "STANDBY_NETWORK=onyx node scripts/onyx.mjs prepare",
+    "onyx:fund": "STANDBY_NETWORK=onyx node scripts/onyx.mjs fund",
+    "onyx:deploy": "STANDBY_NETWORK=onyx node scripts/onyx.mjs deploy",
+    "dev:onyx": "STANDBY_NETWORK=onyx node scripts/dev.mjs",
+    "verify:evidence": "node scripts/verify-evidence.mjs --self-test research/final-qa/flow-evidence.json research/final-qa/flow-evidence-onyx.json",
+    "receipt:reconcile": "node --input-type=module -e \"import {reconcileReceipts} from './server/chain.ts'; console.log(JSON.stringify(await reconcileReceipts(),null,2))\""
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  },
+  "license": "MIT"
+}

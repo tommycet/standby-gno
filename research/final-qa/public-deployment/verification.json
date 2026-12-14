@@ -1,0 +1,569 @@
+{
+  "verifiedAt": "2026-12-07T19:44:28.991365+00:00",
+  "rpc": "https://rpc.onyx.testnets.gno.land:443",
+  "chainId": "onyx-1",
+  "method": "Read-only archival node responses. Match SHA-256 of raw signed transaction bytes, exact block result index, committed error status, and native bank transfer events to captured receipts. No signing or broadcasts. RPC evidence is not an independent consensus/light-client proof.",
+  "transactions": [
+    {
+      "hash": "L4b2L3ahiqFWnpk7bzAGGiGIWNOBGo9uvcX+HMTUvU4=",
+      "height": "1695884",
+      "index": 0,
+      "operation": "deploy-standby_source",
+      "ok": true,
+      "blockTime": "2026-12-07T19:26:20.511555481Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "Zw0uawit4FR1iwE2WrQmbCwFukhrJ6UA8xgn4q+7EZE=",
+      "height": "1695891",
+      "index": 0,
+      "operation": "deploy-standby",
+      "ok": true,
+      "blockTime": "2026-12-07T19:26:43.824959555Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "N83VNJ1JgfhIpMYbBeA8lz137ZLlWNyFEMyuJYfmfTM=",
+      "height": "1695908",
+      "index": 0,
+      "operation": "fund-source-rewards",
+      "ok": true,
+      "blockTime": "2026-12-07T19:27:59.700792939Z",
+      "nativeTransfers": [
+        {
+          "from": "g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4",
+          "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "amount": "20000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "lLuubSUYfJ49+i2lYtPpx/LE79AzVEaRKcYZTYk9WVY=",
+      "height": "1695909",
+      "index": 1,
+      "operation": "originate-main",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:03.334334858Z",
+      "nativeTransfers": [
+        {
+          "from": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "100000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "amount": "100000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "Q/QwdJftt5HLvpCFjj6IPA2fK87ITAfgns4g3j4moj0=",
+      "height": "1695910",
+      "index": 0,
+      "operation": "originate-main",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:06.596250211Z",
+      "nativeTransfers": [
+        {
+          "from": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "40000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "amount": "40000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "rClYGq586tQT7fBCQbxrprc+U0qkjsWRTwdRKyY88Pw=",
+      "height": "1695911",
+      "index": 0,
+      "operation": "originate-main",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:09.979514473Z",
+      "nativeTransfers": [
+        {
+          "from": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "30000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "amount": "30000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "NM8xGon9zkCrIuduLZVkkAT2dUd9qeEK0Qfrgf/CMzc=",
+      "height": "1695912",
+      "index": 0,
+      "operation": "propose-main",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:13.279109849Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "xHMomJztqA0NhHJXnjU+3nmJaAd5W6hggiCSMWygbAg=",
+      "height": "1695913",
+      "index": 0,
+      "operation": "originate-proof",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:16.726971453Z",
+      "nativeTransfers": [
+        {
+          "from": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "100000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "amount": "100000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "w8kYhc4SRkvBAbCuBcP20g4ErkitfOGJSUgXejr7Yk8=",
+      "height": "1695914",
+      "index": 0,
+      "operation": "originate-proof",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:20.206002957Z",
+      "nativeTransfers": [
+        {
+          "from": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "40000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "amount": "40000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "L+DNDd7pBDeftIswui7licKf8PqtTghtIA+N4JDv8Lk=",
+      "height": "1695915",
+      "index": 0,
+      "operation": "originate-proof",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:23.504067381Z",
+      "nativeTransfers": [
+        {
+          "from": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "30000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "amount": "30000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "8U+L6EN1CyH+7UmS31R0o39m6ALoO3srbpdYhtRwbRw=",
+      "height": "1695916",
+      "index": 0,
+      "operation": "propose-proof",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:26.969753263Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "8hcZxu6I30PwDdGYDkAoFGQGN09ovOPGEGXEfyG4nPY=",
+      "height": "1695917",
+      "index": 0,
+      "operation": "authorize-main-mara",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:32.362779127Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "nBnmtHKJWUylnjoLrYbXrHUcPeYxS5fMBVS2tS2ZgQ8=",
+      "height": "1695918",
+      "index": 0,
+      "operation": "authorize-main-alice",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:35.680627392Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "MP1qRsFrCteF8hivPVCC0pPp17nuLemIvbUC3c9oT1o=",
+      "height": "1695919",
+      "index": 0,
+      "operation": "authorize-main-bob",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:38.981529475Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "6RFFWmMHKOWEMGqOWscJhc6zSYNo7SlpUAI+awaKIcg=",
+      "height": "1695920",
+      "index": 1,
+      "operation": "execute-main",
+      "ok": true,
+      "blockTime": "2026-12-07T19:28:42.425933309Z",
+      "nativeTransfers": [
+        {
+          "from": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "1600",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+          "amount": "900",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y",
+          "amount": "600",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4",
+          "amount": "100",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "N4Zngyybv2f753sviwo7kdbltLZzLjvaoBHKTBGr824=",
+      "height": "1695969",
+      "index": 1,
+      "operation": "authorize-proof-mara",
+      "ok": true,
+      "blockTime": "2026-12-07T19:31:38.915124750Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "u8AxxN+F7P1UDYcRQAsjmKhDWvTiBpuhnTvPocwlI6w=",
+      "height": "1695970",
+      "index": 0,
+      "operation": "authorize-proof-alice",
+      "ok": true,
+      "blockTime": "2026-12-07T19:31:46.527275277Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "V4tagYcisu6eParo8sevlyVcRGHWPEhFreO4HMtDcsU=",
+      "height": "1695971",
+      "index": 0,
+      "operation": "authorize-proof-bob",
+      "ok": true,
+      "blockTime": "2026-12-07T19:31:49.846705550Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "XavB4W2KjRnFr0IaRtBoyXgl17jLgZ/agVcoxgG62f0=",
+      "height": "1695972",
+      "index": 0,
+      "operation": "fee-refusal",
+      "ok": false,
+      "blockTime": "2026-12-07T19:31:53.295465912Z",
+      "nativeTransfers": []
+    },
+    {
+      "hash": "lMwbmu+vbLsv7pIr5dD9XVsblRDimKP6PeqrSoAdUew=",
+      "height": "1695973",
+      "index": 0,
+      "operation": "fee-valid-control",
+      "ok": true,
+      "blockTime": "2026-12-07T19:31:57.088176343Z",
+      "nativeTransfers": [
+        {
+          "from": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "1600",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+          "amount": "900",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y",
+          "amount": "600",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4",
+          "amount": "100",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "onk9rf8n79aqBmKHowmjKJQAt+Vg7uD5ww+WO18i9/o=",
+      "height": "1695975",
+      "index": 0,
+      "operation": "claim",
+      "ok": true,
+      "blockTime": "2026-12-07T19:32:03.771381997Z",
+      "nativeTransfers": [
+        {
+          "from": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "42000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+          "amount": "40000",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+          "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "amount": "31500",
+          "denom": "ugnot"
+        },
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+          "amount": "25000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "qJt7ZfOL4Xf35G2Kmkw4W2QNSpo/psgm0QsKNfVWols=",
+      "height": "1695976",
+      "index": 2,
+      "operation": "reward",
+      "ok": true,
+      "blockTime": "2026-12-07T19:32:07.194679297Z",
+      "nativeTransfers": [
+        {
+          "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+          "to": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+          "amount": "2000",
+          "denom": "ugnot"
+        }
+      ]
+    },
+    {
+      "hash": "PN9nSzy9soLjPUHneM/lzDnQxi06pjhwRn6druKO8BA=",
+      "height": "1696091",
+      "index": 0,
+      "operation": "reward",
+      "ok": false,
+      "blockTime": "2026-12-07T19:39:15.057401612Z",
+      "nativeTransfers": []
+    }
+  ],
+  "rawResponses": [
+    {
+      "file": "blocks/1695884-block.json",
+      "sha256": "40d815e865b6b1272b4f4286b56e897144d65872aab7b9022fa7f04f1fde0557"
+    },
+    {
+      "file": "blocks/1695884-results.json",
+      "sha256": "350c382e57a0f2e7e3f42560e1e065f11913ff72e851cefe955c0d73923589b2"
+    },
+    {
+      "file": "blocks/1695891-block.json",
+      "sha256": "ad98289a94ce0f7575ca884d903ef1837fc1442beb61d274ea7005df33f34d13"
+    },
+    {
+      "file": "blocks/1695891-results.json",
+      "sha256": "235e0358e04df5bb2b5e97f2f96e925b9bc683942658689be88e886c108b30f6"
+    },
+    {
+      "file": "blocks/1695908-block.json",
+      "sha256": "9af7d9ba5ff7ad16a78fff5cfeb8236e9aed8c996893610af8a0b68693557aba"
+    },
+    {
+      "file": "blocks/1695908-results.json",
+      "sha256": "32de591627cc9c162cedacc5778db15f2d091ff64dd71bccb6e4962f4dff260d"
+    },
+    {
+      "file": "blocks/1695909-block.json",
+      "sha256": "b62e3e1c9b42d99abb5468bc4fc88848a4480e8a49543009546c4118aa2cd880"
+    },
+    {
+      "file": "blocks/1695909-results.json",
+      "sha256": "037d04afdc8d4d36b91aafdea209c13a2ddf22f333768580d1355fe3e9cc13d9"
+    },
+    {
+      "file": "blocks/1695910-block.json",
+      "sha256": "f31c94820ced934742280341f3bb54c739748a90653179cfa8a0b6112f4d938f"
+    },
+    {
+      "file": "blocks/1695910-results.json",
+      "sha256": "3e9fcdf35aaa9d8a374f730fcbf93ad44d2d9b4cfee0609c568238cb93041aac"
+    },
+    {
+      "file": "blocks/1695911-block.json",
+      "sha256": "387ab8c7d5022cbc4af5d71aa08ab07336886c4c6e951751302bc549656dbe46"
+    },
+    {
+      "file": "blocks/1695911-results.json",
+      "sha256": "736617a1bb5750f9ac29d372c22bcb13532c6e61d0e2622f81010addba408e82"
+    },
+    {
+      "file": "blocks/1695912-block.json",
+      "sha256": "74eb161f673192cfb95f923230b3d0c1faf4dc1f6b56cac29a6fb8c8a4511eec"
+    },
+    {
+      "file": "blocks/1695912-results.json",
+      "sha256": "95d44c581c2ed37b2a459e2a36ef9e3bd35d4e4e9f3680a4826477a8d3da819e"
+    },
+    {
+      "file": "blocks/1695913-block.json",
+      "sha256": "acc9fc625de01b6311fdfe97fd08ae382d6a48822b451990101335e2656e3247"
+    },
+    {
+      "file": "blocks/1695913-results.json",
+      "sha256": "5d9478ec5a45d8cb8c86d33e797b0c98d3a23145080cc67d4d17df48965ea129"
+    },
+    {
+      "file": "blocks/1695914-block.json",
+      "sha256": "56136339246795cb824aa909489d99cc1ddd908037876701115432c6cf084953"
+    },
+    {
+      "file": "blocks/1695914-results.json",
+      "sha256": "7e937e05f64d0f8f809395319a1d6982de0c1cd593222b887f47338307676da7"
+    },
+    {
+      "file": "blocks/1695915-block.json",
+      "sha256": "c5bf53099d78aa46833db9f1cba3867a2c10b4166bf4e5b9336bc6739dcce1ed"
+    },
+    {
+      "file": "blocks/1695915-results.json",
+      "sha256": "c68e3de5364ea719659ff13e281c4108ee1ec6b7132156fba96665f80ba626c3"
+    },
+    {
+      "file": "blocks/1695916-block.json",
+      "sha256": "ab20da60d9df93082890764a26bc3800bb3452f53e7427caeb6df4e4bba0f17a"
+    },
+    {
+      "file": "blocks/1695916-results.json",
+      "sha256": "2fd6e455b4cb8c9960c4d56bb0203af243098ffda29c86545a74ca16640957e8"
+    },
+    {
+      "file": "blocks/1695917-block.json",
+      "sha256": "5fe00c5c1ee908a8fb071a8522ffd8fb448002d26a4998a9078e20cd94836955"
+    },
+    {
+      "file": "blocks/1695917-results.json",
+      "sha256": "8ae2ba31eb307efda5b4d8808c254bd4ccac841d8268cab2a041a66e246fe914"
+    },
+    {
+      "file": "blocks/1695918-block.json",
+      "sha256": "5be1b2cc06195afe638de5ebb1aab8afbe40ff4634b9464af3af900370677b73"
+    },
+    {
+      "file": "blocks/1695918-results.json",
+      "sha256": "443329373ea8c7fc97eee2b6e0c0d6eb6582f85237f64a1c5fd7a67d1e8efcad"
+    },
+    {
+      "file": "blocks/1695919-block.json",
+      "sha256": "cd8d5094d3533685ae90624fd34e9f28d225e40e9392ab86ecdabb18c8ef4a29"
+    },
+    {
+      "file": "blocks/1695919-results.json",
+      "sha256": "5bccfe9c07fc783ccb4e2f297758404a08562395a322aba66c577956140d2355"
+    },
+    {
+      "file": "blocks/1695920-block.json",
+      "sha256": "a6328a57e8c0062febb999c8700a50edece8143cff7c5f839115562317493e99"
+    },
+    {
+      "file": "blocks/1695920-results.json",
+      "sha256": "4622cae4e37c0e2441d7c559ef09c3eb974dbabd5b8716f616cefa9da1626588"
+    },
+    {
+      "file": "blocks/1695969-block.json",
+      "sha256": "139a09b540f396b4385f53442bac9ad5d012ec0f150e5b10cea90aca4264d70a"
+    },
+    {
+      "file": "blocks/1695969-results.json",
+      "sha256": "3a227b83cb6ac0cb877cedb76642e73298a6001b3d6c2be6377509b8f53291ae"
+    },
+    {
+      "file": "blocks/1695970-block.json",
+      "sha256": "5b200e669b80a6c6e7246a36bdbfa144a745206a6247c7d0cfa144c4ef485a0d"
+    },
+    {
+      "file": "blocks/1695970-results.json",
+      "sha256": "425f4e6be410703e981ce71b4f4a449da735524201d92e6d1281373e00729e43"
+    },
+    {
+      "file": "blocks/1695971-block.json",
+      "sha256": "b0dd85527a7c6fefc8cd282e33cb23deb4639957b57a795282cf1d9ccc8d9315"
+    },
+    {
+      "file": "blocks/1695971-results.json",
+      "sha256": "9a856d65f6c707a744867adf050353149b6801d12529098e7a235cbb3f021f99"
+    },
+    {
+      "file": "blocks/1695972-block.json",
+      "sha256": "eaf77238792082daebe85aba6283cc488e201d32febe77e423a655f6091d7879"
+    },
+    {
+      "file": "blocks/1695972-results.json",
+      "sha256": "31bfecc33d7fef4136217facee15a3adde5c8bf71c592ddace68f45129bf069e"
+    },
+    {
+      "file": "blocks/1695973-block.json",
+      "sha256": "2eb97c18d7b9170cff92b2be1cdef05101fe617203446ae87745cc1e8d6124f7"
+    },
+    {
+      "file": "blocks/1695973-results.json",
+      "sha256": "a7a2b5eb211c0209ff6d76b8c9ce1209863ed6003383bcd04e894476e1d7ccca"
+    },
+    {
+      "file": "blocks/1695975-block.json",
+      "sha256": "d187bc4bfc8f5e18f7abcc9a932a9ef76ed550f9845345b7d2981c6a91576829"
+    },
+    {
+      "file": "blocks/1695975-results.json",
+      "sha256": "364ff56d6f8eaef984301e41b801f1e25fcf5304b81ebf17adf320f98f4d8104"
+    },
+    {
+      "file": "blocks/1695976-block.json",
+      "sha256": "5bb1f11c2b6c455764c5f2515147a1bd035f04146677c2652dc4ee7d6dba9e65"
+    },
+    {
+      "file": "blocks/1695976-results.json",
+      "sha256": "5d619b3b9f3d9f4276a5d6fe6b67cb6b97607157a82933c69a569c7169b6712a"
+    },
+    {
+      "file": "blocks/1696091-block.json",
+      "sha256": "fa27dc3905575d666d1b499e9a255242a58d5979159e3b876888d70d46967e68"
+    },
+    {
+      "file": "blocks/1696091-results.json",
+      "sha256": "3a325c1536eacb9f32814c3f00b35ff233ea12f2672525c168c4b801481faeea"
+    }
+  ],
+  "sourceManifestVerified": true
+}

@@ -1,0 +1,74 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "height": "1695973",
+    "results": {
+      "deliver_tx": [
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "Cgo=",
+            "Events": [
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+                "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "coins": "1600ugnot"
+              },
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "to": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+                "coins": "900ugnot"
+              },
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "to": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y",
+                "coins": "600ugnot"
+              },
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "to": "g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4",
+                "coins": "100ugnot"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "2140",
+                "fee_delta": "214000ugnot",
+                "pkg_path": "gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "100000000",
+          "GasUsed": "7086483"
+        }
+      ],
+      "end_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        },
+        "ValidatorUpdates": null,
+        "ConsensusParams": null,
+        "Events": null
+      },
+      "begin_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        }
+      }
+    }
+  }
+}

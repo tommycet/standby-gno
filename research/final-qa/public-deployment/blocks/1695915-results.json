@@ -1,0 +1,161 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "height": "1695915",
+    "results": {
+      "deliver_tx": [
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "KCJkZXBvc2l0LTYiIHN0cmluZykKCg==",
+            "Events": [
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y",
+                "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "coins": "30000ugnot"
+              },
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "to": "g108xvpkt076dcenjezetqjp4wlvurykshp8xkzk",
+                "coins": "30000ugnot"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "1847",
+                "fee_delta": "184700ugnot",
+                "pkg_path": "gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "728",
+                "fee_delta": "72800ugnot",
+                "pkg_path": "gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby_source"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "100000000",
+          "GasUsed": "7823986"
+        },
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "Cgo=",
+            "Events": [
+              {
+                "@type": "/tm.Event",
+                "type": "PQAuthorize",
+                "attrs": [
+                  {
+                    "key": "id",
+                    "value": "pq170a3b85dee008c1dabf72788f7cd3469fdd5803a09f9daea8f453012e5c9f07c"
+                  },
+                  {
+                    "key": "realm",
+                    "value": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqcouncil"
+                  },
+                  {
+                    "key": "key",
+                    "value": "9ecdb0b78500bf3d"
+                  },
+                  {
+                    "key": "nonce",
+                    "value": "1"
+                  },
+                  {
+                    "key": "epoch",
+                    "value": "0"
+                  },
+                  {
+                    "key": "deadline",
+                    "value": "1696213"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqid"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "PQApprove",
+                "attrs": [
+                  {
+                    "key": "council",
+                    "value": "0"
+                  },
+                  {
+                    "key": "proposal",
+                    "value": "1"
+                  },
+                  {
+                    "key": "id",
+                    "value": "pq170a3b85dee008c1dabf72788f7cd3469fdd5803a09f9daea8f453012e5c9f07c"
+                  },
+                  {
+                    "key": "key",
+                    "value": "9ecdb0b78500bf3d"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqcouncil"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "PQPassed",
+                "attrs": [
+                  {
+                    "key": "council",
+                    "value": "0"
+                  },
+                  {
+                    "key": "proposal",
+                    "value": "1"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqcouncil"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "2147",
+                "fee_delta": "214700ugnot",
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqcouncil"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "66",
+                "fee_delta": "6600ugnot",
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqid"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "150000000",
+          "GasUsed": "57730173"
+        }
+      ],
+      "end_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        },
+        "ValidatorUpdates": null,
+        "ConsensusParams": null,
+        "Events": null
+      },
+      "begin_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        }
+      }
+    }
+  }
+}

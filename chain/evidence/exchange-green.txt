@@ -1,0 +1,4 @@
+=== RUN   TestCompleteExchangePaysMaraAndRetainsAliceReward
+--- PASS: TestCompleteExchangePaysMaraAndRetainsAliceReward (0.15s)
+--- GAS:  206734351
+ok      . 	2.23s

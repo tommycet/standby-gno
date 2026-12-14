@@ -1,0 +1,59 @@
+import { test, expect } from '@playwright/test';
+test.use({ baseURL: process.env.JUDGE_BASE_URL ?? 'http://127.0.0.1:5173', video: 'off' });
+test('recorded judge path is API-free and reveals real principal then original reward', async ({ page }) => {
+  let apiCalls = 0;
+  await page.route('**/api/**', route => { apiCalls++; return route.abort(); });
+  const errors: string[] = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto('/judge');
+  await expect(page.getByRole('heading', { name: 'Change who waits. Keep the promise.' })).toBeVisible({ timeout: 3000 });
+  await expect(page.getByText('Recorded Onyx testnet', { exact: true })).toBeVisible();
+  await expect(page.getByTestId('judge-ready')).toBeVisible();
+  await page.getByRole('button', { name: 'See the recorded exchange' }).click();
+  await expect(page.getByTestId('judge-stage')).toContainText('65 earlier');
+  await page.getByRole('button', { name: 'Next: exact consent' }).click();
+  const fees = page.getByTestId('fee-comparison');
+  await expect(fees.getByRole('heading', { name: 'Accepted application fee', exact: true })).toBeVisible();
+  await expect(fees).toContainText('0.1 mGNOT (100 ugnot): control committed.');
+  await expect(fees.getByRole('heading', { name: 'Attempted application fee', exact: true })).toBeVisible();
+  await expect(fees).toContainText('0.101 mGNOT (101 ugnot): altered call refused.');
+  await page.getByRole('button', { name: 'Next: principal paid' }).click();
+  await expect(page.getByTestId('judge-stage')).toContainText('1695975');
+  await page.getByRole('button', { name: 'Next: original reward' }).click();
+  await expect(page.getByTestId('judge-stage')).toContainText('1695976');
+  await expect(page.getByTestId('judge-stage')).toContainText('A principal holder collected the source first');
+  expect(apiCalls).toBe(0);
+  expect(errors).toEqual([]);
+});
+
+for (const [width, height] of [[320, 800], [390, 844]]) {
+  test(`recorded testnet mode is visible before disclosure at ${width}x${height}`, async ({ page }, info) => {
+    await page.route('**/api/**', route => route.abort());
+    await page.setViewportSize({ width, height });
+    await page.goto('/judge');
+    await expect(page.getByTestId('judge-ready')).toBeVisible({ timeout: 3000 });
+    const label = page.getByText('Recorded Onyx testnet', { exact: true });
+    await expect(label).toBeVisible({ timeout: 3000 });
+    await expect(page.locator('.j-boundary details')).not.toHaveAttribute('open');
+    await expect(page.getByText('Recorded Onyx archive. No transactions here.', { exact: true })).toBeVisible();
+    await expect(page.getByText('Team-authored, prefunded source and clients. All demo keys share server control.', { exact: true })).toBeVisible();
+    const bargain = page.getByTestId('priced-bargain');
+    await expect(bargain).toContainText('Mara 100 later → 65 earlier + 35 later.');
+    await expect(bargain).toContainText('Alice 40 later + 0.9 compensation.');
+    await expect(bargain).toContainText('Bob 25 later + 5 earlier + 0.6 compensation.');
+    const action = page.getByRole('button', { name: 'See the recorded exchange', exact: true });
+    const bounds = { label: await label.boundingBox(), bargain: await bargain.boundingBox(), action: await action.boundingBox() };
+    for (const box of [bounds.label, bounds.bargain, bounds.action]) {
+      expect(box).not.toBeNull();
+      expect(box!.x).toBeGreaterThanOrEqual(0);
+      expect(box!.y).toBeGreaterThanOrEqual(0);
+      expect(box!.x + box!.width).toBeLessThanOrEqual(width);
+      expect(box!.y + box!.height).toBeLessThanOrEqual(height);
+    }
+    expect(bounds.bargain!.y + bounds.bargain!.height).toBeLessThanOrEqual(bounds.action!.y);
+    const scrollWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+    expect(scrollWidth).toBeLessThanOrEqual(width);
+    await info.attach('mode-geometry', { body: JSON.stringify({ width, height, scrollWidth, ...bounds }), contentType: 'application/json' });
+    await page.screenshot({ path: info.outputPath(`testnet-${width}x${height}.png`) });
+  });
+}

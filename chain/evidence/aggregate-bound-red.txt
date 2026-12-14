@@ -1,0 +1,8 @@
+=== RUN   TestCompleteExchangePaysMaraAndRetainsAliceReward
+expected refusal: amount out of bounds
+--- FAIL: TestCompleteExchangePaysMaraAndRetainsAliceReward (0.09s)
+--- GAS:  110860177
+failed: "TestCompleteExchangePaysMaraAndRetainsAliceReward"
+FAIL    . 	2.11s
+FAIL
+FAIL: 0 build errors, 1 test errors

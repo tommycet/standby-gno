@@ -1,0 +1,130 @@
+{
+  "description": "Captioned edit of actual public run, not an uninterrupted recording. Real wait cuts and receipt recovery are explicitly labelled. No narration or generated app events.",
+  "scenes": [
+    {
+      "scene": "opening",
+      "source": "research/final-qa/video-edit/paid.png",
+      "sourceSha256": "27e8e943fedeaf213106d9e13f5245bce750146aa4aabd5d30ff04d7f00b5152",
+      "startSeconds": 0,
+      "durationSeconds": 6,
+      "still": true,
+      "title": "STANDBY | Change who waits.",
+      "caption": "A fixed source commitment. New principal holders. Original rewards retained.",
+      "segment": "00-opening.mp4"
+    },
+    {
+      "scene": "consent",
+      "source": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "330543a7842467e435b17b1ee033030016dba5ee28fb6a34b7ea523c59170126",
+      "startSeconds": 38,
+      "durationSeconds": 8,
+      "still": false,
+      "title": "01 | Agree the complete exchange.",
+      "caption": "Mara funds 0.90 + 0.60 compensation and a 0.10 fee separately from principal.",
+      "segment": "01-consent.mp4"
+    },
+    {
+      "scene": "exchange",
+      "source": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "330543a7842467e435b17b1ee033030016dba5ee28fb6a34b7ea523c59170126",
+      "startSeconds": 46,
+      "durationSeconds": 5,
+      "still": false,
+      "title": "02 | Rights changed. Payment is still due.",
+      "caption": "65 earlier / 35 later. Alice and Bob accept the later principal. Source dates stay fixed.",
+      "segment": "02-exchange.mp4"
+    },
+    {
+      "scene": "fee-control",
+      "source": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "b7f3a2d32b5f2606bd98b236bd4c85a787ae76e1442090503157792dcf47909e",
+      "startSeconds": 24,
+      "durationSeconds": 4,
+      "still": false,
+      "title": "03 | Exact consent is enforceable.",
+      "caption": "An altered fee was refused; the original fee succeeded on that same authorized batch.",
+      "segment": "03-fee-control.mp4"
+    },
+    {
+      "scene": "collection",
+      "source": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "b7f3a2d32b5f2606bd98b236bd4c85a787ae76e1442090503157792dcf47909e",
+      "startSeconds": 28,
+      "durationSeconds": 5,
+      "still": false,
+      "title": "04 | Collect after actual source maturity.",
+      "caption": "Elapsed-time cut: real chain time passed the recorded release. No clock acceleration.",
+      "segment": "04-collection.mp4"
+    },
+    {
+      "scene": "paid",
+      "source": "research/final-qa/video-edit/paid.png",
+      "sourceSha256": "27e8e943fedeaf213106d9e13f5245bce750146aa4aabd5d30ff04d7f00b5152",
+      "startSeconds": 0,
+      "durationSeconds": 8,
+      "still": true,
+      "title": "65 mGNOT gross principal paid to Mara.",
+      "caption": "Bob retains a tagged 5 reserve; the later 100 stays uncollected and source-backed.",
+      "segment": "05-paid.mp4"
+    },
+    {
+      "scene": "reward",
+      "source": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/reward-client-video/page@e4f47c87b1e5652e7aed42c5a7184882.webm",
+      "sourceSha256": "1820ac40bb1e77f01ac1a1dcfe17f9e69893eb7ebc4204dec7b18aada955fb4c",
+      "startSeconds": 3,
+      "durationSeconds": 3,
+      "still": false,
+      "title": "05 | Alice has zero original principal \u2014 and her original reward.",
+      "caption": "A fresh browser context discovers the same public entitlement and signs withdrawal.",
+      "segment": "06-reward.mp4"
+    },
+    {
+      "scene": "recovery",
+      "source": "research/final-qa/video-edit/reward-paid.png",
+      "sourceSha256": "0866bac7fab7d6f52f287f2d3725e5d583e5aa5d77ea4b03fb92dc4235dc0f56",
+      "startSeconds": 0,
+      "durationSeconds": 8,
+      "still": true,
+      "title": "The payment committed; its immediate receipt read failed.",
+      "caption": "The exact transaction hash was reconciled read-only. No second payment was signed.",
+      "segment": "07-recovery.mp4"
+    },
+    {
+      "scene": "receipt",
+      "source": "research/final-qa/video-edit/reward-receipt.png",
+      "sourceSha256": "a0b37f6926e3b67b445e1940f91a844a4513922f5a6d9d348662d1f3e2e94ee2",
+      "startSeconds": 0,
+      "durationSeconds": 8,
+      "still": true,
+      "title": "Public block 1695976, transaction index 2: 2,000 ugnot to Alice.",
+      "caption": "The recovered native receipt matches her 2 mGNOT paid reward and zero remaining credit.",
+      "segment": "08-receipt.mp4"
+    },
+    {
+      "scene": "closing",
+      "source": "research/final-qa/video-edit/reward-paid.png",
+      "sourceSha256": "0866bac7fab7d6f52f287f2d3725e5d583e5aa5d77ea4b03fb92dc4235dc0f56",
+      "startSeconds": 0,
+      "durationSeconds": 7,
+      "still": true,
+      "title": "Her principal moved. The reward stayed hers.",
+      "caption": "Both payouts, source backing, exact-fee control and refused replay are linked in the evidence.",
+      "segment": "09-closing.mp4"
+    }
+  ],
+  "output": "research/final-qa/standby-captioned-demo.mp4",
+  "sha256": "9d124cfabea54308f8601e07a7adfb14ad4dcdefaa33daf9b467611efccb2552",
+  "metadata": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "format": {
+      "duration": "62.000000"
+    }
+  }
+}

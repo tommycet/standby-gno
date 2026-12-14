@@ -1,0 +1,46 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "height": "1695972",
+    "results": {
+      "deliver_tx": [
+        {
+          "ResponseBase": {
+            "Error": {
+              "@type": "/abci.StringError",
+              "value": "exact accepted fee required"
+            },
+            "Data": null,
+            "Events": null,
+            "Log": "msg:0,success:false,log:--= Error =--\nData: errors.FmtError{format:\"exact accepted fee required\", args:[]interface {}(nil)}\nMsg Traces:\n    0  /gnoroot/tm2/pkg/errors/errors.go:103 - VM panic: exact accepted fee required\nStacktrace:\npanic: exact accepted fee required\nExecute at gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby/standby.gno:228\n\n\nStack Trace:\n    0  /gnoroot/tm2/pkg/errors/errors.go:88\n    1  /gnoroot/tm2/pkg/errors/errors.go:103\n    2  /gnoroot/gno.land/pkg/sdk/vm/keeper.go:1567\n    3  /gnoroot/gno.land/pkg/sdk/vm/keeper.go:1521\n    4  /usr/local/go/src/runtime/panic.go:783\n    5  /gnoroot/gnovm/pkg/gnolang/machine.go:1891\n... 26 more lines elided,events:[]",
+            "Info": "vm.version=v1.8.1-rc.1"
+          },
+          "GasWanted": "100000000",
+          "GasUsed": "3840739"
+        }
+      ],
+      "end_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        },
+        "ValidatorUpdates": null,
+        "ConsensusParams": null,
+        "Events": null
+      },
+      "begin_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        }
+      }
+    }
+  }
+}

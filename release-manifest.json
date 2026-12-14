@@ -1,0 +1,1753 @@
+{
+  "schemaVersion": 3,
+  "status": "SOURCE_PUBLICATION_APPROVED_NOT_PUBLISHED",
+  "ownerGates": {
+    "licenseSelection": false,
+    "publicationApproval": false,
+    "videoHosting": true,
+    "hackathonSubmission": true,
+    "mainnetDeployment": true
+  },
+  "publication": {
+    "license": "MIT",
+    "sourcePublicationApproved": true,
+    "remoteVerified": false
+  },
+  "fileCount": 255,
+  "totalBytes": 44083140,
+  "contentSha256": "941b41b212f37e91f920b94c54bfab53571ca813937fafb789d703dd2a35d2c7",
+  "allowlist": [
+    {
+      "path": "README.md"
+    },
+    {
+      "path": "package.json"
+    },
+    {
+      "path": "package-lock.json"
+    },
+    {
+      "path": "scripts/test-e2e.mjs",
+      "optional": true
+    },
+    {
+      "path": "LICENSE",
+      "optional": true
+    },
+    {
+      "path": "FACTS.md",
+      "optional": true
+    },
+    {
+      "path": "LIMITS.md",
+      "optional": true
+    },
+    {
+      "path": "CLAIMS.md",
+      "optional": true
+    },
+    {
+      "path": "tsconfig.json",
+      "optional": true
+    },
+    {
+      "path": "vite.config.ts",
+      "optional": true
+    },
+    {
+      "path": "playwright.config.ts",
+      "optional": true
+    },
+    {
+      "path": "chain/README.md",
+      "optional": true
+    },
+    {
+      "path": "chain/gnowork.toml",
+      "optional": true
+    },
+    {
+      "path": "apps/web",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".ts",
+        ".tsx",
+        ".mjs",
+        ".css",
+        ".html",
+        ".json",
+        ".png",
+        ".svg",
+        ".webp",
+        ".mp4",
+        ".webm",
+        ".woff2"
+      ]
+    },
+    {
+      "path": "server",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".ts",
+        ".mjs",
+        ".json"
+      ]
+    },
+    {
+      "path": "shared",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".ts",
+        ".mjs",
+        ".json"
+      ]
+    },
+    {
+      "path": "tests",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".ts",
+        ".mjs",
+        ".json"
+      ]
+    },
+    {
+      "path": "chain/standby",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".gno",
+        ".toml"
+      ]
+    },
+    {
+      "path": "chain/standby_source",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".gno",
+        ".toml"
+      ]
+    },
+    {
+      "path": "chain/evidence/aggregate-bound-green.txt",
+      "optional": true
+    },
+    {
+      "path": "chain/evidence/aggregate-bound-red.txt",
+      "optional": true
+    },
+    {
+      "path": "chain/evidence/final-tests.txt",
+      "optional": true
+    },
+    {
+      "path": "chain/evidence/exchange-green.txt",
+      "optional": true
+    },
+    {
+      "path": "chain/evidence/exchange-isolated.txt",
+      "optional": true
+    },
+    {
+      "path": "chain/evidence/origination-green.txt",
+      "optional": true
+    },
+    {
+      "path": "chain/evidence/source-pool-green.txt",
+      "optional": true
+    },
+    {
+      "path": "chain/evidence/source-pool-red.txt",
+      "optional": true
+    },
+    {
+      "path": "scripts/dev.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/native.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/chain.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/onyx.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/test-chain.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/toolchain.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/verify-evidence.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/export-release.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/prepare-judge.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/analyze-economics.mjs",
+      "optional": true
+    },
+    {
+      "path": "scripts/verify-source-port.mjs",
+      "optional": true
+    },
+    {
+      "path": "docs/build/CONTRACT.md",
+      "optional": true
+    },
+    {
+      "path": "docs/build/DEMO.md",
+      "optional": true
+    },
+    {
+      "path": "docs/build/VERIFICATION.md",
+      "optional": true
+    },
+    {
+      "path": "docs/build/SUBMISSION.md",
+      "optional": true
+    },
+    {
+      "path": "docs/build/BRIEFING.md",
+      "optional": true
+    },
+    {
+      "path": "docs/build/VIDEO-CLARITY.md",
+      "optional": true
+    },
+    {
+      "path": "docs/media/standby-judge-film.mp4",
+      "optional": true
+    },
+    {
+      "path": "docs/media/standby-film/manifest.json",
+      "optional": true
+    },
+    {
+      "path": "docs/media/standby-film/need.png",
+      "optional": true
+    },
+    {
+      "path": "docs/media/standby-film/bargain.png",
+      "optional": true
+    },
+    {
+      "path": "scripts/render-submission-film.py",
+      "optional": true
+    },
+    {
+      "path": "docs/release",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".md",
+        ".txt"
+      ]
+    },
+    {
+      "path": "research/final-qa/flow-evidence.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/flow-evidence-onyx.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/flow-evidence-onyx-continuation.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/chain-tests.txt",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-checkpoints.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/onyx-reward-checkpoints.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/standby-captioned-demo.mp4",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/local-browser",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".png",
+        ".webm"
+      ]
+    },
+    {
+      "path": "research/final-qa/onyx-browser",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".png",
+        ".webm"
+      ]
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-browser",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".png",
+        ".webm"
+      ]
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".png",
+        ".webm"
+      ]
+    },
+    {
+      "path": "research/final-qa/public-deployment/verification.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/public-deployment/package-manifest.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/public-deployment/config.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/public-deployment/standby-initial-state.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/public-deployment/standby_source-initial-state.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".json"
+      ]
+    },
+    {
+      "path": "research/final-qa/public-deployment/packages",
+      "recursive": true,
+      "optional": true,
+      "extensions": [
+        ".gno",
+        ".toml"
+      ]
+    },
+    {
+      "path": "research/final-qa/video-edit/render.py",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/video-edit/edit-manifest.json",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/video-edit/paid.png",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/video-edit/reward-paid.png",
+      "optional": true
+    },
+    {
+      "path": "research/final-qa/video-edit/reward-receipt.png",
+      "optional": true
+    },
+    {
+      "path": "research/build/runtime/onyx-status.json",
+      "optional": true
+    },
+    {
+      "path": "research/build/skills/mattpocock/LICENSE",
+      "optional": true
+    },
+    {
+      "path": "research/build/skills/mattpocock/PROVENANCE.json",
+      "optional": true
+    }
+  ],
+  "absentOptional": [],
+  "checks": {
+    "hygiene": {
+      "policy": "selected-credential-and-personal-path-patterns-v1",
+      "status": "passed",
+      "scannedFiles": 255
+    },
+    "relativeLinks": [],
+    "privateReferences": [
+      {
+        "file": "README.md",
+        "line": 54,
+        "reference": ".local/standby/keys"
+      },
+      {
+        "file": "README.md",
+        "line": 58,
+        "reference": ".local/standby"
+      },
+      {
+        "file": "README.md",
+        "line": 75,
+        "reference": ".local/standby-onyx"
+      },
+      {
+        "file": "README.md",
+        "line": 99,
+        "reference": ".toolchains"
+      },
+      {
+        "file": "README.md",
+        "line": 110,
+        "reference": ".local"
+      },
+      {
+        "file": "README.md",
+        "line": 132,
+        "reference": ".toolchains"
+      },
+      {
+        "file": "README.md",
+        "line": 148,
+        "reference": ".local"
+      },
+      {
+        "file": "chain/README.md",
+        "line": 10,
+        "reference": ".toolchains/gno-onyx\""
+      },
+      {
+        "file": "chain/README.md",
+        "line": 10,
+        "reference": ".toolchains/bin/gno"
+      },
+      {
+        "file": "chain/README.md",
+        "line": 51,
+        "reference": ".toolchains/bin/gnokey"
+      },
+      {
+        "file": "chain/README.md",
+        "line": 52,
+        "reference": ".toolchains/bin/gnokey"
+      },
+      {
+        "file": "docs/release/README.md",
+        "line": 40,
+        "reference": ".toolchains"
+      },
+      {
+        "file": "docs/release/SOURCE-INTERFACE.md",
+        "line": 53,
+        "reference": ".toolchains"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "CLAIMS.md",
+      "bytes": 5056,
+      "sha256": "278dd6bc1c5abb280685d4ed9f2978e828410bd7745219db74d4a0e42d1aaf7f"
+    },
+    {
+      "path": "FACTS.md",
+      "bytes": 3592,
+      "sha256": "54cd38f9d3adce62ae222400107a9fdf5561dce1056de9af9f361ca659d58890"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "1d4d2a914b31d318530c8502adef47b27b85cf2716a0eb731b9e493ebca2b228"
+    },
+    {
+      "path": "LIMITS.md",
+      "bytes": 3392,
+      "sha256": "dfc948c826c022d5b9b11541becbbcfc601a8f9b96c1a0f15557ba82e4b9a3c5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 24960,
+      "sha256": "b5fb9a7bdff6290302988c0fd6294df9f015f2fcb99cfa8e1251d05cad5a3d28"
+    },
+    {
+      "path": "apps/web/App.tsx",
+      "bytes": 40312,
+      "sha256": "502bef4dd4e8c03eccfadfac9f94b998dcd632a6744a8401d4b997c5735380f9"
+    },
+    {
+      "path": "apps/web/GnoAttribution.tsx",
+      "bytes": 132,
+      "sha256": "2c3e07c6f7f3549f6e7f45e8ce85f161e9962c07821c66f7e62d905912e2c70c"
+    },
+    {
+      "path": "apps/web/Judge.tsx",
+      "bytes": 20866,
+      "sha256": "40250abb2e7acbdc1d84c6816dfd8192c067f727748e42efd1cb3af51023b399"
+    },
+    {
+      "path": "apps/web/ReleaseRails.tsx",
+      "bytes": 1854,
+      "sha256": "988491490fbd60a12ea5072ad41ab2814e94c59f844199b70d178313e0ddeec3"
+    },
+    {
+      "path": "apps/web/display.browser.test.mjs",
+      "bytes": 7183,
+      "sha256": "b55649787d4a7f12d2ac4db5a21a9cc9b5144168dda8fa1ed4c424be90a9c0b3"
+    },
+    {
+      "path": "apps/web/display.test.ts",
+      "bytes": 1750,
+      "sha256": "2427ec701f02632b67f627f6af6144a65f17ad7573e57214c2d72b80d89d4eb2"
+    },
+    {
+      "path": "apps/web/display.ts",
+      "bytes": 1109,
+      "sha256": "b300c13f66ede209a9eafd62862303f05ed79a9c247fde91bab4eb1508934841"
+    },
+    {
+      "path": "apps/web/index.html",
+      "bytes": 506,
+      "sha256": "f04929ccc848b4fe5187ef1a12a6f8218a98655a3153910c9b852fedff4164f9"
+    },
+    {
+      "path": "apps/web/judge-costs.ts",
+      "bytes": 3550,
+      "sha256": "bf1f7f95575f8026e20df22d2b9d596bb4fec9ee3bcd53571594d96e9e73e36e"
+    },
+    {
+      "path": "apps/web/judge-evidence.test.ts",
+      "bytes": 1868,
+      "sha256": "da7fcc1f1abceda4a26ee947ca0dd63b44bee706342136ac5f7fbfca9b119cda"
+    },
+    {
+      "path": "apps/web/judge-evidence.ts",
+      "bytes": 12312,
+      "sha256": "d465eb833806376c116047ec6b80a7a55ed58a2275b3184fab79d71c57517c43"
+    },
+    {
+      "path": "apps/web/judge-release.test.ts",
+      "bytes": 2284,
+      "sha256": "48c53bee2c81ec6d9f5a3862c9d5719029f929f4c869c485149cab43650d1f31"
+    },
+    {
+      "path": "apps/web/judge-release.ts",
+      "bytes": 1453,
+      "sha256": "4864aa8d1e9f99703fefa08b385560b516c19127e21cddf67e8a64a550407b36"
+    },
+    {
+      "path": "apps/web/judge.css",
+      "bytes": 17830,
+      "sha256": "58ea101e4c14bf2228bebc90ee157dc924ebe3b9007508eeaf760f5655ad7e10"
+    },
+    {
+      "path": "apps/web/main.tsx",
+      "bytes": 444,
+      "sha256": "b16fe64a09b1dbea67d6eb9e2a671483b097ab70b3d0eacb41f4823e0c754f84"
+    },
+    {
+      "path": "apps/web/public/evidence/flow-evidence-onyx.json",
+      "bytes": 240297,
+      "sha256": "93149680c9caa7dde58f7817e46a9a9d36e6c276fb91eb7bb60048d03dc109c6"
+    },
+    {
+      "path": "apps/web/public/evidence/verification.json",
+      "bytes": 18080,
+      "sha256": "5b36141a32031395c74bc4da1a9776b340c2794b000a29c6a5c84dc11f84aa0d"
+    },
+    {
+      "path": "apps/web/public/judge-mobile.png",
+      "bytes": 76137,
+      "sha256": "747d8620f61fbe74a17ef19298a0f2a1b4daa4c1de38fd798e87fc5552c066db"
+    },
+    {
+      "path": "apps/web/public/judge-overview.png",
+      "bytes": 139822,
+      "sha256": "93f77cd3b5aa100f5c213fb2f255f60003a077f1983e34a15729e495b4eda984"
+    },
+    {
+      "path": "apps/web/public/judge-priced-mobile.png",
+      "bytes": 78744,
+      "sha256": "cbd1c3ca02356bc47636daa129f41fbeea2bf7c965e52295694c4839fcd514a1"
+    },
+    {
+      "path": "apps/web/public/judge-priced-overview.png",
+      "bytes": 158501,
+      "sha256": "5011882097dd8723e684c674722c165a60d631366a95382ad5764a309c2c8f28"
+    },
+    {
+      "path": "apps/web/public/judge-reward-phone.png",
+      "bytes": 189973,
+      "sha256": "71f84160a8deb68a0fff2bcdd76dca411dc267633d0af081a877dea641ddafb5"
+    },
+    {
+      "path": "apps/web/styles.css",
+      "bytes": 26602,
+      "sha256": "b9814b0944021a03b4ee118f6a2fbeca5953b065cb5edffd6b86d6eaab86b349"
+    },
+    {
+      "path": "apps/web/transaction-status.test.ts",
+      "bytes": 11985,
+      "sha256": "198809da0cc62eb0a72f9102faa9179e68cfe1c9e6411ed4113af81cc69ad504"
+    },
+    {
+      "path": "apps/web/transaction-status.ts",
+      "bytes": 8178,
+      "sha256": "3474dff8beae8e20b08dbc3ebae702936ddb9866a4caa340ec9e54e8b1d10464"
+    },
+    {
+      "path": "apps/web/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "path": "chain/README.md",
+      "bytes": 9179,
+      "sha256": "252440d2e19672d4a075de2a4df17f2a5a31b2c84ed09e8f350f64ac457b4bcd"
+    },
+    {
+      "path": "chain/evidence/aggregate-bound-green.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "chain/evidence/aggregate-bound-red.txt",
+      "bytes": 305,
+      "sha256": "9c5fe74246646805645631ae80cb2db84cecdcdff56177064897ac7984b6a49d"
+    },
+    {
+      "path": "chain/evidence/exchange-green.txt",
+      "bytes": 165,
+      "sha256": "85ee04f0ce8b810bac8c39c4199e0e8cdba02a0ddc62fba72e9ed7a0336c5578"
+    },
+    {
+      "path": "chain/evidence/exchange-isolated.txt",
+      "bytes": 181,
+      "sha256": "3de6e0d9afcf8500b76d3f1653fecbbece13c38ed4f088174d3d72e303a0d3c2"
+    },
+    {
+      "path": "chain/evidence/final-tests.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "chain/evidence/origination-green.txt",
+      "bytes": 149,
+      "sha256": "b405ee0fce8ec66a9ab974e64e69a848315b7cbb5350679e48c7eab0e4522156"
+    },
+    {
+      "path": "chain/evidence/source-pool-green.txt",
+      "bytes": 129,
+      "sha256": "aa4bec72057f00b448f02d6951f4abb5dbe739c17c775826ca2a80803bfd8892"
+    },
+    {
+      "path": "chain/evidence/source-pool-red.txt",
+      "bytes": 257,
+      "sha256": "e522542af67068260392c2b1ef4ed7bd16d13ca813d23925c6abbc3d1e93dec9"
+    },
+    {
+      "path": "chain/gnowork.toml",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "chain/standby/gnomod.toml",
+      "bytes": 42,
+      "sha256": "7f1b3fd1f0a755dcd238747468ca22033b216bc969f57614f98125b4b112671d"
+    },
+    {
+      "path": "chain/standby/standby.gno",
+      "bytes": 11501,
+      "sha256": "a1a665c61960885d55af38d3f216d901e71a0dbb61e79110e5db729ac892f475"
+    },
+    {
+      "path": "chain/standby/standby_test.gno",
+      "bytes": 18143,
+      "sha256": "d4b4499b741cb4d21b33bcd2bf4be71d7f4b56b41dff92f26a85295189f61ede"
+    },
+    {
+      "path": "chain/standby_source/gnomod.toml",
+      "bytes": 49,
+      "sha256": "ce5047fed1eb95ac8eeb384840b5737ee5fdfbcfb5d9454dfea7c6e9d43e14a1"
+    },
+    {
+      "path": "chain/standby_source/source.gno",
+      "bytes": 3702,
+      "sha256": "b5505c82e604305775390c20ae59fba0e249b3b6b1c54186ea6cb14c51b4ff65"
+    },
+    {
+      "path": "chain/standby_source/source_test.gno",
+      "bytes": 2152,
+      "sha256": "18e9146c41b7df3eb0fd6fe919c5b896e0449bf057d716c16ca8d8f68327a8e7"
+    },
+    {
+      "path": "docs/build/BRIEFING.md",
+      "bytes": 5262,
+      "sha256": "54eecd4af4c67d9aea29bec050d183daaebedce84a51114918f23a55151eab4c"
+    },
+    {
+      "path": "docs/build/CONTRACT.md",
+      "bytes": 6490,
+      "sha256": "ed859d77cb4a2a65e96094a4bb9aca785d78369ed5bb8cda08fa25b5fe7ab148"
+    },
+    {
+      "path": "docs/build/DEMO.md",
+      "bytes": 5230,
+      "sha256": "e7862a53bb3644365332236018f1942a589fb3a3a8c0fcf63558203666a1d57f"
+    },
+    {
+      "path": "docs/build/SUBMISSION.md",
+      "bytes": 9928,
+      "sha256": "d484c8bd51f7afc3b3ec0e1c4df71e66790460e807a52b7d0152f2f802f10ae7"
+    },
+    {
+      "path": "docs/build/VERIFICATION.md",
+      "bytes": 18962,
+      "sha256": "c4f9fb4bfbc0c9bd7f0fe461bda129ec3f43bd5870b7cc7b31fafb01f846d253"
+    },
+    {
+      "path": "docs/build/VIDEO-CLARITY.md",
+      "bytes": 3145,
+      "sha256": "a716a74c68c4e4f55da84eca8e8a2be4a28c1ba7a273bf0ce7d4c75f60e865b9"
+    },
+    {
+      "path": "docs/media/standby-film/bargain.png",
+      "bytes": 112983,
+      "sha256": "6a35a8bf412cd89f066396b37cbcc0eda68ea4a7f996980d6d60894166030ba3"
+    },
+    {
+      "path": "docs/media/standby-film/manifest.json",
+      "bytes": 6715,
+      "sha256": "d107f4fa87ab301e723d902f36d845ccb9f734f39de5636a3020d2499ebaccd3"
+    },
+    {
+      "path": "docs/media/standby-film/need.png",
+      "bytes": 108529,
+      "sha256": "c4227f4a816331937b2e0742ca9a8f2d89a6183c310ae15e4d544fb7091bca4c"
+    },
+    {
+      "path": "docs/media/standby-judge-film.mp4",
+      "bytes": 1961246,
+      "sha256": "cad01d1b7e6c676eeed64e64028e82788a2b2f76ea1acc86da5b3180fe1483e5"
+    },
+    {
+      "path": "docs/release/APPLICATION-RECOVERY.md",
+      "bytes": 8105,
+      "sha256": "3a60007bef450072f2745dd585a69f17eaf9d7555caee1c097b68635b007fbd3"
+    },
+    {
+      "path": "docs/release/ATTRIBUTION.md",
+      "bytes": 5866,
+      "sha256": "aa7a91c7217d4052e6c697c599c8119ee0d565b40534b0fe6f6a3a5dfb1e225f"
+    },
+    {
+      "path": "docs/release/DESIGN.md",
+      "bytes": 4059,
+      "sha256": "febc3a2c27c825d30d58eda54c375e4b364c27d2d3eb286754a2a80efa8a5b59"
+    },
+    {
+      "path": "docs/release/ECONOMICS.md",
+      "bytes": 16600,
+      "sha256": "b128ae48b3ab057202790a80da1edda5fe157755618efc4fecaaa86184bbc6ee"
+    },
+    {
+      "path": "docs/release/EVENT.md",
+      "bytes": 4453,
+      "sha256": "28f1bf60473553be113c5b96fe8583f661e249273e7c3b3b63acc95eba4b6cac"
+    },
+    {
+      "path": "docs/release/EVIDENCE-VALIDATION.md",
+      "bytes": 10812,
+      "sha256": "7b6b18aa6d96bae5bbfae6957ac8b888a82fd9318e15b356563c1be1f3dc7cac"
+    },
+    {
+      "path": "docs/release/GNO-LICENSE-NOTICE.txt",
+      "bytes": 4103,
+      "sha256": "6f4bc32f2ed1af56ab0b5586daa5b694251a505495b718b2bd5fbcfc10ea5452"
+    },
+    {
+      "path": "docs/release/JUDGE.md",
+      "bytes": 5091,
+      "sha256": "963f4edb7c9084b5061a7dbeea7d3dd893c38de56e860a5834e8ab4bdaf6c64a"
+    },
+    {
+      "path": "docs/release/OWNER-RECORDING.md",
+      "bytes": 10297,
+      "sha256": "a5970347831388b866b82ad6330501a2412d0eee104aeaec632aadf0e42c31c2"
+    },
+    {
+      "path": "docs/release/PRIOR-ART.md",
+      "bytes": 2035,
+      "sha256": "590db1dded98bbe466ff5c121baf5dafcb449f63867e15a571d9d9d9476fa163"
+    },
+    {
+      "path": "docs/release/PUBLIC-EVIDENCE.md",
+      "bytes": 4129,
+      "sha256": "d0bfc3ff08f6b247a0e51f06811b84c6ea5aba0201531a44f5dd97f0f9424591"
+    },
+    {
+      "path": "docs/release/PUBLICATION.md",
+      "bytes": 820,
+      "sha256": "60a7ec930fb504c082183165ac13d7966fda21e1a36f4e4ee5a9078ec8b3cc0e"
+    },
+    {
+      "path": "docs/release/README.md",
+      "bytes": 10120,
+      "sha256": "3e35ea47ace49a518ed736b2f9221bb0734746191ff0090e67495a9b36ffd4b9"
+    },
+    {
+      "path": "docs/release/RECEIPT-COSTS.md",
+      "bytes": 7238,
+      "sha256": "ad462f2d9d94b441d969b6920d276af80bc0b68228d3ad9ededb765b78010b97"
+    },
+    {
+      "path": "docs/release/SOURCE-INTERFACE.md",
+      "bytes": 6298,
+      "sha256": "793709b839ca504a66af0d402bd89e812245d72b194628f89aeb938b0c77a755"
+    },
+    {
+      "path": "docs/release/THIRD-PARTY-LICENSES.txt",
+      "bytes": 5904,
+      "sha256": "70705014f6bc9b097d759af69086bbabfe0300c7b1e1658307a14d5b48f7139f"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 59737,
+      "sha256": "813fb76b45f83c6fbb4cdcb66b2a2b49f68a90f7fafb912edfbc258ae70b2b56"
+    },
+    {
+      "path": "package.json",
+      "bytes": 2105,
+      "sha256": "f9d5d4bbc80181bb790cbf8d36ee02e5851a9f2fe9430d2bcce15cb2980d6076"
+    },
+    {
+      "path": "playwright.config.ts",
+      "bytes": 754,
+      "sha256": "d116e10dee1df6106be6fa7123462446d5f38c68f3f825c20caa7b9a74342214"
+    },
+    {
+      "path": "research/build/runtime/onyx-status.json",
+      "bytes": 1593,
+      "sha256": "fc1d60516db435a8955c1ba865f3ee52074ae443b5912a16c63738415e911658"
+    },
+    {
+      "path": "research/build/skills/mattpocock/LICENSE",
+      "bytes": 1068,
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    {
+      "path": "research/build/skills/mattpocock/PROVENANCE.json",
+      "bytes": 5637,
+      "sha256": "08ce54e20297ef39172210201a3c55a2292f886ba65bc3d1e763893b0bf94efb"
+    },
+    {
+      "path": "research/final-qa/chain-tests.txt",
+      "bytes": 317,
+      "sha256": "d7ff17c18e18064b7ae434f58a34ddca0768cb826328f3bca819365bf959dd48"
+    },
+    {
+      "path": "research/final-qa/flow-evidence-onyx-continuation.json",
+      "bytes": 122214,
+      "sha256": "97456bc1afacc95169bd45f710e82d34d60d24cee0243a6809c58b84fb6e0109"
+    },
+    {
+      "path": "research/final-qa/flow-evidence-onyx.json",
+      "bytes": 240297,
+      "sha256": "93149680c9caa7dde58f7817e46a9a9d36e6c276fb91eb7bb60048d03dc109c6"
+    },
+    {
+      "path": "research/final-qa/flow-evidence.json",
+      "bytes": 238882,
+      "sha256": "83e40f31c6bdc6ee0877d7463b879db31d73d3b1f67ff9800c78e11f2fb95199"
+    },
+    {
+      "path": "research/final-qa/local-browser/01-empty-desktop.png",
+      "bytes": 173540,
+      "sha256": "5008c60fba3c9273a3295b7120a18a2dd0b6c33545634ca5100bc3f11b99f825"
+    },
+    {
+      "path": "research/final-qa/local-browser/02-exchanged-desktop.png",
+      "bytes": 348288,
+      "sha256": "598447ed290e03d757a4adc495eba8f75698ba65dca7c417dd5db7e58378472f"
+    },
+    {
+      "path": "research/final-qa/local-browser/03-mara-paid-desktop.png",
+      "bytes": 344045,
+      "sha256": "2be88dcd6c7d3e7c9cb72c87d8bda3ffae7741c7b46170a36b6a9bd1cc21facf"
+    },
+    {
+      "path": "research/final-qa/local-browser/04-alice-independent-client.png",
+      "bytes": 182406,
+      "sha256": "229e4093012ae5054ce03581c4d1931f652a8a92b906a2e9f1f3a46490d293ec"
+    },
+    {
+      "path": "research/final-qa/local-browser/05-paid-320.png",
+      "bytes": 298802,
+      "sha256": "b87ee86f4a10a0812955088edcd0c818abeaab9faede5658dc48b0c101415eb6"
+    },
+    {
+      "path": "research/final-qa/local-browser/05-paid-390.png",
+      "bytes": 299178,
+      "sha256": "e84a899637b1a3b5e9085990962457dd508a382274ef72b383705bb16b80e9c7"
+    },
+    {
+      "path": "research/final-qa/local-browser/05-paid-768.png",
+      "bytes": 329986,
+      "sha256": "adb6e22fe834b8daac3fe8938774dc01f11b3c2eae6b22ba10ffc2031acd6607"
+    },
+    {
+      "path": "research/final-qa/local-browser/video.webm",
+      "bytes": 9164494,
+      "sha256": "b96eb2634594f411b2029e194b5f9c519df0f9d45bcd7dac97f5701835f202a5"
+    },
+    {
+      "path": "research/final-qa/onyx-browser/02-exact-fee-proof.png",
+      "bytes": 371327,
+      "sha256": "0c2bd4f4d7834bfae4ed293eafe427ae9c5cb3f8553e3191fe6d6945d5356f8f"
+    },
+    {
+      "path": "research/final-qa/onyx-browser/03-mara-paid-desktop.png",
+      "bytes": 266039,
+      "sha256": "fac2e673dd513715a18fdc583c66a1c957ce0813f3922a040fb428bf7d206675"
+    },
+    {
+      "path": "research/final-qa/onyx-browser/05-paid-320.png",
+      "bytes": 320025,
+      "sha256": "9304c091506b84aaf83251a520338d0ee1d7e569d449fa6afc261b75ed50ff1b"
+    },
+    {
+      "path": "research/final-qa/onyx-browser/05-paid-390.png",
+      "bytes": 325168,
+      "sha256": "5ae97d3fa7abbbde2a2148f51324f17e6ed7e4885451d3263c49d26b2e2696c3"
+    },
+    {
+      "path": "research/final-qa/onyx-browser/05-paid-768.png",
+      "bytes": 358260,
+      "sha256": "a232518cb3becd6947938b2e89de089d2583b7d23416bab044ccbb02cbf29d64"
+    },
+    {
+      "path": "research/final-qa/onyx-browser/06-alice-reward-paid.png",
+      "bytes": 238737,
+      "sha256": "18b64b522efbe5afd738353141852508179729fc7e8e18738dfb994300d6c6bf"
+    },
+    {
+      "path": "research/final-qa/onyx-browser/video.webm",
+      "bytes": 3375251,
+      "sha256": "241a507e2deeb45f139f1b508ac651a39f682453433b0f7daea36d73b10caa8a"
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-browser/winning-flow-a-stale-public-read-visibly-disables-signing/video.webm",
+      "bytes": 172813,
+      "sha256": "0e92c75be66e5e9c30e016bbb5da6fcd344dad7e282c584550f31e5ca0ff981f"
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-browser/winning-flow-source-outage-51b9c-d-never-fabricate-a-payment/video.webm",
+      "bytes": 214999,
+      "sha256": "9683d7a4285f6bbd26bf15e81d8d67089aad4f7904b126c8288384abf020eb6e"
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/01-empty-desktop.png",
+      "bytes": 200908,
+      "sha256": "2b9b38123e51768be67dd5dc7888800b712a03732b990cbcf570cd1e3a633d10"
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/test-failed-1.png",
+      "bytes": 192419,
+      "sha256": "d30ca66008b1c2603d13db2a2917ef8804020cebdd608b82a9b3317ff13cd19a"
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/video.webm",
+      "bytes": 6889495,
+      "sha256": "330543a7842467e435b17b1ee033030016dba5ee28fb6a34b7ea523c59170126"
+    },
+    {
+      "path": "research/final-qa/onyx-interrupted-checkpoints.json",
+      "bytes": 54323,
+      "sha256": "d2556e519b20bbca7a23a929f906e7f04f745e518362d560bdb1ef79dc42e3af"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-checkpoints.json",
+      "bytes": 251276,
+      "sha256": "1a7bf5b64b16fa15b823270811b5a672fb41b256ac374e2ebbb3ed2ef9457860"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-a-stale-public-read-visibly-disables-signing/video.webm",
+      "bytes": 516291,
+      "sha256": "1f5b71eb40347d91923b5887b922f6268b50e31746cc60d1dedb4b9044dfab15"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-source-outage-51b9c-d-never-fabricate-a-payment/video.webm",
+      "bytes": 514513,
+      "sha256": "8f610bfbc36b9cf480df68a6352e65206ebf402655f5880e2c3a56f7da870496"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/01-empty-desktop.png",
+      "bytes": 270527,
+      "sha256": "35ea83cb75577e4ab61698b5adaa3d3f24e4d91da95e1b1bdce0137480f3a433"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/02-exchanged-desktop.png",
+      "bytes": 376118,
+      "sha256": "6b740ad4e48a55a6e71fde8b2ae7616b2be77052d3f4bdeeadcf1565a817c5cc"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/03-mara-paid-desktop.png",
+      "bytes": 372175,
+      "sha256": "5e84fe87744b0cad7d7a273dd6b469c282b264806adb5c27eae097b6f58ea751"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/04-alice-independent-client.png",
+      "bytes": 199747,
+      "sha256": "8f5e3e4b583c4afd951783d641ca21050376daecaeb76caaeb380bfd8fd79003"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/06-alice-reward-paid.png",
+      "bytes": 206628,
+      "sha256": "d21355793676b56e3ae001a332ebe259b259a5d43b092eee73b88964bebdf6ea"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/reward-client-video/page@e4f47c87b1e5652e7aed42c5a7184882.webm",
+      "bytes": 2242675,
+      "sha256": "1820ac40bb1e77f01ac1a1dcfe17f9e69893eb7ebc4204dec7b18aada955fb4c"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/test-failed-1.png",
+      "bytes": 136028,
+      "sha256": "1df1f6d40c0072df4a4d4c2c7a245192db189acd978c2304b05f986b3cd28c2c"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/test-failed-2.png",
+      "bytes": 107560,
+      "sha256": "a011d4653cbd2a2e225fe38edb0900a1711151452f21e27c963d1f16f3a6c5ed"
+    },
+    {
+      "path": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice’s-retained-reward/video.webm",
+      "bytes": 6506147,
+      "sha256": "b7f3a2d32b5f2606bd98b236bd4c85a787ae76e1442090503157792dcf47909e"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695884-block.json",
+      "bytes": 39156,
+      "sha256": "40d815e865b6b1272b4f4286b56e897144d65872aab7b9022fa7f04f1fde0557"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695884-results.json",
+      "bytes": 878,
+      "sha256": "350c382e57a0f2e7e3f42560e1e065f11913ff72e851cefe955c0d73923589b2"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695891-block.json",
+      "bytes": 49581,
+      "sha256": "ad98289a94ce0f7575ca884d903ef1837fc1442beb61d274ea7005df33f34d13"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695891-results.json",
+      "bytes": 879,
+      "sha256": "235e0358e04df5bb2b5e97f2f96e925b9bc683942658689be88e886c108b30f6"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695908-block.json",
+      "bytes": 33908,
+      "sha256": "9af7d9ba5ff7ad16a78fff5cfeb8236e9aed8c996893610af8a0b68693557aba"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695908-results.json",
+      "bytes": 1404,
+      "sha256": "32de591627cc9c162cedacc5778db15f2d091ff64dd71bccb6e4962f4dff260d"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695909-block.json",
+      "bytes": 48474,
+      "sha256": "b62e3e1c9b42d99abb5468bc4fc88848a4480e8a49543009546c4118aa2cd880"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695909-results.json",
+      "bytes": 3383,
+      "sha256": "037d04afdc8d4d36b91aafdea209c13a2ddf22f333768580d1355fe3e9cc13d9"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695910-block.json",
+      "bytes": 34932,
+      "sha256": "f31c94820ced934742280341f3bb54c739748a90653179cfa8a0b6112f4d938f"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695910-results.json",
+      "bytes": 2527,
+      "sha256": "3e9fcdf35aaa9d8a374f730fcbf93ad44d2d9b4cfee0609c568238cb93041aac"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695911-block.json",
+      "bytes": 33912,
+      "sha256": "387ab8c7d5022cbc4af5d71aa08ab07336886c4c6e951751302bc549656dbe46"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695911-results.json",
+      "bytes": 1945,
+      "sha256": "736617a1bb5750f9ac29d372c22bcb13532c6e61d0e2622f81010addba408e82"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695912-block.json",
+      "bytes": 33968,
+      "sha256": "74eb161f673192cfb95f923230b3d0c1faf4dc1f6b56cac29a6fb8c8a4511eec"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695912-results.json",
+      "bytes": 1172,
+      "sha256": "95d44c581c2ed37b2a459e2a36ef9e3bd35d4e4e9f3680a4826477a8d3da819e"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695913-block.json",
+      "bytes": 48446,
+      "sha256": "acc9fc625de01b6311fdfe97fd08ae382d6a48822b451990101335e2656e3247"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695913-results.json",
+      "bytes": 4330,
+      "sha256": "5d9478ec5a45d8cb8c86d33e797b0c98d3a23145080cc67d4d17df48965ea129"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695914-block.json",
+      "bytes": 33912,
+      "sha256": "56136339246795cb824aa909489d99cc1ddd908037876701115432c6cf084953"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695914-results.json",
+      "bytes": 1945,
+      "sha256": "7e937e05f64d0f8f809395319a1d6982de0c1cd593222b887f47338307676da7"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695915-block.json",
+      "bytes": 48386,
+      "sha256": "c5bf53099d78aa46833db9f1cba3867a2c10b4166bf4e5b9336bc6739dcce1ed"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695915-results.json",
+      "bytes": 5040,
+      "sha256": "c68e3de5364ea719659ff13e281c4108ee1ec6b7132156fba96665f80ba626c3"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695916-block.json",
+      "bytes": 33968,
+      "sha256": "ab20da60d9df93082890764a26bc3800bb3452f53e7427caeb6df4e4bba0f17a"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695916-results.json",
+      "bytes": 1172,
+      "sha256": "2fd6e455b4cb8c9960c4d56bb0203af243098ffda29c86545a74ca16640957e8"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695917-block.json",
+      "bytes": 34433,
+      "sha256": "5fe00c5c1ee908a8fb071a8522ffd8fb448002d26a4998a9078e20cd94836955"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695917-results.json",
+      "bytes": 1144,
+      "sha256": "8ae2ba31eb307efda5b4d8808c254bd4ccac841d8268cab2a041a66e246fe914"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695918-block.json",
+      "bytes": 34517,
+      "sha256": "5be1b2cc06195afe638de5ebb1aab8afbe40ff4634b9464af3af900370677b73"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695918-results.json",
+      "bytes": 880,
+      "sha256": "443329373ea8c7fc97eee2b6e0c0d6eb6582f85237f64a1c5fd7a67d1e8efcad"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695919-block.json",
+      "bytes": 34517,
+      "sha256": "cd8d5094d3533685ae90624fd34e9f28d225e40e9392ab86ecdabb18c8ef4a29"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695919-results.json",
+      "bytes": 880,
+      "sha256": "5bccfe9c07fc783ccb4e2f297758404a08562395a322aba66c577956140d2355"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695920-block.json",
+      "bytes": 49007,
+      "sha256": "a6328a57e8c0062febb999c8700a50edece8143cff7c5f839115562317493e99"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695920-results.json",
+      "bytes": 4657,
+      "sha256": "4622cae4e37c0e2441d7c559ef09c3eb974dbabd5b8716f616cefa9da1626588"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695969-block.json",
+      "bytes": 34406,
+      "sha256": "139a09b540f396b4385f53442bac9ad5d012ec0f150e5b10cea90aca4264d70a"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695969-results.json",
+      "bytes": 1434,
+      "sha256": "3a227b83cb6ac0cb877cedb76642e73298a6001b3d6c2be6377509b8f53291ae"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695970-block.json",
+      "bytes": 33716,
+      "sha256": "5b200e669b80a6c6e7246a36bdbfa144a745206a6247c7d0cfa144c4ef485a0d"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695970-results.json",
+      "bytes": 880,
+      "sha256": "425f4e6be410703e981ce71b4f4a449da735524201d92e6d1281373e00729e43"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695971-block.json",
+      "bytes": 33884,
+      "sha256": "b0dd85527a7c6fefc8cd282e33cb23deb4639957b57a795282cf1d9ccc8d9315"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695971-results.json",
+      "bytes": 880,
+      "sha256": "9a856d65f6c707a744867adf050353149b6801d12529098e7a235cbb3f021f99"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695972-block.json",
+      "bytes": 33904,
+      "sha256": "eaf77238792082daebe85aba6283cc488e201d32febe77e423a655f6091d7879"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695972-results.json",
+      "bytes": 1684,
+      "sha256": "31bfecc33d7fef4136217facee15a3adde5c8bf71c592ddace68f45129bf069e"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695973-block.json",
+      "bytes": 33904,
+      "sha256": "2eb97c18d7b9170cff92b2be1cdef05101fe617203446ae87745cc1e8d6124f7"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695973-results.json",
+      "bytes": 2153,
+      "sha256": "a7a2b5eb211c0209ff6d76b8c9ce1209863ed6003383bcd04e894476e1d7ccca"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695975-block.json",
+      "bytes": 33824,
+      "sha256": "d187bc4bfc8f5e18f7abcc9a932a9ef76ed550f9845345b7d2981c6a91576829"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695975-results.json",
+      "bytes": 2417,
+      "sha256": "364ff56d6f8eaef984301e41b801f1e25fcf5304b81ebf17adf320f98f4d8104"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695976-block.json",
+      "bytes": 34908,
+      "sha256": "5bb1f11c2b6c455764c5f2515147a1bd035f04146677c2652dc4ee7d6dba9e65"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1695976-results.json",
+      "bytes": 1724,
+      "sha256": "5d619b3b9f3d9f4276a5d6fe6b67cb6b97607157a82933c69a569c7169b6712a"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1696091-block.json",
+      "bytes": 34521,
+      "sha256": "fa27dc3905575d666d1b499e9a255242a58d5979159e3b876888d70d46967e68"
+    },
+    {
+      "path": "research/final-qa/public-deployment/blocks/1696091-results.json",
+      "bytes": 1672,
+      "sha256": "3a325c1536eacb9f32814c3f00b35ff233ea12f2672525c168c4b801481faeea"
+    },
+    {
+      "path": "research/final-qa/public-deployment/config.json",
+      "bytes": 539,
+      "sha256": "d38e3092f6868b9053adc08f9a44e0a28e38547101b456dd9f75175e40ab4689"
+    },
+    {
+      "path": "research/final-qa/public-deployment/package-manifest.json",
+      "bytes": 1121,
+      "sha256": "a39a3148b6e975583df0469f5a9419815d8c06ed3a147982e427b4de4918714e"
+    },
+    {
+      "path": "research/final-qa/public-deployment/packages/standby/gnomod.toml",
+      "bytes": 83,
+      "sha256": "ee4c0038901df19fb8613e23336f0bb4d878669355d8932b69327dac737fca86"
+    },
+    {
+      "path": "research/final-qa/public-deployment/packages/standby/standby.gno",
+      "bytes": 11624,
+      "sha256": "f4aaf4d0018e08a8d4aedc02f2a17d611ae6d124cb1d50e4e5adf08c19db8d61"
+    },
+    {
+      "path": "research/final-qa/public-deployment/packages/standby_source/gnomod.toml",
+      "bytes": 90,
+      "sha256": "bb91cca2c7fea5779c722cbcb7b2f8dd81c0ae2db9f585eba20191edefdd221c"
+    },
+    {
+      "path": "research/final-qa/public-deployment/packages/standby_source/source.gno",
+      "bytes": 3784,
+      "sha256": "bcdcfb4b0f497abe52d3e2329c89c94c41e2e7796f707159f95414a3a6cb9e05"
+    },
+    {
+      "path": "research/final-qa/public-deployment/standby-initial-state.json",
+      "bytes": 144,
+      "sha256": "d75e9fc84bcf66c6110c400374e80869e51e4fc5a34f810d9851fddbabfcfd5e"
+    },
+    {
+      "path": "research/final-qa/public-deployment/standby_source-initial-state.json",
+      "bytes": 243,
+      "sha256": "05f7e624fff42bd601ad0756ff1f3bc5b00dee8ce273b161f182fbe551720311"
+    },
+    {
+      "path": "research/final-qa/public-deployment/verification.json",
+      "bytes": 18080,
+      "sha256": "5b36141a32031395c74bc4da1a9776b340c2794b000a29c6a5c84dc11f84aa0d"
+    },
+    {
+      "path": "research/final-qa/standby-captioned-demo.mp4",
+      "bytes": 1888311,
+      "sha256": "9d124cfabea54308f8601e07a7adfb14ad4dcdefaa33daf9b467611efccb2552"
+    },
+    {
+      "path": "research/final-qa/video-edit/edit-manifest.json",
+      "bytes": 5718,
+      "sha256": "4575016e77e750b8be788d97f9105815a2407c6a290274c12d1079998227b8e9"
+    },
+    {
+      "path": "research/final-qa/video-edit/paid.png",
+      "bytes": 191958,
+      "sha256": "27e8e943fedeaf213106d9e13f5245bce750146aa4aabd5d30ff04d7f00b5152"
+    },
+    {
+      "path": "research/final-qa/video-edit/render.py",
+      "bytes": 5280,
+      "sha256": "c152ec331d715cd6621a4f0830d3bff8344b0a4db5715bbf056daa99083aec48"
+    },
+    {
+      "path": "research/final-qa/video-edit/reward-paid.png",
+      "bytes": 123182,
+      "sha256": "0866bac7fab7d6f52f287f2d3725e5d583e5aa5d77ea4b03fb92dc4235dc0f56"
+    },
+    {
+      "path": "research/final-qa/video-edit/reward-receipt.png",
+      "bytes": 79266,
+      "sha256": "a0b37f6926e3b67b445e1940f91a844a4513922f5a6d9d348662d1f3e2e94ee2"
+    },
+    {
+      "path": "scripts/analyze-economics.mjs",
+      "bytes": 4236,
+      "sha256": "7d5e5d1e8f6cad73dd642e7b964bc0ab9d6b3504eea2eceb78f965e142c2752e"
+    },
+    {
+      "path": "scripts/chain.mjs",
+      "bytes": 11411,
+      "sha256": "858945c45be5deba99013cf83c0e2217d02d8f1f3c0df1bc17ba0d0511e3a084"
+    },
+    {
+      "path": "scripts/dev.mjs",
+      "bytes": 535,
+      "sha256": "f6f934a716daeb2397aa5f48f4f15c3260dd10dececeaf4464e70c7feebf6b43"
+    },
+    {
+      "path": "scripts/export-release.mjs",
+      "bytes": 19050,
+      "sha256": "c25134221143f96f7dce8505e3e6a1675b5d8b3c2ee4de02a6a96bd84ac6ca97"
+    },
+    {
+      "path": "scripts/native.mjs",
+      "bytes": 6022,
+      "sha256": "b9fe5c0125dc8da3278605cffd8cec9af9d62386a3a2f5d2ffc0978a6c369b55"
+    },
+    {
+      "path": "scripts/onyx.mjs",
+      "bytes": 7188,
+      "sha256": "062bcd80a83e80bb6c9f9053251de45a3a81191815679f07246dcd37becb29c7"
+    },
+    {
+      "path": "scripts/prepare-judge.mjs",
+      "bytes": 894,
+      "sha256": "66d172574acab0bcea0371ca612c79c60a081622c133e42d7640572f234dd81d"
+    },
+    {
+      "path": "scripts/render-submission-film.py",
+      "bytes": 11088,
+      "sha256": "be4ab646e8b94a6a99624f2a78e285c2390ab3486a55d52d062de47956da6387"
+    },
+    {
+      "path": "scripts/test-chain.mjs",
+      "bytes": 872,
+      "sha256": "19643e0b8bd8e7a0ff6788d88ece3e00e6aaab1992d77a79769d85487cede4ee"
+    },
+    {
+      "path": "scripts/test-e2e.mjs",
+      "bytes": 2749,
+      "sha256": "61e0154ad786a13ef00a59db0a28b70af6f489842e4bba1c3c2850236fec482a"
+    },
+    {
+      "path": "scripts/toolchain.mjs",
+      "bytes": 2136,
+      "sha256": "ea3e2afb18d01ec719cd0295bd1d3e91fa73c71c7084418162473197e94a1b2c"
+    },
+    {
+      "path": "scripts/verify-evidence.mjs",
+      "bytes": 10308,
+      "sha256": "a3eb05dae10e58283ce6355c5af09bbc19e18ee8e4019d83d4a9ff16beb2cbef"
+    },
+    {
+      "path": "scripts/verify-source-port.mjs",
+      "bytes": 3953,
+      "sha256": "3cfbb471f1450e5d32b37dc6e4ce8cf6c2c1e32e9f8ec928e4e5193297c05050"
+    },
+    {
+      "path": "server/application-recovery.ts",
+      "bytes": 24733,
+      "sha256": "e66840a1d7c3f68c9b833f958386c6c586ba8e8256b0b110ae41b8fb91340ec5"
+    },
+    {
+      "path": "server/application.ts",
+      "bytes": 13589,
+      "sha256": "97246cbd378c08407f66367ee24c66acfc399360072edb1a55b31ebf44b88b30"
+    },
+    {
+      "path": "server/chain.ts",
+      "bytes": 12208,
+      "sha256": "268b11794169f73b93f1a10f7363951413fbed3099958f4f5ea2640813a0fad5"
+    },
+    {
+      "path": "server/http.ts",
+      "bytes": 5290,
+      "sha256": "c17b66f1cbfae42759d261f276a192c330bbe76246071f3ef5703fa4f6b7828e"
+    },
+    {
+      "path": "server/index.ts",
+      "bytes": 329,
+      "sha256": "4c5029342648fed52d93943db4619a544af3966e22f5b2db3297a259f0c0d5b1"
+    },
+    {
+      "path": "server/native-cost.ts",
+      "bytes": 8894,
+      "sha256": "4aa0d8681f8f59564a3a0985a635559e563a3a0b07e003669ca42c80f10a651e"
+    },
+    {
+      "path": "server/receipts.ts",
+      "bytes": 10459,
+      "sha256": "d71de468e3d898b84dccecb2d7928f9b01bf297666e9ddbdbf12a555dcdecb16"
+    },
+    {
+      "path": "shared/deployment-costs.ts",
+      "bytes": 12255,
+      "sha256": "9b6542a609e4ec3fbbfb2184ede60c0c1521d23de44a469833325cd44775ca4d"
+    },
+    {
+      "path": "shared/economics.ts",
+      "bytes": 24259,
+      "sha256": "de1a6bfc6ecbebc3359f4213cbba25143fb48149c22bd8792a0b409cfa48c67b"
+    },
+    {
+      "path": "shared/flow-consistency.ts",
+      "bytes": 44772,
+      "sha256": "02e140baaad5fee65a8a70215df556c355d7dd36ce7b445ad9c7a849bc931ec8"
+    },
+    {
+      "path": "shared/health.ts",
+      "bytes": 2750,
+      "sha256": "09bd4d3bc2dd5859be2dda1f586cba303bd1d6f74deb6de6293f9f4667e09727"
+    },
+    {
+      "path": "shared/model.ts",
+      "bytes": 4292,
+      "sha256": "4cb067da276b4ed2475e9ab476e8c579352efd9714867367828e6b395082f747"
+    },
+    {
+      "path": "shared/realm-address.ts",
+      "bytes": 1783,
+      "sha256": "a6d5b04d16933c79a46d9bc09f1e505689bd18917b408fe7057cf344844b3753"
+    },
+    {
+      "path": "tests/api.test.ts",
+      "bytes": 1736,
+      "sha256": "be1074e1e38e087021832008f68277b3298933cd456ae80818cfb0a3ebf89262"
+    },
+    {
+      "path": "tests/application-recovery.test.ts",
+      "bytes": 45262,
+      "sha256": "54720c6d5dcfba0f5870f9335184a5a702e3672922fa7432ac4944c074c415c6"
+    },
+    {
+      "path": "tests/browser/attribution.spec.ts",
+      "bytes": 1583,
+      "sha256": "486d2752175fcb94e0121714c08ce502b128e1bfcf59edbe588292bbff3e1144"
+    },
+    {
+      "path": "tests/browser/judge-bytes.spec.ts",
+      "bytes": 1522,
+      "sha256": "f6f6a707ce29dcb405fe240a952c1e19304affa0f96cd3f56ad0f24cd0e934ae"
+    },
+    {
+      "path": "tests/browser/judge-economics.spec.ts",
+      "bytes": 7915,
+      "sha256": "3ec4cc767de9d3a4d2d44abb23198c2074ef9f070523995ba6fe10ecacda674e"
+    },
+    {
+      "path": "tests/browser/judge-layout.spec.ts",
+      "bytes": 4311,
+      "sha256": "502cf6efc8e0ac917d6861c42349fb080567a646a85c7f0de7d47d49a9690cb8"
+    },
+    {
+      "path": "tests/browser/judge-lifecycle.spec.ts",
+      "bytes": 9907,
+      "sha256": "15adba8e2acf417f28865bc5fc616c30a85694d72950d484e42d22d6b2bb0320"
+    },
+    {
+      "path": "tests/browser/judge-states.spec.ts",
+      "bytes": 3604,
+      "sha256": "26d2c2437ad382e8e477ddfd846010ea5e19bcef5665d2c2a2dee89be7a751b9"
+    },
+    {
+      "path": "tests/browser/judge.spec.ts",
+      "bytes": 4104,
+      "sha256": "b2b37845edacfafbcb666ae33da1818628d1f0d40ddb8f779098de2a81fd341b"
+    },
+    {
+      "path": "tests/browser/live-health.spec.ts",
+      "bytes": 1123,
+      "sha256": "acdfe5c31625005c1abc39c6ccffe71c077a13b3bd0448deddf50d1cba59ead3"
+    },
+    {
+      "path": "tests/browser/live-keyboard.spec.ts",
+      "bytes": 1285,
+      "sha256": "ff5adb4cde9bbf14356b78b9f71d9457a5c57a9c45ce1e5632a25b72d1cce6fe"
+    },
+    {
+      "path": "tests/browser/local-revoke.spec.ts",
+      "bytes": 27327,
+      "sha256": "e4c5b23f9394bfd58131e1ef2e5f7f9a595078b0f2246287a79b1771d305ccb2"
+    },
+    {
+      "path": "tests/browser/public-recovery.spec.ts",
+      "bytes": 5304,
+      "sha256": "a33b88a7379992bd0666fbcb2dd2ace97fd9f4751ad1febb6c154616cc4c3bcc"
+    },
+    {
+      "path": "tests/browser/revoke.spec.ts",
+      "bytes": 7106,
+      "sha256": "9d771460a940e3122f8c9d8514192ad52f97b7a68929295a1789b39b00e6c96a"
+    },
+    {
+      "path": "tests/browser/transaction-outcome.spec.ts",
+      "bytes": 6658,
+      "sha256": "f379bb0af0ed0010b1d7febb87bb3f3d4b26abd39b4fb709506e05f5aaad14d6"
+    },
+    {
+      "path": "tests/browser/winning-flow.spec.ts",
+      "bytes": 16709,
+      "sha256": "a9f1e50bbaa83ba07d2a669485ab44d7e4e6d202d9aa870072e2147633236e7b"
+    },
+    {
+      "path": "tests/chain-health-application.test.ts",
+      "bytes": 16069,
+      "sha256": "25fc9fee918669e6d65943c744b326624ce6c43ddc9edb3d966b619d8f9bbef0"
+    },
+    {
+      "path": "tests/chain-health.test.ts",
+      "bytes": 4144,
+      "sha256": "338a62e5a1cb10e5eb58ec4d1e09aa5ff1cd16f1d0a92708bf46b09bed294493"
+    },
+    {
+      "path": "tests/chain-launcher-cleanup.test.ts",
+      "bytes": 12286,
+      "sha256": "8d88aa49bc64fb0dd9cc0afd94a8100a71b42cca1f4c2b8c20853d135fa87fe6"
+    },
+    {
+      "path": "tests/chain-launcher.test.ts",
+      "bytes": 38510,
+      "sha256": "7029bc1351ad3ceb2cbab60b2b0b3b374a6b86b4cb02f0930d457f9abca8bf86"
+    },
+    {
+      "path": "tests/deployment-costs.test.ts",
+      "bytes": 13063,
+      "sha256": "08dd9dd2649cc9fbcb123e610cfb2815c74aedc45afe4b63774dc613abeba820"
+    },
+    {
+      "path": "tests/e2e-selection.test.ts",
+      "bytes": 4882,
+      "sha256": "1c21421d5e99e45079835bb50d6335779fa669fce886b54df34688a4ce104ab1"
+    },
+    {
+      "path": "tests/economics.test.ts",
+      "bytes": 28724,
+      "sha256": "6667d2688b5f6d3b2f0fbf90f2cf3fe931428c0807f1896fe35d442c0b2f7fd0"
+    },
+    {
+      "path": "tests/financial-evidence.test.ts",
+      "bytes": 34407,
+      "sha256": "fd815c1330467225cea62a1015affe30b08f2b308651d6321f7af9d944c224e0"
+    },
+    {
+      "path": "tests/flow-transitions.test.ts",
+      "bytes": 19766,
+      "sha256": "f001f44bf31e542e03662e83a3e07713d2c0a305a137cf681a0bf02fdc30fee2"
+    },
+    {
+      "path": "tests/http-reliability.test.ts",
+      "bytes": 12982,
+      "sha256": "bef1865c34c0a1cb8ebdaf8888b89c502c24c36b155c49bf3600063073830b68"
+    },
+    {
+      "path": "tests/judge-costs.test.ts",
+      "bytes": 7595,
+      "sha256": "bbc740be980fd25432ec5c633d1350f2d2863563cf8d0bac3628e3f44c52cb10"
+    },
+    {
+      "path": "tests/judge-release.test.ts",
+      "bytes": 376,
+      "sha256": "552977885301a06eb2dd13c86ec379fedf43de2845639387b5a89a400d374e3b"
+    },
+    {
+      "path": "tests/license-prose.test.ts",
+      "bytes": 1596,
+      "sha256": "a8a4277e82a272acfd49aad873f6ef6a761337e3720d884f2502b1cc9b57b0bb"
+    },
+    {
+      "path": "tests/native-cost.test.ts",
+      "bytes": 17390,
+      "sha256": "d4b1579dfe6487d78b5c1cae026231efd2645b04f9d38c6837415fc7e8e463c2"
+    },
+    {
+      "path": "tests/native-run-recovery.test.ts",
+      "bytes": 10988,
+      "sha256": "42ab67801ddf5c46bd5c606a767cb9d43e2bb646614046db275057209f016c58"
+    },
+    {
+      "path": "tests/native/source-port.test.ts",
+      "bytes": 8290,
+      "sha256": "73cd249c1a1e1c5d144589991c2fa617a6c2611cda4f563f1b87ed25209ad09a"
+    },
+    {
+      "path": "tests/postfix-chronology.test.ts",
+      "bytes": 13209,
+      "sha256": "b17ffe5e0549311149f20065d81ad123a1e82b62e0e6e24b7f5c4349467916c3"
+    },
+    {
+      "path": "tests/postfix-contribution.test.ts",
+      "bytes": 2415,
+      "sha256": "2e9a9f31247d836583492d25b9dba630f5325dfaeef08d2d4556acd52a6ced64"
+    },
+    {
+      "path": "tests/postfix-docs.test.ts",
+      "bytes": 7635,
+      "sha256": "a57f4b0aae3b7228cb14e17b11bbc24aabe6d0fd2bb50dc1fc040f8b4546f6bc"
+    },
+    {
+      "path": "tests/postfix-equivalence-inputs.test.ts",
+      "bytes": 9345,
+      "sha256": "0e121af5ec0ca67d4e0af7b8fefbbe2fb54527bb018c6bcc097dde4d9ddd7719"
+    },
+    {
+      "path": "tests/postfix-receipt-cost.test.ts",
+      "bytes": 18434,
+      "sha256": "911b2e9f7156a67f9e3f30da4e79832b9687fae8162392f5ff0436e1495df028"
+    },
+    {
+      "path": "tests/postfix-time-types.test.ts",
+      "bytes": 9343,
+      "sha256": "6180d1ce3ab3c16436bb0858c1cffe8132c73955b43bd518ce56eaefe8fd4d1f"
+    },
+    {
+      "path": "tests/postfix-timestamp-equivalence.test.ts",
+      "bytes": 14125,
+      "sha256": "d3bb9aaa6044f099514e94d2cddb603d9c6b43900870c65682f1291251444716"
+    },
+    {
+      "path": "tests/readme-reproduction.test.ts",
+      "bytes": 14596,
+      "sha256": "7f64520df1c051fae4ceff0fa7e008ddced6caa0b8abc9dc87de20aac56b6648"
+    },
+    {
+      "path": "tests/realm-address.test.ts",
+      "bytes": 2046,
+      "sha256": "09992f7975de3d66cfcb2b3de2ba7d8a1078641fb1b510d0e843c072a474ed11"
+    },
+    {
+      "path": "tests/receipt-boundary-final.test.ts",
+      "bytes": 16992,
+      "sha256": "efeee0f5f5880ddb9ab9e30317e5c6017a5b42eb21a07dc4dc6a571613078f1b"
+    },
+    {
+      "path": "tests/receipt-cost.test.ts",
+      "bytes": 33693,
+      "sha256": "64121eff332818190ce0f78c3ead956d37f6defc0279d28eeb58a8e4c7303914"
+    },
+    {
+      "path": "tests/receipt-journal-cleanup.test.ts",
+      "bytes": 5874,
+      "sha256": "3e76a0d76b72aa636b459744cbf1fb6b1bb5cf85d7b06da02d170f9fb5c4ef9d"
+    },
+    {
+      "path": "tests/receipt-journal.test.ts",
+      "bytes": 20259,
+      "sha256": "cd43c0ce5264d33405900ac98669c6affd532c18ff8190e4ef9ef3c369685870"
+    },
+    {
+      "path": "tests/receipts.test.ts",
+      "bytes": 9386,
+      "sha256": "ed1511c5fce4c89e14fc4e6021d63e5a34776fcab0558427de934b76ae0d344e"
+    },
+    {
+      "path": "tests/release-export.test.ts",
+      "bytes": 22401,
+      "sha256": "3b442faa3101bfc31f3b7347040eb214fd33321e709f80eafcce4ea7433c2514"
+    },
+    {
+      "path": "tests/revoke.test.ts",
+      "bytes": 8895,
+      "sha256": "027c51d1d30bf6ff687590b3622592ad9fea010ed9d19d17d5585a12abff84de"
+    },
+    {
+      "path": "tests/setup-preflight.test.ts",
+      "bytes": 12096,
+      "sha256": "f7de4d5857cfb37f0070dc23e2fd8eb52bf70ba9223511a983d8f94fe0fc21f7"
+    },
+    {
+      "path": "tests/submission-persistence.test.ts",
+      "bytes": 17270,
+      "sha256": "c65e3626563ce276f8ba9903c9cde759b2447ab4a696dd1833721ec0aa89605b"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 461,
+      "sha256": "64a29232fc58021ac52fdeb6766523462d358d8194c9d1454e8ea7ee0eaafa97"
+    },
+    {
+      "path": "vite.config.ts",
+      "bytes": 358,
+      "sha256": "c175b10b1b7fc71257a7a9480f29a15ed2c023e00f83bae67b41524d75aac0cb"
+    }
+  ],
+  "metadataSha256": "b0bd55f46af3f4a07f5a60e553b35c7f51ae6fb533bff7b2815a533062371bd4"
+}

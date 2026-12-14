@@ -1,0 +1,4 @@
+=== RUN   TestOriginalBeneficiaryKeepsSourceIdentity
+--- PASS: TestOriginalBeneficiaryKeepsSourceIdentity (0.01s)
+--- GAS:  7621374
+ok      . 	2.02s

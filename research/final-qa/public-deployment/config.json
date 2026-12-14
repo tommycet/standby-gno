@@ -1,0 +1,14 @@
+{
+  "chainId": "onyx-1",
+  "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+  "sourcePath": "gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby_source",
+  "realmPath": "gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby",
+  "accounts": {
+    "operator": "g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4",
+    "mara": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+    "alice": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+    "bob": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y"
+  },
+  "deployed": true,
+  "displayDenom": "mGNOT"
+}

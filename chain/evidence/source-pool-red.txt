@@ -1,0 +1,6 @@
+source_test.gno:7:2: undefined: FundRewards (code=gnoTypeCheckError)
+source_test.gno:8:23: undefined: Render (code=gnoTypeCheckError)
+source_test.gno:8:76: undefined: Render (code=gnoTypeCheckError)
+FAIL    . 	1.85s
+FAIL
+FAIL: 0 build errors, 1 test errors

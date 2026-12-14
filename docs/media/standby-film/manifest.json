@@ -1,0 +1,153 @@
+{
+  "description": "Captioned explanatory re-edit of the real recovered December 7 Onyx run. Two labelled evidence-summary cards; archived footage and paid-state/receipt captures. Some final clip frames are held. No new execution, narration, timing measurement or chain write.",
+  "evidenceSha256": "93149680c9caa7dde58f7817e46a9a9d36e6c276fb91eb7bb60048d03dc109c6",
+  "originalFilmSha256": "9d124cfabea54308f8601e07a7adfb14ad4dcdefaa33daf9b467611efccb2552",
+  "scenes": [
+    {
+      "scene": "need",
+      "source": "docs/media/standby-film/need.png",
+      "sourceSha256": "c4227f4a816331937b2e0742ca9a8f2d89a6183c310ae15e4d544fb7091bca4c",
+      "startSeconds": 0,
+      "durationSeconds": 8,
+      "still": true,
+      "title": "",
+      "caption": "",
+      "segment": "00-need.mp4",
+      "presentation": "summary card",
+      "heldFinalFrame": false
+    },
+    {
+      "scene": "bargain",
+      "source": "docs/media/standby-film/bargain.png",
+      "sourceSha256": "6a35a8bf412cd89f066396b37cbcc0eda68ea4a7f996980d6d60894166030ba3",
+      "startSeconds": 0,
+      "durationSeconds": 12,
+      "still": true,
+      "title": "",
+      "caption": "",
+      "segment": "01-bargain.mp4",
+      "presentation": "summary card",
+      "heldFinalFrame": false
+    },
+    {
+      "scene": "consent",
+      "source": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "330543a7842467e435b17b1ee033030016dba5ee28fb6a34b7ea523c59170126",
+      "startSeconds": 38,
+      "durationSeconds": 8,
+      "still": false,
+      "title": "Three exact grants. Separately funded compensation.",
+      "caption": "Actual archived consent footage.\nThe source principal is not spent as compensation.",
+      "segment": "02-consent.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": true
+    },
+    {
+      "scene": "exchange",
+      "source": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "330543a7842467e435b17b1ee033030016dba5ee28fb6a34b7ea523c59170126",
+      "startSeconds": 46,
+      "durationSeconds": 8,
+      "still": false,
+      "title": "The rights moved. Principal is not paid yet.",
+      "caption": "65 earlier; 35 later.\nAlice and Bob take later rights.\nNo early source redemption.",
+      "segment": "03-exchange.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": true
+    },
+    {
+      "scene": "fee",
+      "source": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "b7f3a2d32b5f2606bd98b236bd4c85a787ae76e1442090503157792dcf47909e",
+      "startSeconds": 24,
+      "durationSeconds": 8,
+      "still": false,
+      "title": "Change only the fee: refused. Original terms: accepted.",
+      "caption": "Same proof batch.\nSame attached payment.\nRefusal still costs a chain fee.",
+      "segment": "04-fee.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": true
+    },
+    {
+      "scene": "collection",
+      "source": "research/final-qa/onyx-reward-interruption-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
+      "sourceSha256": "b7f3a2d32b5f2606bd98b236bd4c85a787ae76e1442090503157792dcf47909e",
+      "startSeconds": 28,
+      "durationSeconds": 7,
+      "still": false,
+      "title": "Actual source maturity, then collection.",
+      "caption": "Elapsed-time cut.\nNo chain-clock acceleration.\nWhole sources fund the tagged payouts and rewards.",
+      "segment": "05-collection.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": true
+    },
+    {
+      "scene": "principal",
+      "source": "research/final-qa/video-edit/paid.png",
+      "sourceSha256": "27e8e943fedeaf213106d9e13f5245bce750146aa4aabd5d30ff04d7f00b5152",
+      "startSeconds": 0,
+      "durationSeconds": 9,
+      "still": true,
+      "title": "Mara received 65 mGNOT gross principal.",
+      "caption": "Native receipt: block 1695975.\nBob retains a tagged 5 reserve.\nAt this recorded point, later 100 is uncollected.",
+      "segment": "06-principal.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": false
+    },
+    {
+      "scene": "reward",
+      "source": "research/final-qa/video-edit/reward-paid.png",
+      "sourceSha256": "0866bac7fab7d6f52f287f2d3725e5d583e5aa5d77ea4b03fb92dc4235dc0f56",
+      "startSeconds": 0,
+      "durationSeconds": 12,
+      "still": true,
+      "title": "Alice: zero original principal. Her reward still paid.",
+      "caption": "A principal holder collected the source first.\nThen Alice withdrew the funded 2 reward through another client.\nBoth clients are team-authored.",
+      "segment": "07-reward.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": false
+    },
+    {
+      "scene": "receipt",
+      "source": "research/final-qa/video-edit/reward-receipt.png",
+      "sourceSha256": "a0b37f6926e3b67b445e1940f91a844a4513922f5a6d9d348662d1f3e2e94ee2",
+      "startSeconds": 0,
+      "durationSeconds": 10,
+      "still": true,
+      "title": "The reward committed. The receipt was recovered.",
+      "caption": "Block 1695976, index 2.\n2,000 ugnot paid to Alice.\nRead-only reconciliation: no second payment.",
+      "segment": "08-receipt.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": false
+    },
+    {
+      "scene": "close",
+      "source": "research/final-qa/video-edit/reward-paid.png",
+      "sourceSha256": "0866bac7fab7d6f52f287f2d3725e5d583e5aa5d77ea4b03fb92dc4235dc0f56",
+      "startSeconds": 0,
+      "durationSeconds": 8,
+      "still": true,
+      "title": "Her principal moved. The original reward stayed hers.",
+      "caption": "Recorded prototype, not market demand.\nAll public source dates have now passed.\nInspect exact snapshots and native receipts.",
+      "segment": "09-close.mp4",
+      "presentation": "archived footage/state beside explanatory text",
+      "heldFinalFrame": false
+    }
+  ],
+  "output": "docs/media/standby-judge-film.mp4",
+  "sha256": "cad01d1b7e6c676eeed64e64028e82788a2b2f76ea1acc86da5b3180fe1483e5",
+  "metadata": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "format": {
+      "duration": "90.000000"
+    }
+  }
+}

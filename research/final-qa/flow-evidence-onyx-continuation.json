@@ -1,0 +1,3926 @@
+{
+  "verifiedAt": "2026-12-14T14:23:36.198Z",
+  "environment": "testnet",
+  "provenance": {
+    "kind": "continued live Onyx flow",
+    "startPoint": "The trace records the empty state, setup, all three authorizations, and the single successful main exchange.",
+    "proofBatch": "The separate proof batch expired before this continuation; it was left untouched. Fee refusal and control remain evidenced by the separately dated archived Onyx flow.",
+    "continuation": "Principal collection, reward withdrawal, and replay refusal were observed after resuming. The completed main exchange was not resubmitted."
+  },
+  "main": {
+    "laterId": "deposit-1",
+    "firstId": "deposit-2",
+    "secondId": "deposit-3",
+    "batchId": "batch-1"
+  },
+  "proof": {
+    "laterId": "deposit-4",
+    "firstId": "deposit-5",
+    "secondId": "deposit-6",
+    "batchId": "batch-2"
+  },
+  "earlyGuard": {
+    "executed": false,
+    "reason": "The live exchange was resumed after its earlier release time had passed. No early claim was submitted during this continuation."
+  },
+  "beforeExchange": {
+    "exchangePackageAddress": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+    "realm": {
+      "schemaVersion": 1,
+      "feeRecipient": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "bankBalance": "0",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "sourceId": "deposit-1",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "100000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-2",
+          "sourceId": "deposit-2",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-3",
+          "sourceId": "deposit-3",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "30000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-4",
+          "sourceId": "deposit-4",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "100000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-5",
+          "sourceId": "deposit-5",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-6",
+          "sourceId": "deposit-6",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "30000"
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "id": "batch-1",
+          "laterId": "deposit-1",
+          "firstId": "deposit-2",
+          "secondId": "deposit-3",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797255885",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [
+            "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl"
+          ],
+          "settled": false
+        },
+        {
+          "id": "batch-2",
+          "laterId": "deposit-4",
+          "firstId": "deposit-5",
+          "secondId": "deposit-6",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797256665",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": false
+        }
+      ]
+    },
+    "source": {
+      "schemaVersion": 1,
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "rewardModel": "prefunded fixture principal/20",
+      "bankBalance": "360000",
+      "rewardPool": "3000",
+      "liability": "357000",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-2",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-3",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "reward": "1500",
+          "collected": false
+        },
+        {
+          "id": "deposit-4",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-5",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-6",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "reward": "1500",
+          "collected": false
+        }
+      ]
+    },
+    "feeProof": null,
+    "network": {
+      "chainId": "onyx-1",
+      "environment": "testnet",
+      "label": "Onyx public testnet · scaled demo",
+      "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+      "realmPath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "height": "1855814",
+      "blockTime": "2026-12-14T13:43:31.463328325Z",
+      "catchingUp": false,
+      "observedAt": "2026-12-14T13:43:35.030Z",
+      "signerMode": "testnet-demo-keys",
+      "displayDenom": "mGNOT"
+    },
+    "accounts": {
+      "operator": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+      "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+      "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl"
+    },
+    "bankBalances": {
+      "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x": "29192700",
+      "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw": "3320000",
+      "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va": "4105000",
+      "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl": "4125000"
+    },
+    "fixtures": {
+      "main": {
+        "laterId": "deposit-1",
+        "firstId": "deposit-2",
+        "secondId": "deposit-3",
+        "batchId": "batch-1"
+      },
+      "proof": {
+        "laterId": "deposit-4",
+        "firstId": "deposit-5",
+        "secondId": "deposit-6",
+        "batchId": "batch-2"
+      }
+    },
+    "receipts": [
+      {
+        "hash": "v9zTDHP2CaxTbLGwRHpeWIpFH/nKC8yfQ+gyYhDF5HM=",
+        "height": "1855803",
+        "operation": "fund-source-rewards",
+        "actor": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+        "fee": "101000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+          "method": "FundRewards",
+          "args": [
+            "20000"
+          ],
+          "send": "20000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "20000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "k8Idq2mhEIM2KpEf2kfTWbWLQOYaQ7rTdMC90EVoSo0=",
+        "height": "1855804",
+        "operation": "originate-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "420800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "r75O7uqgPJ5bIceZpD/7and7sSWE6hueI+EBY3SzF3s=",
+        "height": "1855805",
+        "operation": "originate-main",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797255886"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "NTL5flMpPyzIYiGGhPbpvMvIvLfuH8Tq3N9p2LNaluU=",
+        "height": "1855806",
+        "operation": "originate-main",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797255886"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "jSlbWsOYPKo+XO3oT0lrmmIqzi+Xszko0Qk3d4JbYhU=",
+        "height": "1855807",
+        "operation": "propose-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "315800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-1",
+            "deposit-2",
+            "deposit-3",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797255885"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "xUPL8jf+xapIRlhzWFTLptSxT8XU/p+u6+tLKVMlMec=",
+        "height": "1855808",
+        "operation": "originate-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "LQvA+MWG6TkWBdigX9vxvslctZg5PLizZFoTpzwGKT4=",
+        "height": "1855809",
+        "operation": "originate-proof",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797256666"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "J9QPBDuomCNQZdxWpGeF/hoAJ+15F6UgL6CllVigyVU=",
+        "height": "1855810",
+        "operation": "originate-proof",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797256666"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "F27TZABrkuFs4uRh4+OLO2e7Xmi/EuILWCBTVf3yJag=",
+        "height": "1855811",
+        "operation": "propose-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "284400",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-4",
+            "deposit-5",
+            "deposit-6",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797256665"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "6oxzWkRxNZ7M6G4PkFBDo2xeXdZHyrAb4AIfnnCM3Aw=",
+        "height": "1855812",
+        "operation": "authorize-main-mara",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "101500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "0BoQODFOoH8JUYoJkf3mt4wnR8ZQGC7o4cO6tS9n920=",
+        "height": "1855813",
+        "operation": "authorize-main-alice",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "r8ivhyMUMg9YsUUYjc4HZIy0ZDdADfh/jFDuNnOkMKI=",
+        "height": "1855814",
+        "operation": "authorize-main-bob",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      }
+    ]
+  },
+  "exchanged": {
+    "exchangePackageAddress": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+    "realm": {
+      "schemaVersion": 1,
+      "feeRecipient": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "bankBalance": "0",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "sourceId": "deposit-1",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "35000"
+            },
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            },
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "25000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-2",
+          "sourceId": "deposit-2",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-3",
+          "sourceId": "deposit-3",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "5000"
+            },
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "25000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-4",
+          "sourceId": "deposit-4",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "100000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-5",
+          "sourceId": "deposit-5",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-6",
+          "sourceId": "deposit-6",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "30000"
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "id": "batch-1",
+          "laterId": "deposit-1",
+          "firstId": "deposit-2",
+          "secondId": "deposit-3",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797255885",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": true
+        },
+        {
+          "id": "batch-2",
+          "laterId": "deposit-4",
+          "firstId": "deposit-5",
+          "secondId": "deposit-6",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797256665",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": false
+        }
+      ]
+    },
+    "source": {
+      "schemaVersion": 1,
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "rewardModel": "prefunded fixture principal/20",
+      "bankBalance": "360000",
+      "rewardPool": "3000",
+      "liability": "357000",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-2",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-3",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "reward": "1500",
+          "collected": false
+        },
+        {
+          "id": "deposit-4",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-5",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-6",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "reward": "1500",
+          "collected": false
+        }
+      ]
+    },
+    "feeProof": null,
+    "network": {
+      "chainId": "onyx-1",
+      "environment": "testnet",
+      "label": "Onyx public testnet · scaled demo",
+      "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+      "realmPath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "height": "1855815",
+      "blockTime": "2026-12-14T13:43:34.792744128Z",
+      "catchingUp": false,
+      "observedAt": "2026-12-14T13:43:38.448Z",
+      "signerMode": "testnet-demo-keys",
+      "displayDenom": "mGNOT"
+    },
+    "accounts": {
+      "operator": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+      "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+      "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl"
+    },
+    "bankBalances": {
+      "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x": "29192800",
+      "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw": "3004400",
+      "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va": "4105900",
+      "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl": "4125600"
+    },
+    "fixtures": {
+      "main": {
+        "laterId": "deposit-1",
+        "firstId": "deposit-2",
+        "secondId": "deposit-3",
+        "batchId": "batch-1"
+      },
+      "proof": {
+        "laterId": "deposit-4",
+        "firstId": "deposit-5",
+        "secondId": "deposit-6",
+        "batchId": "batch-2"
+      }
+    },
+    "receipts": [
+      {
+        "hash": "v9zTDHP2CaxTbLGwRHpeWIpFH/nKC8yfQ+gyYhDF5HM=",
+        "height": "1855803",
+        "operation": "fund-source-rewards",
+        "actor": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+        "fee": "101000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+          "method": "FundRewards",
+          "args": [
+            "20000"
+          ],
+          "send": "20000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "20000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "k8Idq2mhEIM2KpEf2kfTWbWLQOYaQ7rTdMC90EVoSo0=",
+        "height": "1855804",
+        "operation": "originate-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "420800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "r75O7uqgPJ5bIceZpD/7and7sSWE6hueI+EBY3SzF3s=",
+        "height": "1855805",
+        "operation": "originate-main",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797255886"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "NTL5flMpPyzIYiGGhPbpvMvIvLfuH8Tq3N9p2LNaluU=",
+        "height": "1855806",
+        "operation": "originate-main",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797255886"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "jSlbWsOYPKo+XO3oT0lrmmIqzi+Xszko0Qk3d4JbYhU=",
+        "height": "1855807",
+        "operation": "propose-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "315800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-1",
+            "deposit-2",
+            "deposit-3",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797255885"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "xUPL8jf+xapIRlhzWFTLptSxT8XU/p+u6+tLKVMlMec=",
+        "height": "1855808",
+        "operation": "originate-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "LQvA+MWG6TkWBdigX9vxvslctZg5PLizZFoTpzwGKT4=",
+        "height": "1855809",
+        "operation": "originate-proof",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797256666"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "J9QPBDuomCNQZdxWpGeF/hoAJ+15F6UgL6CllVigyVU=",
+        "height": "1855810",
+        "operation": "originate-proof",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797256666"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "F27TZABrkuFs4uRh4+OLO2e7Xmi/EuILWCBTVf3yJag=",
+        "height": "1855811",
+        "operation": "propose-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "284400",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-4",
+            "deposit-5",
+            "deposit-6",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797256665"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "6oxzWkRxNZ7M6G4PkFBDo2xeXdZHyrAb4AIfnnCM3Aw=",
+        "height": "1855812",
+        "operation": "authorize-main-mara",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "101500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "0BoQODFOoH8JUYoJkf3mt4wnR8ZQGC7o4cO6tS9n920=",
+        "height": "1855813",
+        "operation": "authorize-main-alice",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "r8ivhyMUMg9YsUUYjc4HZIy0ZDdADfh/jFDuNnOkMKI=",
+        "height": "1855814",
+        "operation": "authorize-main-bob",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "iUigyYhmmQ55p9ygAQR4F6hI4Y94/HvTWGorCd37Adg=",
+        "height": "1855815",
+        "operation": "execute-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "314000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Execute",
+          "args": [
+            "batch-1",
+            "100"
+          ],
+          "send": "1600"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "1600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "amount": "900",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "amount": "600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "amount": "100",
+            "denom": "ugnot"
+          }
+        ]
+      }
+    ]
+  },
+  "challenged": {
+    "exchangePackageAddress": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+    "realm": {
+      "schemaVersion": 1,
+      "feeRecipient": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "bankBalance": "0",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "sourceId": "deposit-1",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "35000"
+            },
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            },
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "25000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-2",
+          "sourceId": "deposit-2",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-3",
+          "sourceId": "deposit-3",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "5000"
+            },
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "25000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-4",
+          "sourceId": "deposit-4",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "100000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-5",
+          "sourceId": "deposit-5",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-6",
+          "sourceId": "deposit-6",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "30000"
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "id": "batch-1",
+          "laterId": "deposit-1",
+          "firstId": "deposit-2",
+          "secondId": "deposit-3",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797255885",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": true
+        },
+        {
+          "id": "batch-2",
+          "laterId": "deposit-4",
+          "firstId": "deposit-5",
+          "secondId": "deposit-6",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797256665",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": false
+        }
+      ]
+    },
+    "source": {
+      "schemaVersion": 1,
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "rewardModel": "prefunded fixture principal/20",
+      "bankBalance": "360000",
+      "rewardPool": "3000",
+      "liability": "357000",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-2",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-3",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "reward": "1500",
+          "collected": false
+        },
+        {
+          "id": "deposit-4",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-5",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-6",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "reward": "1500",
+          "collected": false
+        }
+      ]
+    },
+    "feeProof": null,
+    "network": {
+      "chainId": "onyx-1",
+      "environment": "testnet",
+      "label": "Onyx public testnet · scaled demo",
+      "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+      "realmPath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "height": "1856477",
+      "blockTime": "2026-12-14T14:23:10.955228761Z",
+      "catchingUp": false,
+      "observedAt": "2026-12-14T14:23:17.566Z",
+      "signerMode": "testnet-demo-keys",
+      "displayDenom": "mGNOT"
+    },
+    "accounts": {
+      "operator": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+      "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+      "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl"
+    },
+    "bankBalances": {
+      "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x": "29192800",
+      "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw": "3004400",
+      "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va": "4105900",
+      "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl": "4125600"
+    },
+    "fixtures": {
+      "main": {
+        "laterId": "deposit-1",
+        "firstId": "deposit-2",
+        "secondId": "deposit-3",
+        "batchId": "batch-1"
+      },
+      "proof": {
+        "laterId": "deposit-4",
+        "firstId": "deposit-5",
+        "secondId": "deposit-6",
+        "batchId": "batch-2"
+      }
+    },
+    "receipts": [
+      {
+        "hash": "v9zTDHP2CaxTbLGwRHpeWIpFH/nKC8yfQ+gyYhDF5HM=",
+        "height": "1855803",
+        "operation": "fund-source-rewards",
+        "actor": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+        "fee": "101000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+          "method": "FundRewards",
+          "args": [
+            "20000"
+          ],
+          "send": "20000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "20000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "k8Idq2mhEIM2KpEf2kfTWbWLQOYaQ7rTdMC90EVoSo0=",
+        "height": "1855804",
+        "operation": "originate-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "420800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "r75O7uqgPJ5bIceZpD/7and7sSWE6hueI+EBY3SzF3s=",
+        "height": "1855805",
+        "operation": "originate-main",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797255886"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "NTL5flMpPyzIYiGGhPbpvMvIvLfuH8Tq3N9p2LNaluU=",
+        "height": "1855806",
+        "operation": "originate-main",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797255886"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "jSlbWsOYPKo+XO3oT0lrmmIqzi+Xszko0Qk3d4JbYhU=",
+        "height": "1855807",
+        "operation": "propose-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "315800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-1",
+            "deposit-2",
+            "deposit-3",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797255885"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "xUPL8jf+xapIRlhzWFTLptSxT8XU/p+u6+tLKVMlMec=",
+        "height": "1855808",
+        "operation": "originate-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "LQvA+MWG6TkWBdigX9vxvslctZg5PLizZFoTpzwGKT4=",
+        "height": "1855809",
+        "operation": "originate-proof",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797256666"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "J9QPBDuomCNQZdxWpGeF/hoAJ+15F6UgL6CllVigyVU=",
+        "height": "1855810",
+        "operation": "originate-proof",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797256666"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "F27TZABrkuFs4uRh4+OLO2e7Xmi/EuILWCBTVf3yJag=",
+        "height": "1855811",
+        "operation": "propose-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "284400",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-4",
+            "deposit-5",
+            "deposit-6",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797256665"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "6oxzWkRxNZ7M6G4PkFBDo2xeXdZHyrAb4AIfnnCM3Aw=",
+        "height": "1855812",
+        "operation": "authorize-main-mara",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "101500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "0BoQODFOoH8JUYoJkf3mt4wnR8ZQGC7o4cO6tS9n920=",
+        "height": "1855813",
+        "operation": "authorize-main-alice",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "r8ivhyMUMg9YsUUYjc4HZIy0ZDdADfh/jFDuNnOkMKI=",
+        "height": "1855814",
+        "operation": "authorize-main-bob",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "iUigyYhmmQ55p9ygAQR4F6hI4Y94/HvTWGorCd37Adg=",
+        "height": "1855815",
+        "operation": "execute-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "314000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Execute",
+          "args": [
+            "batch-1",
+            "100"
+          ],
+          "send": "1600"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "1600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "amount": "900",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "amount": "600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "amount": "100",
+            "denom": "ugnot"
+          }
+        ]
+      }
+    ]
+  },
+  "paid": {
+    "exchangePackageAddress": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+    "realm": {
+      "schemaVersion": 1,
+      "feeRecipient": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "bankBalance": "8500",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "sourceId": "deposit-1",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "35000"
+            },
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            },
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "25000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-2",
+          "sourceId": "deposit-2",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "revision": "3",
+          "collected": true,
+          "reserve": "0",
+          "paid": "40000",
+          "rewardCredit": "2000",
+          "rewardPaid": "0",
+          "positions": []
+        },
+        {
+          "id": "deposit-3",
+          "sourceId": "deposit-3",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "revision": "3",
+          "collected": true,
+          "reserve": "5000",
+          "paid": "25000",
+          "rewardCredit": "1500",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "5000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-4",
+          "sourceId": "deposit-4",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "100000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-5",
+          "sourceId": "deposit-5",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-6",
+          "sourceId": "deposit-6",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "30000"
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "id": "batch-1",
+          "laterId": "deposit-1",
+          "firstId": "deposit-2",
+          "secondId": "deposit-3",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797255885",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": true
+        },
+        {
+          "id": "batch-2",
+          "laterId": "deposit-4",
+          "firstId": "deposit-5",
+          "secondId": "deposit-6",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797256665",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": false
+        }
+      ]
+    },
+    "source": {
+      "schemaVersion": 1,
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "rewardModel": "prefunded fixture principal/20",
+      "bankBalance": "286500",
+      "rewardPool": "3000",
+      "liability": "283500",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-2",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "reward": "2000",
+          "collected": true
+        },
+        {
+          "id": "deposit-3",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "reward": "1500",
+          "collected": true
+        },
+        {
+          "id": "deposit-4",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-5",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-6",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "reward": "1500",
+          "collected": false
+        }
+      ]
+    },
+    "feeProof": null,
+    "network": {
+      "chainId": "onyx-1",
+      "environment": "testnet",
+      "label": "Onyx public testnet · scaled demo",
+      "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+      "realmPath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "height": "1856478",
+      "blockTime": "2026-12-14T14:23:14.140814477Z",
+      "catchingUp": false,
+      "observedAt": "2026-12-14T14:23:20.257Z",
+      "signerMode": "testnet-demo-keys",
+      "displayDenom": "mGNOT"
+    },
+    "accounts": {
+      "operator": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+      "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+      "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl"
+    },
+    "bankBalances": {
+      "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x": "29192800",
+      "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw": "2965900",
+      "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va": "4105900",
+      "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl": "4125600"
+    },
+    "fixtures": {
+      "main": {
+        "laterId": "deposit-1",
+        "firstId": "deposit-2",
+        "secondId": "deposit-3",
+        "batchId": "batch-1"
+      },
+      "proof": {
+        "laterId": "deposit-4",
+        "firstId": "deposit-5",
+        "secondId": "deposit-6",
+        "batchId": "batch-2"
+      }
+    },
+    "receipts": [
+      {
+        "hash": "v9zTDHP2CaxTbLGwRHpeWIpFH/nKC8yfQ+gyYhDF5HM=",
+        "height": "1855803",
+        "operation": "fund-source-rewards",
+        "actor": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+        "fee": "101000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+          "method": "FundRewards",
+          "args": [
+            "20000"
+          ],
+          "send": "20000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "20000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "k8Idq2mhEIM2KpEf2kfTWbWLQOYaQ7rTdMC90EVoSo0=",
+        "height": "1855804",
+        "operation": "originate-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "420800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "r75O7uqgPJ5bIceZpD/7and7sSWE6hueI+EBY3SzF3s=",
+        "height": "1855805",
+        "operation": "originate-main",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797255886"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "NTL5flMpPyzIYiGGhPbpvMvIvLfuH8Tq3N9p2LNaluU=",
+        "height": "1855806",
+        "operation": "originate-main",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797255886"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "jSlbWsOYPKo+XO3oT0lrmmIqzi+Xszko0Qk3d4JbYhU=",
+        "height": "1855807",
+        "operation": "propose-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "315800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-1",
+            "deposit-2",
+            "deposit-3",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797255885"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "xUPL8jf+xapIRlhzWFTLptSxT8XU/p+u6+tLKVMlMec=",
+        "height": "1855808",
+        "operation": "originate-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "LQvA+MWG6TkWBdigX9vxvslctZg5PLizZFoTpzwGKT4=",
+        "height": "1855809",
+        "operation": "originate-proof",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797256666"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "J9QPBDuomCNQZdxWpGeF/hoAJ+15F6UgL6CllVigyVU=",
+        "height": "1855810",
+        "operation": "originate-proof",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797256666"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "F27TZABrkuFs4uRh4+OLO2e7Xmi/EuILWCBTVf3yJag=",
+        "height": "1855811",
+        "operation": "propose-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "284400",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-4",
+            "deposit-5",
+            "deposit-6",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797256665"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "6oxzWkRxNZ7M6G4PkFBDo2xeXdZHyrAb4AIfnnCM3Aw=",
+        "height": "1855812",
+        "operation": "authorize-main-mara",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "101500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "0BoQODFOoH8JUYoJkf3mt4wnR8ZQGC7o4cO6tS9n920=",
+        "height": "1855813",
+        "operation": "authorize-main-alice",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "r8ivhyMUMg9YsUUYjc4HZIy0ZDdADfh/jFDuNnOkMKI=",
+        "height": "1855814",
+        "operation": "authorize-main-bob",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "iUigyYhmmQ55p9ygAQR4F6hI4Y94/HvTWGorCd37Adg=",
+        "height": "1855815",
+        "operation": "execute-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "314000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Execute",
+          "args": [
+            "batch-1",
+            "100"
+          ],
+          "send": "1600"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "1600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "amount": "900",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "amount": "600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "amount": "100",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "kYIiSsm0VIirAIrgQ7OZDTX2KO7YyLWv22d6Bsabhlk=",
+        "height": "1856478",
+        "operation": "claim",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "103500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "ClaimPrincipal",
+          "args": [
+            "deposit-2,deposit-3"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "42000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "31500",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "amount": "25000",
+            "denom": "ugnot"
+          }
+        ]
+      }
+    ]
+  },
+  "rewarded": {
+    "exchangePackageAddress": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+    "realm": {
+      "schemaVersion": 1,
+      "feeRecipient": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "bankBalance": "6500",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "sourceId": "deposit-1",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "2",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "35000"
+            },
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            },
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "25000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-2",
+          "sourceId": "deposit-2",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "revision": "3",
+          "collected": true,
+          "reserve": "0",
+          "paid": "40000",
+          "rewardCredit": "0",
+          "rewardPaid": "2000",
+          "positions": []
+        },
+        {
+          "id": "deposit-3",
+          "sourceId": "deposit-3",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "revision": "3",
+          "collected": true,
+          "reserve": "5000",
+          "paid": "25000",
+          "rewardCredit": "1500",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "5000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-4",
+          "sourceId": "deposit-4",
+          "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "100000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-5",
+          "sourceId": "deposit-5",
+          "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "40000"
+            }
+          ]
+        },
+        {
+          "id": "deposit-6",
+          "sourceId": "deposit-6",
+          "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "revision": "1",
+          "collected": false,
+          "reserve": "0",
+          "paid": "0",
+          "rewardCredit": "0",
+          "rewardPaid": "0",
+          "positions": [
+            {
+              "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "30000"
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "id": "batch-1",
+          "laterId": "deposit-1",
+          "firstId": "deposit-2",
+          "secondId": "deposit-3",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797255885",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": true
+        },
+        {
+          "id": "batch-2",
+          "laterId": "deposit-4",
+          "firstId": "deposit-5",
+          "secondId": "deposit-6",
+          "firstAmount": "40000",
+          "secondAmount": "25000",
+          "firstCompensation": "900",
+          "secondCompensation": "600",
+          "fee": "100",
+          "expiresAt": "1797256665",
+          "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "authorized": [],
+          "settled": false
+        }
+      ]
+    },
+    "source": {
+      "schemaVersion": 1,
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "rewardModel": "prefunded fixture principal/20",
+      "bankBalance": "286500",
+      "rewardPool": "3000",
+      "liability": "283500",
+      "deposits": [
+        {
+          "id": "deposit-1",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-2",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797255886",
+          "reward": "2000",
+          "collected": true
+        },
+        {
+          "id": "deposit-3",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797255886",
+          "reward": "1500",
+          "collected": true
+        },
+        {
+          "id": "deposit-4",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "100000",
+          "releaseAt": "1797259366",
+          "reward": "5000",
+          "collected": false
+        },
+        {
+          "id": "deposit-5",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "40000",
+          "releaseAt": "1797256666",
+          "reward": "2000",
+          "collected": false
+        },
+        {
+          "id": "deposit-6",
+          "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+          "principal": "30000",
+          "releaseAt": "1797256666",
+          "reward": "1500",
+          "collected": false
+        }
+      ]
+    },
+    "feeProof": null,
+    "network": {
+      "chainId": "onyx-1",
+      "environment": "testnet",
+      "label": "Onyx public testnet · scaled demo",
+      "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+      "realmPath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+      "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+      "height": "1856480",
+      "blockTime": "2026-12-14T14:23:22.852653314Z",
+      "catchingUp": false,
+      "observedAt": "2026-12-14T14:23:27.387Z",
+      "signerMode": "testnet-demo-keys",
+      "displayDenom": "mGNOT"
+    },
+    "accounts": {
+      "operator": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+      "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+      "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+      "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl"
+    },
+    "bankBalances": {
+      "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x": "29192800",
+      "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw": "2965900",
+      "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va": "4007900",
+      "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl": "4125600"
+    },
+    "fixtures": {
+      "main": {
+        "laterId": "deposit-1",
+        "firstId": "deposit-2",
+        "secondId": "deposit-3",
+        "batchId": "batch-1"
+      },
+      "proof": {
+        "laterId": "deposit-4",
+        "firstId": "deposit-5",
+        "secondId": "deposit-6",
+        "batchId": "batch-2"
+      }
+    },
+    "receipts": [
+      {
+        "hash": "v9zTDHP2CaxTbLGwRHpeWIpFH/nKC8yfQ+gyYhDF5HM=",
+        "height": "1855803",
+        "operation": "fund-source-rewards",
+        "actor": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+        "fee": "101000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+          "method": "FundRewards",
+          "args": [
+            "20000"
+          ],
+          "send": "20000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "20000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "k8Idq2mhEIM2KpEf2kfTWbWLQOYaQ7rTdMC90EVoSo0=",
+        "height": "1855804",
+        "operation": "originate-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "420800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "r75O7uqgPJ5bIceZpD/7and7sSWE6hueI+EBY3SzF3s=",
+        "height": "1855805",
+        "operation": "originate-main",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797255886"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "NTL5flMpPyzIYiGGhPbpvMvIvLfuH8Tq3N9p2LNaluU=",
+        "height": "1855806",
+        "operation": "originate-main",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797255886"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "jSlbWsOYPKo+XO3oT0lrmmIqzi+Xszko0Qk3d4JbYhU=",
+        "height": "1855807",
+        "operation": "propose-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "315800",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-1",
+            "deposit-2",
+            "deposit-3",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797255885"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "xUPL8jf+xapIRlhzWFTLptSxT8XU/p+u6+tLKVMlMec=",
+        "height": "1855808",
+        "operation": "originate-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "100000",
+            "1797259366"
+          ],
+          "send": "100000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "100000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "100000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "LQvA+MWG6TkWBdigX9vxvslctZg5PLizZFoTpzwGKT4=",
+        "height": "1855809",
+        "operation": "originate-proof",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "40000",
+            "1797256666"
+          ],
+          "send": "40000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "40000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "J9QPBDuomCNQZdxWpGeF/hoAJ+15F6UgL6CllVigyVU=",
+        "height": "1855810",
+        "operation": "originate-proof",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "357500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Originate",
+          "args": [
+            "30000",
+            "1797256666"
+          ],
+          "send": "30000"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "30000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "amount": "30000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "F27TZABrkuFs4uRh4+OLO2e7Xmi/EuILWCBTVf3yJag=",
+        "height": "1855811",
+        "operation": "propose-proof",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "284400",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Propose",
+          "args": [
+            "deposit-4",
+            "deposit-5",
+            "deposit-6",
+            "40000",
+            "25000",
+            "900",
+            "600",
+            "100",
+            "1797256665"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "6oxzWkRxNZ7M6G4PkFBDo2xeXdZHyrAb4AIfnnCM3Aw=",
+        "height": "1855812",
+        "operation": "authorize-main-mara",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "101500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "0BoQODFOoH8JUYoJkf3mt4wnR8ZQGC7o4cO6tS9n920=",
+        "height": "1855813",
+        "operation": "authorize-main-alice",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "r8ivhyMUMg9YsUUYjc4HZIy0ZDdADfh/jFDuNnOkMKI=",
+        "height": "1855814",
+        "operation": "authorize-main-bob",
+        "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Authorize",
+          "args": [
+            "batch-1"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": []
+      },
+      {
+        "hash": "iUigyYhmmQ55p9ygAQR4F6hI4Y94/HvTWGorCd37Adg=",
+        "height": "1855815",
+        "operation": "execute-main",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "314000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "Execute",
+          "args": [
+            "batch-1",
+            "100"
+          ],
+          "send": "1600"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "1600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "amount": "900",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "amount": "600",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+            "amount": "100",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "kYIiSsm0VIirAIrgQ7OZDTX2KO7YyLWv22d6Bsabhlk=",
+        "height": "1856478",
+        "operation": "claim",
+        "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "fee": "103500",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "ClaimPrincipal",
+          "args": [
+            "deposit-2,deposit-3"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "42000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "amount": "40000",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+            "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "amount": "31500",
+            "denom": "ugnot"
+          },
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "amount": "25000",
+            "denom": "ugnot"
+          }
+        ]
+      },
+      {
+        "hash": "WSToe22S3SvhDIN5B3gcjUFXQhOzw86AS682nIuYnIg=",
+        "height": "1856480",
+        "operation": "reward",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "ClaimReward",
+          "args": [
+            "deposit-2"
+          ],
+          "send": "0"
+        },
+        "ok": true,
+        "transfers": [
+          {
+            "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "to": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "amount": "2000",
+            "denom": "ugnot"
+          }
+        ]
+      }
+    ]
+  },
+  "replay": {
+    "ok": false,
+    "snapshot": {
+      "exchangePackageAddress": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+      "realm": {
+        "schemaVersion": 1,
+        "feeRecipient": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+        "bankBalance": "6500",
+        "deposits": [
+          {
+            "id": "deposit-1",
+            "sourceId": "deposit-1",
+            "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "principal": "100000",
+            "releaseAt": "1797259366",
+            "revision": "2",
+            "collected": false,
+            "reserve": "0",
+            "paid": "0",
+            "rewardCredit": "0",
+            "rewardPaid": "0",
+            "positions": [
+              {
+                "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+                "amount": "35000"
+              },
+              {
+                "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+                "amount": "40000"
+              },
+              {
+                "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+                "amount": "25000"
+              }
+            ]
+          },
+          {
+            "id": "deposit-2",
+            "sourceId": "deposit-2",
+            "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "principal": "40000",
+            "releaseAt": "1797255886",
+            "revision": "3",
+            "collected": true,
+            "reserve": "0",
+            "paid": "40000",
+            "rewardCredit": "0",
+            "rewardPaid": "2000",
+            "positions": []
+          },
+          {
+            "id": "deposit-3",
+            "sourceId": "deposit-3",
+            "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "principal": "30000",
+            "releaseAt": "1797255886",
+            "revision": "3",
+            "collected": true,
+            "reserve": "5000",
+            "paid": "25000",
+            "rewardCredit": "1500",
+            "rewardPaid": "0",
+            "positions": [
+              {
+                "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+                "amount": "5000"
+              }
+            ]
+          },
+          {
+            "id": "deposit-4",
+            "sourceId": "deposit-4",
+            "beneficiary": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "principal": "100000",
+            "releaseAt": "1797259366",
+            "revision": "1",
+            "collected": false,
+            "reserve": "0",
+            "paid": "0",
+            "rewardCredit": "0",
+            "rewardPaid": "0",
+            "positions": [
+              {
+                "owner": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+                "amount": "100000"
+              }
+            ]
+          },
+          {
+            "id": "deposit-5",
+            "sourceId": "deposit-5",
+            "beneficiary": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "principal": "40000",
+            "releaseAt": "1797256666",
+            "revision": "1",
+            "collected": false,
+            "reserve": "0",
+            "paid": "0",
+            "rewardCredit": "0",
+            "rewardPaid": "0",
+            "positions": [
+              {
+                "owner": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+                "amount": "40000"
+              }
+            ]
+          },
+          {
+            "id": "deposit-6",
+            "sourceId": "deposit-6",
+            "beneficiary": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "principal": "30000",
+            "releaseAt": "1797256666",
+            "revision": "1",
+            "collected": false,
+            "reserve": "0",
+            "paid": "0",
+            "rewardCredit": "0",
+            "rewardPaid": "0",
+            "positions": [
+              {
+                "owner": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+                "amount": "30000"
+              }
+            ]
+          }
+        ],
+        "batches": [
+          {
+            "id": "batch-1",
+            "laterId": "deposit-1",
+            "firstId": "deposit-2",
+            "secondId": "deposit-3",
+            "firstAmount": "40000",
+            "secondAmount": "25000",
+            "firstCompensation": "900",
+            "secondCompensation": "600",
+            "fee": "100",
+            "expiresAt": "1797255885",
+            "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "authorized": [],
+            "settled": true
+          },
+          {
+            "id": "batch-2",
+            "laterId": "deposit-4",
+            "firstId": "deposit-5",
+            "secondId": "deposit-6",
+            "firstAmount": "40000",
+            "secondAmount": "25000",
+            "firstCompensation": "900",
+            "secondCompensation": "600",
+            "fee": "100",
+            "expiresAt": "1797256665",
+            "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+            "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+            "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+            "authorized": [],
+            "settled": false
+          }
+        ]
+      },
+      "source": {
+        "schemaVersion": 1,
+        "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+        "rewardModel": "prefunded fixture principal/20",
+        "bankBalance": "286500",
+        "rewardPool": "3000",
+        "liability": "283500",
+        "deposits": [
+          {
+            "id": "deposit-1",
+            "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "principal": "100000",
+            "releaseAt": "1797259366",
+            "reward": "5000",
+            "collected": false
+          },
+          {
+            "id": "deposit-2",
+            "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "principal": "40000",
+            "releaseAt": "1797255886",
+            "reward": "2000",
+            "collected": true
+          },
+          {
+            "id": "deposit-3",
+            "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "principal": "30000",
+            "releaseAt": "1797255886",
+            "reward": "1500",
+            "collected": true
+          },
+          {
+            "id": "deposit-4",
+            "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "principal": "100000",
+            "releaseAt": "1797259366",
+            "reward": "5000",
+            "collected": false
+          },
+          {
+            "id": "deposit-5",
+            "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "principal": "40000",
+            "releaseAt": "1797256666",
+            "reward": "2000",
+            "collected": false
+          },
+          {
+            "id": "deposit-6",
+            "depositor": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+            "principal": "30000",
+            "releaseAt": "1797256666",
+            "reward": "1500",
+            "collected": false
+          }
+        ]
+      },
+      "feeProof": null,
+      "network": {
+        "chainId": "onyx-1",
+        "environment": "testnet",
+        "label": "Onyx public testnet · scaled demo",
+        "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+        "realmPath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+        "sourcePath": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+        "height": "1856481",
+        "blockTime": "2026-12-14T14:23:26.308905432Z",
+        "catchingUp": false,
+        "observedAt": "2026-12-14T14:23:31.811Z",
+        "signerMode": "testnet-demo-keys",
+        "displayDenom": "mGNOT"
+      },
+      "accounts": {
+        "operator": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+        "mara": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+        "alice": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "bob": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl"
+      },
+      "bankBalances": {
+        "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x": "29192800",
+        "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw": "2965900",
+        "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va": "3907900",
+        "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl": "4125600"
+      },
+      "fixtures": {
+        "main": {
+          "laterId": "deposit-1",
+          "firstId": "deposit-2",
+          "secondId": "deposit-3",
+          "batchId": "batch-1"
+        },
+        "proof": {
+          "laterId": "deposit-4",
+          "firstId": "deposit-5",
+          "secondId": "deposit-6",
+          "batchId": "batch-2"
+        }
+      },
+      "receipts": [
+        {
+          "hash": "v9zTDHP2CaxTbLGwRHpeWIpFH/nKC8yfQ+gyYhDF5HM=",
+          "height": "1855803",
+          "operation": "fund-source-rewards",
+          "actor": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+          "fee": "101000",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source",
+            "method": "FundRewards",
+            "args": [
+              "20000"
+            ],
+            "send": "20000"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+              "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "amount": "20000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "k8Idq2mhEIM2KpEf2kfTWbWLQOYaQ7rTdMC90EVoSo0=",
+          "height": "1855804",
+          "operation": "originate-main",
+          "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "fee": "420800",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Originate",
+            "args": [
+              "100000",
+              "1797259366"
+            ],
+            "send": "100000"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "100000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "amount": "100000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "r75O7uqgPJ5bIceZpD/7and7sSWE6hueI+EBY3SzF3s=",
+          "height": "1855805",
+          "operation": "originate-main",
+          "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "fee": "357500",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Originate",
+            "args": [
+              "40000",
+              "1797255886"
+            ],
+            "send": "40000"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "40000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "amount": "40000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "NTL5flMpPyzIYiGGhPbpvMvIvLfuH8Tq3N9p2LNaluU=",
+          "height": "1855806",
+          "operation": "originate-main",
+          "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "fee": "357500",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Originate",
+            "args": [
+              "30000",
+              "1797255886"
+            ],
+            "send": "30000"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "30000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "amount": "30000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "jSlbWsOYPKo+XO3oT0lrmmIqzi+Xszko0Qk3d4JbYhU=",
+          "height": "1855807",
+          "operation": "propose-main",
+          "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "fee": "315800",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Propose",
+            "args": [
+              "deposit-1",
+              "deposit-2",
+              "deposit-3",
+              "40000",
+              "25000",
+              "900",
+              "600",
+              "100",
+              "1797255885"
+            ],
+            "send": "0"
+          },
+          "ok": true,
+          "transfers": []
+        },
+        {
+          "hash": "xUPL8jf+xapIRlhzWFTLptSxT8XU/p+u6+tLKVMlMec=",
+          "height": "1855808",
+          "operation": "originate-proof",
+          "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "fee": "357500",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Originate",
+            "args": [
+              "100000",
+              "1797259366"
+            ],
+            "send": "100000"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "100000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "amount": "100000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "LQvA+MWG6TkWBdigX9vxvslctZg5PLizZFoTpzwGKT4=",
+          "height": "1855809",
+          "operation": "originate-proof",
+          "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "fee": "357500",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Originate",
+            "args": [
+              "40000",
+              "1797256666"
+            ],
+            "send": "40000"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "40000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "amount": "40000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "J9QPBDuomCNQZdxWpGeF/hoAJ+15F6UgL6CllVigyVU=",
+          "height": "1855810",
+          "operation": "originate-proof",
+          "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "fee": "357500",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Originate",
+            "args": [
+              "30000",
+              "1797256666"
+            ],
+            "send": "30000"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "30000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "amount": "30000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "F27TZABrkuFs4uRh4+OLO2e7Xmi/EuILWCBTVf3yJag=",
+          "height": "1855811",
+          "operation": "propose-proof",
+          "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "fee": "284400",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Propose",
+            "args": [
+              "deposit-4",
+              "deposit-5",
+              "deposit-6",
+              "40000",
+              "25000",
+              "900",
+              "600",
+              "100",
+              "1797256665"
+            ],
+            "send": "0"
+          },
+          "ok": true,
+          "transfers": []
+        },
+        {
+          "hash": "6oxzWkRxNZ7M6G4PkFBDo2xeXdZHyrAb4AIfnnCM3Aw=",
+          "height": "1855812",
+          "operation": "authorize-main-mara",
+          "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "fee": "101500",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Authorize",
+            "args": [
+              "batch-1"
+            ],
+            "send": "0"
+          },
+          "ok": true,
+          "transfers": []
+        },
+        {
+          "hash": "0BoQODFOoH8JUYoJkf3mt4wnR8ZQGC7o4cO6tS9n920=",
+          "height": "1855813",
+          "operation": "authorize-main-alice",
+          "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "fee": "100000",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Authorize",
+            "args": [
+              "batch-1"
+            ],
+            "send": "0"
+          },
+          "ok": true,
+          "transfers": []
+        },
+        {
+          "hash": "r8ivhyMUMg9YsUUYjc4HZIy0ZDdADfh/jFDuNnOkMKI=",
+          "height": "1855814",
+          "operation": "authorize-main-bob",
+          "actor": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+          "fee": "100000",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Authorize",
+            "args": [
+              "batch-1"
+            ],
+            "send": "0"
+          },
+          "ok": true,
+          "transfers": []
+        },
+        {
+          "hash": "iUigyYhmmQ55p9ygAQR4F6hI4Y94/HvTWGorCd37Adg=",
+          "height": "1855815",
+          "operation": "execute-main",
+          "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "fee": "314000",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "Execute",
+            "args": [
+              "batch-1",
+              "100"
+            ],
+            "send": "1600"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "1600",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "900",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g1x3725fasurz9fxy9y6djslyla5z5aw408n2ysl",
+              "amount": "600",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x",
+              "amount": "100",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "kYIiSsm0VIirAIrgQ7OZDTX2KO7YyLWv22d6Bsabhlk=",
+          "height": "1856478",
+          "operation": "claim",
+          "actor": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+          "fee": "103500",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "ClaimPrincipal",
+            "args": [
+              "deposit-2,deposit-3"
+            ],
+            "send": "0"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "42000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "40000",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g16a9vr0tehr6mxzftyktzx9y0e3q5yfpnpnj87s",
+              "to": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "amount": "31500",
+              "denom": "ugnot"
+            },
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g1lempzdkreg2vx0ujg6wyqwvk4fsvqtnwrj9zjw",
+              "amount": "25000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "WSToe22S3SvhDIN5B3gcjUFXQhOzw86AS682nIuYnIg=",
+          "height": "1856480",
+          "operation": "reward",
+          "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "fee": "100000",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "ClaimReward",
+            "args": [
+              "deposit-2"
+            ],
+            "send": "0"
+          },
+          "ok": true,
+          "transfers": [
+            {
+              "from": "g1uj7q5w9g3zp4ugrnq6rdxeysk0lvnj09lqnxs6",
+              "to": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+              "amount": "2000",
+              "denom": "ugnot"
+            }
+          ]
+        },
+        {
+          "hash": "x5F66sXedc2JBqfjivxVUrbCnyrEMcdQXQ9/NK9pWUo=",
+          "height": "1856481",
+          "operation": "reward",
+          "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+          "fee": "100000",
+          "request": {
+            "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+            "method": "ClaimReward",
+            "args": [
+              "deposit-2"
+            ],
+            "send": "0"
+          },
+          "ok": false,
+          "transfers": [],
+          "error": "no funded reward credit"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "hash": "x5F66sXedc2JBqfjivxVUrbCnyrEMcdQXQ9/NK9pWUo=",
+        "height": "1856481",
+        "operation": "reward",
+        "actor": "g1nfkn880gqk3nwz8du8jaehnlmq934ezp2pa5va",
+        "fee": "100000",
+        "request": {
+          "realm": "gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby",
+          "method": "ClaimReward",
+          "args": [
+            "deposit-2"
+          ],
+          "send": "0"
+        },
+        "ok": false,
+        "transfers": [],
+        "error": "no funded reward credit"
+      }
+    ],
+    "error": "The action could not be completed. Review the available receipt and adapter recovery status."
+  }
+}

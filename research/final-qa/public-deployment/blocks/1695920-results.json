@@ -1,0 +1,148 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "height": "1695920",
+    "results": {
+      "deliver_tx": [
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "Cgo=",
+            "Events": [
+              {
+                "@type": "/tm.Event",
+                "type": "PQAuthorize",
+                "attrs": [
+                  {
+                    "key": "id",
+                    "value": "pq15ae3b9fdbac1fcddd706d8153904b8afa60c8d0af1b58faa1a2df3d77b046628"
+                  },
+                  {
+                    "key": "realm",
+                    "value": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqconfig"
+                  },
+                  {
+                    "key": "key",
+                    "value": "391e9836d871ce99"
+                  },
+                  {
+                    "key": "nonce",
+                    "value": "2"
+                  },
+                  {
+                    "key": "epoch",
+                    "value": "0"
+                  },
+                  {
+                    "key": "deadline",
+                    "value": "1696017"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqid"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "PQAdminOffered",
+                "attrs": [
+                  {
+                    "key": "to",
+                    "value": "pq170a3b85dee008c1dabf72788f7cd3469fdd5803a09f9daea8f453012e5c9f07c"
+                  },
+                  {
+                    "key": "seq",
+                    "value": "3"
+                  },
+                  {
+                    "key": "expires",
+                    "value": "1724720"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqconfig"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "1147",
+                "fee_delta": "114700ugnot",
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqconfig"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "1",
+                "fee_delta": "100ugnot",
+                "pkg_path": "gno.land/r/g1y0pgzt825nwc95prvkn4plmmcx6uzh9kj09aj4/pqid"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "150000000",
+          "GasUsed": "55131533"
+        },
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "Cgo=",
+            "Events": [
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g15782sv3rmapv3860nywcmq856x8zrw8l555fug",
+                "to": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "coins": "1600ugnot"
+              },
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "to": "g1czk7cd602drywtm7fjc8gwnlkdna65k6whdq2c",
+                "coins": "900ugnot"
+              },
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "to": "g1e5dfpf4ceg4v5sr490mcp2jsspllumsr2dty8y",
+                "coins": "600ugnot"
+              },
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g13erc4wyrftlxu499v80au528h7vs82l66273s9",
+                "to": "g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4",
+                "coins": "100ugnot"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "2140",
+                "fee_delta": "214000ugnot",
+                "pkg_path": "gno.land/r/g1fm2wevc76j5wtl05304ylukkhgkkzsp446egg4/standby"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "100000000",
+          "GasUsed": "6666481"
+        }
+      ],
+      "end_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        },
+        "ValidatorUpdates": null,
+        "ConsensusParams": null,
+        "Events": null
+      },
+      "begin_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-07T19:25:44.349Z",
+  "transformation": "Only namespace/module/import/identity path substitution; original production logic unchanged.",
+  "manifest": [
+    {
+      "file": "standby_source/gnomod.toml",
+      "originalSha256": "ce5047fed1eb95ac8eeb384840b5737ee5fdfbcfb5d9454dfea7c6e9d43e14a1",
+      "deployedSha256": "bb91cca2c7fea5779c722cbcb7b2f8dd81c0ae2db9f585eba20191edefdd221c"
+    },
+    {
+      "file": "standby_source/source.gno",
+      "originalSha256": "b5505c82e604305775390c20ae59fba0e249b3b6b1c54186ea6cb14c51b4ff65",
+      "deployedSha256": "bcdcfb4b0f497abe52d3e2329c89c94c41e2e7796f707159f95414a3a6cb9e05"
+    },
+    {
+      "file": "standby/gnomod.toml",
+      "originalSha256": "7f1b3fd1f0a755dcd238747468ca22033b216bc969f57614f98125b4b112671d",
+      "deployedSha256": "ee4c0038901df19fb8613e23336f0bb4d878669355d8932b69327dac737fca86"
+    },
+    {
+      "file": "standby/standby.gno",
+      "originalSha256": "a1a665c61960885d55af38d3f216d901e71a0dbb61e79110e5db729ac892f475",
+      "deployedSha256": "f4aaf4d0018e08a8d4aedc02f2a17d611ae6d124cb1d50e4e5adf08c19db8d61"
+    }
+  ]
+}
