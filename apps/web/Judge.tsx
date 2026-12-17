@@ -53,7 +53,8 @@ export default function Judge() {
   return <div className="judge">
     <a className="j-skip" href="#judge-main">Skip to walkthrough</a>
     <header className="j-top">
-      <a href="/judge" className="j-brand" aria-label="STANDBY recorded walkthrough"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 5h22v7H12v8h15v7H5v-7h15v-8H5z" fill="currentColor" /></svg><span>STANDBY</span></a>
+      <a href="/" className="j-brand" aria-label="STANDBY overview"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 5h22v7H12v8h15v7H5v-7h15v-8H5z" fill="currentColor" /></svg><span>STANDBY</span></a>
+      <nav className="j-site-nav" aria-label="Main navigation"><a href="/">Overview</a><a href="/app">Live app</a><a href="/docs">Docs</a><a href="/judge" aria-current="page">Recorded proof</a></nav>
       <span className="j-mode">Onyx · read-only archive</span>
       <a className="j-public" href={`${FRESH_ROOT}standby:state`} target="_blank" rel="noreferrer">Dec 14 state follow-up <span aria-hidden="true">↗</span></a>
     </header>

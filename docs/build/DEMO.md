@@ -1,6 +1,6 @@
 # STANDBY demonstration
 
-The submission film is a 90-second, silent edit with timed WebVTT captions. It starts with the product, then shows a labelled example and archived Onyx testnet footage of consent, settlement, fee control, maturity, principal collection, reward withdrawal, and receipt recovery. It is a re-edit of the recovered December 7, 2026 run, not a new live take.
+The submission film is a 90-second, silent edit with timed WebVTT captions. It starts with the product and a current capture of the live wallet interface with a read-only Onyx state check, then shows a labelled example and archived Onyx testnet footage of consent, settlement, fee control, maturity, principal collection, reward withdrawal, and receipt recovery. No wallet was connected and no transaction was sent for the new capture; the transaction footage is from the recovered December 7, 2026 run.
 
 STANDBY reallocates collection rights through exact holder approvals. Each source keeps its release date, and a funded reward remains with its original depositor. The recorded accounts and fixtures are team-controlled; amounts are small and prefunded. Native chain costs exceed the example payouts, so the film makes no profit claim.
 
@@ -25,7 +25,7 @@ The film uses mGNOT (1 mGNOT = 0.001 GNOT). It does not imply instant redemption
 - [Product contract](CONTRACT.md)
 - [Read-only browser walkthrough and evidence boundary](../release/JUDGE.md) — `/judge` in development; the production build opens this view by default.
 
-To regenerate the film, install FFmpeg, FFprobe, and Pillow, then run `python3 scripts/render-submission-film.py` from the repository root. Run `python3 scripts/render-submission-film.py --check-only` to verify source hashes, output hashes, caption cues, duration, video format, and full decoding. The original 62-second archive remains at `research/final-qa/standby-captioned-demo.mp4`.
+To regenerate the film, install FFmpeg, FFprobe, and Pillow, then run `python3 scripts/render-submission-film.py` from the repository root. The wallet capture source and its read-only capture record are `docs/media/standby-film/wallet-demo.png` and `wallet-demo-capture.json`; refresh both together when recapturing. Run `python3 scripts/render-submission-film.py --check-only` to verify source hashes, output hashes, capture metadata, caption cues, duration, video format, and full decoding. The original 62-second archive remains at `research/final-qa/standby-captioned-demo.mp4`.
 
 The video and caption files are local submission assets. They still need public hosting and attachment to the BUIDL entry.
 

@@ -30,6 +30,13 @@
 .j-brand { display: inline-flex; align-items: center; min-height: 44px; gap: 12px; text-decoration: none; letter-spacing: .1em; font-size: 21px; font-weight: 750; }
 .j-mode { margin-left: auto; font-size: 13px; color: var(--j-muted); }
 .j-public { font-size: 13px; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
+.j-site-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; }
+.j-site-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.j-site-nav a[aria-current] { font-weight: 700; }
+@media(max-width:1050px) {
+  .j-top { flex-wrap: wrap; gap: 4px 22px; }
+  .j-site-nav { order: 4; width: 100%; }
+}
 .judge main { max-width: 1280px; margin: auto; padding: 56px 28px 24px; }
 #judge-main, .j-stage, .j-stage h2 { scroll-margin-top: 24px; }
 .j-intro { display: grid; grid-template-columns: 1.12fr 1fr; gap: 64px; align-items: center; }

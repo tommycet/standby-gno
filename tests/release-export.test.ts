@@ -242,7 +242,7 @@ test('includes curated release documentation while excluding root release archiv
 });
 test('selects the alternate film master inputs and manifest without intermediate media', async t => {
   const f = await fixture(t);
-  const include = ['README.md', 'package.json', 'package-lock.json', 'docs/media/standby-judge-film.mp4', 'docs/media/standby-film/manifest.json', 'docs/media/standby-film/need.png', 'docs/media/standby-film/bargain.png', 'scripts/render-submission-film.py', 'docs/build/VIDEO-CLARITY.md'];
+  const include = ['README.md', 'package.json', 'package-lock.json', 'docs/media/standby-judge-film.mp4', 'docs/media/standby-film/manifest.json', 'docs/media/standby-film/need.png', 'docs/media/standby-film/bargain.png', 'docs/media/standby-film/wallet-demo.png', 'docs/media/standby-film/wallet-demo-capture.json', 'scripts/render-submission-film.py', 'docs/build/VIDEO-CLARITY.md'];
   const exclude = ['docs/media/standby-film/00-need.mp4', 'docs/media/standby-film/02-overlay.png'];
   for (const path of [...include, ...exclude]) { await mkdir(join(f.source, path, '..'), { recursive: true }); await writeFile(join(f.source, path), 'sample'); }
   const { exportRelease } = await exporter();

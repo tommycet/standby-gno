@@ -4,9 +4,15 @@
 
 STANDBY lets holders reassign principal collection rights between locked Gno deposits with exact holder approval, while each deposit keeps its release date and any funded reward stays with its original depositor.
 
-## Five-minute walkthrough
+## Live wallet demo
 
-The production build opens the read-only walkthrough at `/`. Start with **See the recorded exchange**. The walkthrough reads pinned, retained Onyx testnet evidence; it does not connect a wallet or send a transaction.
+Open /app to show current Onyx state and connect a judge-controlled Adena wallet. Adena must be set to Onyx testnet (onyx-1), and the wallet needs test GNOT from the [Gno Faucet Hub](https://faucet.gno.land/) for the principal and transaction fee. The judge can create a deposit with Originate and see it appear in the public realm. After its chosen release time, the same wallet can collect principal; the original beneficiary can withdraw the reward separately.
+
+This interface currently supports deposits and eligible claims. It does not expose Propose, Authorize, or Execute. Those exchange mechanics appear in the separate recorded archive and use team-controlled signers.
+
+## Recorded five-minute walkthrough
+
+Open /judge to show the archived exchange. It reads pinned Onyx testnet receipts and cannot connect a wallet or send a transaction. The archive is clearly marked as read-only and team-controlled.
 
 | Time | Show | Say |
 | --- | --- | --- |
@@ -55,4 +61,4 @@ npm run build
 npm exec -- vite preview --host 127.0.0.1 --port 4173
 ```
 
-Open `http://127.0.0.1:4173/`. The build is read-only and serves the judge walkthrough at the root.
+Open the local address for the overview, then /app for the wallet demo or /judge for recorded proof.

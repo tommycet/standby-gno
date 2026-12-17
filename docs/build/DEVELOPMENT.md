@@ -1,14 +1,29 @@
 # Developing and verifying STANDBY
 
-Start with the [README](../../README.md) for the recorded demo and the example. This guide covers the live local app, native prerequisites, isolated browser runs and recovery. All commands run from the source root unless a copy path is specified.
+Start with the [README](../../README.md) for the product and wallet demo. This guide covers local frontend startup, the retained native harness, and verification. All commands run from the source root unless noted.
 
-The production build serves the recorded December 7 Onyx walkthrough. It needs Node 26.13 or newer and npm dependencies. It needs no wallet, private key, environment file, chain or signing API. In development, `/` opens the live exchange and `/judge` opens the recording.
+The site routes are / for the product overview, /app for the live Adena wallet app, /docs and its subpages for product documentation, and /judge for the read-only recorded exchange. The live app reads public Onyx state and submits wallet calls through Adena; it does not use the local server signer.
 
-## Run the live local flow
+## Run the frontend locally
 
-Requires Linux with readable `/proc/self/stat` and `/proc/self/cmdline` for local process ownership and cleanup, Node 26.13 or newer, npm, Git and Go with automatic toolchain download enabled. The pinned Gno revision declares Go 1.25.9. No existing wallet or user funds are used. The recorded production walkthrough above needs only Node/npm and installed dependencies; it does not use the local native launcher.
+Requires Node.js 26.13 or newer and installed npm dependencies. Start Vite from the project root:
 
-```sh
+~~~sh
+npm ci
+npm run dev:web
+~~~
+
+Open the printed local address. The homepage describes the product; use /app for the wallet flow. A judge needs Adena on Onyx testnet (onyx-1) and test GNOT from the [Gno Faucet Hub](https://faucet.gno.land/). The wallet page supports Originate and eligible principal and reward claims. Claims become available after the selected release time. The current wallet interface does not expose the multi-party exchange methods.
+
+For a production-style local preview, run npm run build and then npm exec -- vite preview --host 127.0.0.1 --port 4173. The /judge route is a pinned, read-only archive; it does not connect a wallet or send transactions.
+
+The local Gno harness and server adapter remain available for contract and receipt work. Their calls use the local development setup and do not create a public Onyx transaction. See the [chain guide](../../chain/README.md) for contract methods and the verification sections below for test scopes.
+
+## Run the local contract harness
+
+This harness uses the published local fixture keys and a local Gno node. It is separate from the Adena wallet flow at `/app`; it does not submit transactions to Onyx. The commands check Linux process metadata before creating local state, then install the pinned tools, run the chain checks, start a fresh local chain and launch the adapter.
+
+~~~sh
 (
   set -eu
   if [ "$(uname -s)" != Linux ] || ! test -r /proc/self/stat || ! test -r /proc/self/cmdline; then
@@ -21,23 +36,19 @@ Requires Linux with readable `/proc/self/stat` and `/proc/self/cmdline` for loca
   npm run chain:start
   npm run dev
 )
-```
+~~~
 
-Open the printed local dev address. Select **Fund the real demo**, authorize the exact terms as Mara, Alice and Bob, then execute. The early source matures about two real minutes after funding; collection stays disabled until committed chain time is strictly after that release. Collect to receive 65, then open **Rewards client** and withdraw Alice’s 2. The default interval is chosen for demonstration, not a claim about an external issuer’s maturity.
+The local harness is opened at `/local`. It demonstrates the example deposit and reward flow using local actors; use `/app` to connect a judge's Adena wallet to Onyx testnet.
 
-Expand **Separate proof batch**, authorize its three participants, and run the fee refusal/control. Both calls attach exactly 1.60. The first changes only the accepted fee from 0.100000 to 0.100001 and must fail without changing the realm, source or grants. The original fee then succeeds on that same batch. Compared snapshots, signed arguments, funding and both receipts are inspectable and downloadable.
+If a known submitted transaction has a pending receipt after an RPC read failure, run `npm run receipt:reconcile` (or `STANDBY_NETWORK=onyx npm run receipt:reconcile` for public Onyx). It reads the exact known hash and height and updates local receipt evidence; it never signs or broadcasts. Committed chain results determine success even when the CLI response failed. Receipt reconciliation does not clear the application-held writer hold or authorize a retry. Follow [application writer and setup recovery](../release/APPLICATION-RECOVERY.md): quiesce entrypoints, retain the run, establish independent evidence that the exact owned writer and setup owner have exited, inspect the original request and committed outcome, then archive only inspected markers and restart the application to clear its in-memory hold. If exit or outcome remains uncertain, keep the hold. Receipt request fields rely on the trusted native invocation and local journal; uncertain attribution requires independent verification of the committed message and signer before release.
 
-The server binds loopback only and signs with published, worthless development keys in `.local/standby/keys`. The app labels that mode explicitly. `/api/state` and both Gno `Render("state")` views read actual chain state. The adapter stores receipt evidence and fixture identifiers, not a financial ledger. A fresh browser context can open `/rewards` without exchange cookies or browser storage; it is another team-authored client, not evidence of third-party adoption.
-
-If a known submitted transaction has a pending receipt after an RPC read failure, run `npm run receipt:reconcile` (or `STANDBY_NETWORK=onyx npm run receipt:reconcile` for public Onyx). It reads the exact known hash/height and updates local receipt evidence; it never signs or broadcasts. Committed chain results determine success even when the CLI response failed. Receipt reconciliation does not clear an application-held writer hold or authorize a retry. Follow [application writer and setup recovery](../release/APPLICATION-RECOVERY.md): quiesce entrypoints, retain the run, establish independent evidence of the exact owned writer/setup owner's exit, inspect the exact original request and committed outcome, then archive only the inspected markers and restart the application to discard its in-memory hold. If owner exit or outcome remains uncertain, keep the hold. Receipt request fields rely on the trusted native invocation and local journal; uncertain attribution requires independent verification of the committed message and signer before release.
-
-The launcher preserves existing runs. To create a fresh run: stop the dev server, run `npm run chain:stop`, move `.local/standby` to an unused backup path, then run `npm run chain:start` and `npm run dev`. Keep the backup to retain its receipts. Do not replay a request whose transaction outcome is unknown; inspect chain state and receipts first.
+The launcher preserves existing runs. To create a fresh local run, stop the dev server, run `npm run chain:stop`, move `.local/standby` to an unused backup path, then run `npm run chain:start` and `npm run dev`. Keep the backup with its receipts. Do not replay a request whose transaction outcome is unknown; inspect chain state and receipts first.
 
 ## Public Onyx deployment
 
 The fresh [exchange](https://onyx.testnets.gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby:state) and [funded source](https://onyx.testnets.gno.land/r/g1xlnaxp4le8tyzecpgjzpach7uy4h07uzkk2w7x/standby_source:state) were deployed on `onyx-1` on December 14, 2026, using a newly generated operator wallet whose encrypted recovery material is stored outside the repository. At height 1856508 (2026-12-14 14:25:03 UTC), the RPC reported `catching_up: false`; both public state views returned HTTP 200 around 14:24 UTC. The Onyx GPAS status page marked the fresh source path passed at 13:28:48 UTC and the exchange path passed at 13:29:33 UTC. The signed main exchange committed once at height 1855815. Its 65 mGNOT principal claim committed at 1856478, Alice’s original 2 mGNOT reward at 1856480, and a reward replay was refused at 1856481. The separate fee-proof batch expired before the resumed run and received no authorizations or settlement; the fully executed fee refusal/control is preserved in the December 7 archive. These are deliberately small functional amounts. Native chain costs exceed the demo payouts, so gross transfers do not imply a net wallet gain. The later 100 mGNOT deposit remained uncollected at the 14:25 UTC snapshot, with release scheduled for 14:42:46 UTC; its later collection is not verified. GPAS package passes do not confirm separate internal screening or GNOT allocation. [Deployment and execution evidence](VERIFICATION.md).
 
-If you have separately prepared the public demo configuration and testnet-only keys on your own machine, stop the local dev server and run `npm run dev:onyx`. The clean source export intentionally includes neither that private configuration nor signer state. Its production recorded walkthrough needs neither. The live frontend remains served locally and queries the configured public realms; all three named accounts share the loopback adapter's control. This is not an Adena wallet integration.
+The browser wallet app is separate from the local deployment workflow. Its /app route signs from the connected Adena wallet and reads public Onyx state; the server adapter does not sign those wallet calls.
 
 For a fresh deployment under your own new testnet namespace:
 

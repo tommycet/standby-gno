@@ -1,6 +1,7 @@
 import { spawn } from 'node:child_process';
 
 const scopes = {
+  site: ['site.spec.ts'],
   production: ['judge.spec.ts', 'judge-states.spec.ts', 'judge-bytes.spec.ts', 'judge-layout.spec.ts', 'judge-economics.spec.ts', 'judge-lifecycle.spec.ts'],
   'local:revoke': ['local-revoke.spec.ts'],
   'local:flow': ['attribution.spec.ts', 'live-health.spec.ts', 'live-keyboard.spec.ts', 'revoke.spec.ts', 'winning-flow.spec.ts'],
@@ -9,7 +10,7 @@ const scopes = {
 };
 const [scope, ...options] = process.argv.slice(2);
 if (!Object.hasOwn(scopes, scope)) {
-  console.error('Choose a browser scope: production, ui:outcome, local:revoke, local:flow, or public:recovery. See README.md for two independent fresh local deployments.');
+  console.error('Choose a browser scope: site, production, ui:outcome, local:revoke, local:flow, or public:recovery. See README.md for two independent fresh local deployments.');
   process.exit(2);
 }
 // Keep file selection and single-execution policy fixed; allow evidence destinations and collection only.
@@ -34,7 +35,7 @@ if (scope.startsWith('local:')) {
   }
   env.STANDBY_NETWORK = 'local';
   env.JUDGE_BASE_URL = 'http://127.0.0.1:5173';
-} else if (scope === 'production') {
+} else if (scope === 'production' || scope === 'site') {
   env.JUDGE_BASE_URL ??= 'http://127.0.0.1:4173';
 }
 const files = scopes[scope].map(file => 'tests/browser/' + file.replaceAll('.', '\.') + '$');

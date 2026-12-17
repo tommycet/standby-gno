@@ -57,7 +57,7 @@ No mainnet deployment is recorded. The owner’s stated condition is to use the 
 
 ## Demonstration and evidence
 
-The final local film is [standby-judge-film.mp4](../media/standby-judge-film.mp4), with timed captions in [standby-judge-film.vtt](../media/standby-judge-film.vtt). It is a silent, product-first edit of the recovered December 7 Onyx archive, not a new live take. Its render and verification procedure is in [VIDEO-CLARITY.md](VIDEO-CLARITY.md). Public hosting and attachment to the BUIDL entry remain open.
+The final local film is [standby-judge-film.mp4](../media/standby-judge-film.mp4), with timed captions in [standby-judge-film.vtt](../media/standby-judge-film.vtt). It opens with a read-only capture of the current wallet interface and Onyx status, then presents archived December 7 Onyx transactions and receipts. No wallet was connected and no transaction was sent for the new capture. Its render and verification procedure is in [VIDEO-CLARITY.md](VIDEO-CLARITY.md). Public hosting and attachment to the BUIDL entry remain open.
 
 The December 7 public archive paid 65 mGNOT gross principal at block 1695975 and 2 mGNOT original reward at block 1695976. The December 14 deployment repeated the main exchange and, in a separate continuation, paid 65 mGNOT at block 1856478 and the original 2 mGNOT reward at block 1856480. One mGNOT is 0.001 GNOT. Native chain costs exceed these payouts. Both runs leave a 5 mGNOT source-tagged reserve. In the newer run, a later 100 mGNOT source remained uncollected at the 14:25 UTC snapshot, before its scheduled release.
 

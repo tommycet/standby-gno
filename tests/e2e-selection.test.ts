@@ -5,6 +5,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
 const groups: Record<string, string[]> = {
+  site: ['site.spec.ts'],
   production: ['judge-bytes.spec.ts', 'judge-economics.spec.ts', 'judge-layout.spec.ts', 'judge-lifecycle.spec.ts', 'judge-states.spec.ts', 'judge.spec.ts'],
   'ui:outcome': ['transaction-outcome.spec.ts'],
   'local:revoke': ['local-revoke.spec.ts'],
@@ -33,7 +34,7 @@ for (const [scope, files] of Object.entries(groups)) {
     const report = collect('test:e2e:' + scope);
     assert.deepEqual(report.suites.map((suite: { file: string }) => suite.file.split('/').at(-1)), [...files].sort());
     const specs = report.suites.flatMap((suite: { specs: { title: string }[] }) => suite.specs);
-    const counts: Record<string, number> = { production: 35, 'ui:outcome': 3, 'local:revoke': 1, 'local:flow': 13, 'public:recovery': 1 };
+    const counts: Record<string, number> = { site: 2, production: 35, 'ui:outcome': 3, 'local:revoke': 1, 'local:flow': 13, 'public:recovery': 1 };
     assert.equal(specs.length, counts[scope]);
     assert.equal(report.config.workers, 1);
     assert.equal(report.config.projects[0].retries, 0);

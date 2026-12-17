@@ -1,0 +1,28 @@
+{
+  "route": "/app",
+  "capturedAt": "2026-12-17T16:05:13.723Z",
+  "httpStatus": 200,
+  "chainId": "onyx-1",
+  "height": "1927780",
+  "rewardReserve": "3 mGNOT",
+  "walletConnected": false,
+  "chainWrites": 0,
+  "rpcResponses": [
+    {
+      "method": "GET",
+      "path": "/status",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/abci_query",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/abci_query",
+      "status": 200
+    }
+  ],
+  "screenshotSha256": "168db587a2c7af19427b1ab5dd075341e263a3602c5a6008674aba442c4b7660"
+}

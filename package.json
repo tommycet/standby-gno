@@ -15,6 +15,7 @@
     "test:port": "node --test tests/native/*.test.ts",
     "test:chain": "node scripts/test-chain.mjs && npm run test:port",
     "test:e2e": "node scripts/test-e2e.mjs",
+    "test:e2e:site": "node scripts/test-e2e.mjs site",
     "test:e2e:production": "node scripts/test-e2e.mjs production",
     "test:e2e:ui:outcome": "node scripts/test-e2e.mjs ui:outcome",
     "test:e2e:local:revoke": "node scripts/test-e2e.mjs local:revoke",

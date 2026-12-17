@@ -1,59 +1,72 @@
 # STANDBY
 
-## Overview
+STANDBY is a Gno application for timed deposits and transferable principal collection rights. A deposit keeps its original release time when its collection rights move; its funded reward remains assigned to the original depositor.
 
-STANDBY is a three-party exchange for locked Gno deposits. Holders approve exact terms to transfer collection rights between deposits while each source keeps its maturity date. Settlement pays agreed compensation, and a funded reward remains attached to the depositor who created it.
+## Live testnet app
 
-The project contains two Gno realms, a typed transaction adapter, and a React application. The public walkthrough reads saved Onyx testnet receipts; it does not connect a wallet or submit transactions.
+The interactive app at **/app** connects to Adena and reads the deployed STANDBY realms on Onyx testnet. After the wallet owner approves a request, it can:
 
-## Product flow
+- create a timed deposit with **Originate**;
+- collect principal after the source release time with **ClaimPrincipal**;
+- withdraw a funded reward as its original beneficiary with **ClaimReward**.
 
-1. A depositor creates a source-backed principal deposit and may fund an original reward.
-2. Holders propose how principal collection rights and compensation will be reassigned.
-3. The affected holders authorize the exact settlement terms.
-4. The exchange records the new rights. Each source maturity and original reward beneficiary stays fixed.
-5. After maturity, a principal holder collects the source. Its funded reward can then be claimed by the original depositor.
+Adena signs each transaction from the connected wallet. The app does not receive or store private keys. Principal is sent separately from the wallet’s network fee, which Adena shows before signing. New deposits also use the shared, finite Onyx reward reserve; the app reads that reserve before enabling a deposit.
 
-## Run the recorded walkthrough
+The on-chain realms also implement the multi-party **Propose**, **Authorize**, and **Execute** exchange. Those calls are not exposed in the current wallet interface. The recorded exchange at **/judge** uses team-controlled signers and retained receipts; it is read-only and does not count as a new wallet transaction.
 
-The production build displays a read-only walkthrough from retained receipts. It needs Node.js 26.13 or newer and npm.
+## Site pages
 
-For a five-minute judge script and concise answers to likely questions, see the [judge kit](docs/build/JUDGE-KIT.md).
+- **/** — Product overview
+- **/app** — Live Onyx wallet app
+- **/docs** — Documentation index
+- **/docs/getting-started** — Adena, testnet funds, and first deposit
+- **/docs/how-it-works** — Contract and deposit behavior
+- **/docs/network** — Onyx network and transaction details
+- **/docs/recorded-proof** — Archive scope and evidence limits
+- **/judge** — Read-only recorded exchange walkthrough
 
-```sh
+## Try the live app
+
+1. Install Adena from the [official wallet site](https://www.adena.app/).
+2. In Adena, select Onyx testnet (onyx-1) and request test GNOT from the [Gno Faucet Hub](https://faucet.gno.land/).
+3. Open **/app**, connect Adena, choose a principal and release time, then review the transaction and fee in the wallet.
+4. After the selected release time, return with the same wallet to collect principal. The original beneficiary can withdraw the funded reward separately.
+
+Test GNOT has no mainnet value. Faucet access and the shared reward reserve may be limited. The app does not deploy to or submit transactions on mainnet.
+
+## Run locally
+
+Requires Node.js 26.13 or newer and npm. From the repository root:
+
+~~~sh
 npm ci
 npm run build
 npm exec -- vite preview --host 127.0.0.1 --port 4173
-```
+~~~
 
-Open the local address and select **See the recorded exchange**. The walkthrough includes the agreement, changed rights, fee-control proof, principal collection, original reward, and receipt-level costs.
+Open the local preview and visit **/**, **/app**, or any docs route above. The live app still reads public Onyx state and requires Adena for wallet actions. The archived walkthrough is available at **/judge**.
 
-## Implementation
-
-- [`chain/`](chain/README.md) contains the source and exchange realms. The source realm holds deposits and reward credits; the exchange realm checks authorization and settles collection rights.
-- [`server/`](server/application.ts) contains the typed transaction adapter and committed-result checks.
-- [`apps/web/`](apps/web/App.tsx) contains the exchange interface and recorded walkthrough.
-- [Development guide](docs/build/DEVELOPMENT.md) covers local setup, verification, and recovery.
-
-## Evidence and limits
-
-The included Onyx record covers a test settlement, a refused altered-fee call, principal collection, reward withdrawal, and a refused replay. Amounts are shown in mGNOT; 1 mGNOT equals 0.001 GNOT. The example is team-controlled and prefunded. It does not establish independent consent, outside demand, production use, or a positive return. The [verification record](docs/build/VERIFICATION.md) explains the evidence and its limits.
-
-## Release status
-
-No mainnet deployment has occurred. A read-only check on December 17, 2026 confirmed `gnoland-1`; the same testnet deployer’s balance query returned an empty value, so funding is unverified. This checkout has no pinned mainnet toolchain, reviewed mainnet deploy command, or package cost simulations. Keep the deployer key outside the repository. See the [mainnet release procedure](docs/release/MAINNET-DEPLOYMENT.md) and [submission checklist](docs/build/SUBMISSION.md) for the remaining gates.
-
-The initial screening cutoff has passed, and the organizer says no more GNOT support batches will be sent. The final BUIDL deadline is December 18, 2026 at 01:00 UTC. The organizer also says builds that received no GNOT in either batch are not prize-eligible; the owner must check the authenticated account to confirm this build’s status. See the [event record](docs/release/EVENT.md).
-
-## Development
+## Verify
 
 The complete `npm test` suite unconditionally requires Linux with readable `/proc` process metadata (including `/proc/self/stat` and `/proc/self/cmdline`), plus `/bin/sh`, Node 26.13 or newer and installed npm dependencies.
 
-```sh
+~~~sh
+npm ci
 npm test
-```
+npm run build
+~~~
 
-For protocol rules, see the [implementation contract](docs/build/CONTRACT.md). For the example economics and prior art, see [economics](docs/release/ECONOMICS.md), [prior art](docs/release/PRIOR-ART.md), and [protocol limits](LIMITS.md).
+The browser wallet flow has a separate scoped check: `npm run test:e2e:site`. It needs the installed Playwright Chromium browser. The recorded-view checks use `npm run test:e2e:production` with a built preview on port 4173; see the [development guide](docs/build/DEVELOPMENT.md).
+
+## Project layout
+
+- chain/standby/ — Collection rights, exchange consent, and settlement.
+- chain/standby_source/ — Source custody, maturity, and prefunded rewards.
+- apps/web/ — Product site, wallet app, and recorded walkthrough.
+- server/ — Local development adapter and receipt handling.
+- docs/build/ — Engineering notes, judge materials, and verification records.
+
+No mainnet deployment has occurred. See [mainnet deployment readiness](docs/release/MAINNET-DEPLOYMENT.md) for the current release requirements and [the development guide](docs/build/DEVELOPMENT.md) for local workflows.
 
 ## License
 

@@ -107,8 +107,9 @@ test('recording: cited client test, route and retained evidence support the hand
   assert.match(scenario, /rewardPage\.goto\('http:\/\/127\.0\.0\.1:5173\/rewards'\)/);
   assert.match(scenario, /reward-principal[\s\S]*reward-credit[\s\S]*04-alice-independent-client\.png/);
   const entry = read('apps/web/main.tsx');
-  assert.match(entry, /import\.meta\.env\.DEV && !window\.location\.pathname\.startsWith\('\/judge'\)/);
-  assert.match(entry, /else \{\s*root\.render\([\s\S]*<Judge/);
+  assert.match(entry, /import Site from ['"]\.\/Site['"]/);
+  assert.match(entry, /import\.meta\.env\.DEV && \(path === ['"]\/local['"] \|\| path\.startsWith\(['"]\/local\/['"]\)\)/);
+  assert.match(entry, /else \{\s*root\.render\([\s\S]*<Site/);
   const flow = JSON.parse(read('research/final-qa/flow-evidence-onyx.json'));
   const deposit = flow.paid.realm.deposits.find((item: { id: string }) => item.id === flow.main.firstId);
   assert.equal(deposit.id, 'deposit-2');

@@ -1,7 +1,36 @@
 {
-  "description": "Product-first silent explanatory re-edit of the real recovered December 7 Onyx run. A product summary and a labelled team-controlled example precede archived footage and paid-state/receipt captures. Some final clip frames are held. No new execution, spoken narration, timing measurement or chain write.",
+  "description": "Product-first silent edit showing the current wallet interface with a read-only Onyx snapshot, followed by archived December 7 Onyx consent, settlement, payments and receipts. The new screen capture contains no wallet signing or chain write. Some archived clip frames are held.",
   "evidenceSha256": "93149680c9caa7dde58f7817e46a9a9d36e6c276fb91eb7bb60048d03dc109c6",
   "originalFilmSha256": "9d124cfabea54308f8601e07a7adfb14ad4dcdefaa33daf9b467611efccb2552",
+  "walletCaptureSha256": "5bd5a837e5e0c794390be17ebce2e36c0f3ed94d2dc11b1076032ae159846835",
+  "walletCapture": {
+    "route": "/app",
+    "capturedAt": "2026-12-17T16:05:13.723Z",
+    "httpStatus": 200,
+    "chainId": "onyx-1",
+    "height": "1927780",
+    "rewardReserve": "3 mGNOT",
+    "walletConnected": false,
+    "chainWrites": 0,
+    "rpcResponses": [
+      {
+        "method": "GET",
+        "path": "/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/abci_query",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/abci_query",
+        "status": 200
+      }
+    ],
+    "screenshotSha256": "168db587a2c7af19427b1ab5dd075341e263a3602c5a6008674aba442c4b7660"
+  },
   "scenes": [
     {
       "scene": "need",
@@ -22,7 +51,7 @@
       "source": "docs/media/standby-film/bargain.png",
       "sourceSha256": "6870fe4900f9a5c4ce2e6d5257c640ba9cff0b05872b6c0bf6ba2bb5ad101708",
       "startSeconds": 0,
-      "durationSeconds": 12,
+      "durationSeconds": 8,
       "still": true,
       "title": "",
       "caption": "",
@@ -32,16 +61,30 @@
       "heldFinalFrame": false
     },
     {
+      "scene": "wallet-demo",
+      "source": "docs/media/standby-film/wallet-demo.png",
+      "sourceSha256": "168db587a2c7af19427b1ab5dd075341e263a3602c5a6008674aba442c4b7660",
+      "startSeconds": 0,
+      "durationSeconds": 9,
+      "still": true,
+      "title": "Try the testnet with your wallet.",
+      "caption": "Current /app view checked against Onyx at block 1927780.\nNo wallet was connected or transaction sent for this capture.\nThe receipts that follow are from the December 7 archive.",
+      "captionText": "The current /app screen was captured at 2026-12-17T16:05:13.723Z with read-only Onyx state at block 1927780. No wallet was connected and no transaction was sent for this capture. Later receipts are from the archived December 7 run.",
+      "segment": "02-wallet-demo.mp4",
+      "presentation": "current wallet interface beside explanatory text; read-only Onyx snapshot",
+      "heldFinalFrame": false
+    },
+    {
       "scene": "consent",
       "source": "research/final-qa/onyx-interrupted-browser/winning-flow-the-judge-see-9f92d-and-Alice\u2019s-retained-reward/video.webm",
       "sourceSha256": "330543a7842467e435b17b1ee033030016dba5ee28fb6a34b7ea523c59170126",
       "startSeconds": 38,
-      "durationSeconds": 8,
+      "durationSeconds": 7,
       "still": false,
       "title": "Three exact approvals. Separately funded compensation.",
       "caption": "Actual archived consent footage.\nSource principal is not used as compensation.",
       "captionText": "Three exact approvals authorize separately funded compensation. The source principal is not used as compensation.",
-      "segment": "02-consent.mp4",
+      "segment": "03-consent.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": true
     },
@@ -55,7 +98,7 @@
       "title": "Collection rights change. Principal is not paid yet.",
       "caption": "65 earlier; 35 later.\nAlice and Bob take later rights.\nNo early source redemption.",
       "captionText": "The agreement changes collection rights before principal is paid. The source dates remain fixed, and no source is redeemed early.",
-      "segment": "03-exchange.mp4",
+      "segment": "04-exchange.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": true
     },
@@ -69,7 +112,7 @@
       "title": "A changed fee is refused. The accepted terms succeed.",
       "caption": "Same proof batch.\nSame attached payment.\nThe refusal still costs a chain fee.",
       "captionText": "A changed application fee is refused while the accepted terms succeed. Both calls use the same proof batch and attached payment.",
-      "segment": "04-fee.mp4",
+      "segment": "05-fee.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": true
     },
@@ -83,7 +126,7 @@
       "title": "Source maturity comes before collection.",
       "caption": "Elapsed-time cut.\nNo chain-clock acceleration.\nWhole sources fund tagged payouts and rewards.",
       "captionText": "Collection follows actual source maturity. The edit marks the elapsed wait and does not accelerate the chain clock.",
-      "segment": "05-collection.mp4",
+      "segment": "06-collection.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": true
     },
@@ -97,7 +140,7 @@
       "title": "Mara received 65 mGNOT gross principal.",
       "caption": "Native receipt: block 1695975.\nBob retains a tagged 5 reserve.\nAt this recorded point, later 100 is uncollected.",
       "captionText": "Mara receives 65 mGNOT gross principal. Bob retains a tagged 5 mGNOT reserve; the later 100 mGNOT source is uncollected at this recorded point.",
-      "segment": "06-principal.mp4",
+      "segment": "07-principal.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": false
     },
@@ -106,12 +149,12 @@
       "source": "research/final-qa/video-edit/reward-paid.png",
       "sourceSha256": "0866bac7fab7d6f52f287f2d3725e5d583e5aa5d77ea4b03fb92dc4235dc0f56",
       "startSeconds": 0,
-      "durationSeconds": 12,
+      "durationSeconds": 9,
       "still": true,
       "title": "Alice: zero original principal. Her reward still paid.",
       "caption": "A principal holder collected the source first.\nThen Alice withdrew the funded 2 reward through another client.\nBoth clients are team-authored.",
       "captionText": "Alice has no original principal. After a principal holder collects the source, Alice withdraws her original funded reward through another team-authored client.",
-      "segment": "07-reward.mp4",
+      "segment": "08-reward.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": false
     },
@@ -125,7 +168,7 @@
       "title": "The reward committed. The receipt was recovered.",
       "caption": "Block 1695976, index 2.\n2,000 ugnot paid to Alice.\nRead-only reconciliation: no second payment.",
       "captionText": "The reward committed in block 1695976, transaction index 2. Read-only reconciliation recovered the receipt without repeating payment.",
-      "segment": "08-receipt.mp4",
+      "segment": "09-receipt.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": false
     },
@@ -134,20 +177,20 @@
       "source": "research/final-qa/video-edit/reward-paid.png",
       "sourceSha256": "0866bac7fab7d6f52f287f2d3725e5d583e5aa5d77ea4b03fb92dc4235dc0f56",
       "startSeconds": 0,
-      "durationSeconds": 8,
+      "durationSeconds": 7,
       "still": true,
       "title": "STANDBY is a recorded Gno prototype.",
       "caption": "Source custody and exchange logic run in separate realms.\nThis recording establishes no outside demand or independent adoption.\nInspect the snapshots and native receipts.",
       "captionText": "STANDBY is a recorded Gno prototype with separate source-custody and exchange realms. This recording does not establish outside demand or independent adoption.",
-      "segment": "09-close.mp4",
+      "segment": "10-close.mp4",
       "presentation": "archived footage/state beside explanatory text",
       "heldFinalFrame": false
     }
   ],
   "output": "docs/media/standby-judge-film.mp4",
-  "sha256": "9bc366c20eb814a49289a1d3b832811c23ad5bb9178cbf455cc7c7b0f80fdbd9",
+  "sha256": "47eff6dd8538fd22636493daebd2f367e4f2c3af681db48786cd5be81b497cbd",
   "captionsOutput": "docs/media/standby-judge-film.vtt",
-  "captionsSha256": "53f0ec67347515995ca64961ce35b2ad77a9458b69c7b8edd2db1c54f5c07fd2",
+  "captionsSha256": "32fd6c1866f812d259c428ed7cd1fb3a46d2f9a9e696e1c31c10b549aa551f3f",
   "audio": "none; silent explanatory edit",
   "captionFormat": "WebVTT sidecar, one timed cue per scene",
   "metadata": {
