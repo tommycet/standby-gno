@@ -60,6 +60,33 @@ function ReleaseDiagram() {
   </div>;
 }
 
+function FlowDiagram() {
+  return <ol className="flow-steps" aria-label="Deposit lifecycle with an optional exchange">
+    <li>
+      <span className="flow-number">01</span>
+      <div><h3>Create a deposit</h3><p>The source records the amount, the release date and who keeps the original reward.</p></div>
+    </li>
+    <li>
+      <span className="flow-number">02</span>
+      <div><h3>Exchange if needed</h3><p>All three holders approve the same terms. The payer executes with the agreed compensation and application fee.</p></div>
+    </li>
+    <li>
+      <span className="flow-number">03</span>
+      <div><h3>Collect after release</h3><p>Each holder can claim their principal share after its source matures. The original beneficiary withdraws the reward separately.</p></div>
+    </li>
+  </ol>;
+}
+
+function SettlementDiagram() {
+  return <figure className="settlement-diagram" aria-labelledby="settlement-caption">
+    <figcaption className="settlement-source" id="settlement-caption"><span>After the source release date</span><strong>Two separate claims</strong></figcaption>
+    <div className="settlement-branches">
+      <div className="settlement-branch settlement-branch-principal"><span>Principal</span><strong>Current rights holders</strong><small>Each holder collects the amount assigned to their address.</small></div>
+      <div className="settlement-branch settlement-branch-reward"><span>Original reward</span><strong>Original beneficiary</strong><small>Can withdraw the reward credit after principal collection.</small></div>
+    </div>
+  </figure>;
+}
+
 function Home() {
   return <main id="main-content" className="site-main home-page">
     <section className="home-hero">
@@ -80,6 +107,21 @@ function Home() {
         <article><span>02</span><div><h3>Source maturity</h3><p>Keep the original release date attached to the source when ownership rights change.</p></div><a href="/docs/how-it-works#maturity">Details</a></article>
         <article><span>03</span><div><h3>Original rewards</h3><p>Track reward credits separately, so a principal transfer does not redirect the original beneficiary’s reward.</p></div><a href="/docs/how-it-works#rewards">Details</a></article>
       </div>
+    </section>
+
+    <section className="home-explainer" aria-labelledby="explainer-title">
+      <div className="explainer-heading">
+        <p className="site-overline">Why exchange collection rights?</p>
+        <h2 id="explainer-title">The deposit stays in one place. The claim can move.</h2>
+        <div className="explainer-copy"><p>A timed deposit has a fixed release date. Your plans may change before it arrives. STANDBY lets holders who need different collection dates agree on an exchange.</p><p>You receive rights in other deposits, while the other holders receive rights in yours. Each source deposit keeps its release date and original reward beneficiary.</p></div>
+      </div>
+      <p className="flow-caption">The full protocol · exchange shown in <a href="/judge">recorded proof</a></p>
+      <FlowDiagram />
+      <div className="settlement-row">
+        <div className="settlement-copy"><p className="site-overline">Who gets what</p><h3>Changing the holder keeps the original reward intact.</h3><p>Principal is the amount deposited. The right to collect it can be split between holders. The original reward has its own beneficiary, even when that person no longer holds principal rights.</p><p>Both are claimed from the contract. A date passing does not send funds to a wallet automatically.</p><a className="site-underlink" href="/docs/how-it-works#rewards">How collection works <span aria-hidden="true">↗</span></a></div>
+        <SettlementDiagram />
+      </div>
+      <aside className="home-explainer-note"><strong>Try it today</strong><span>The live Onyx app lets you create a deposit and claim eligible principal and rewards. The exchange walkthrough uses recorded testnet receipts. Demo rewards come from a funded test reserve.</span></aside>
     </section>
 
     <section className="home-dark" aria-labelledby="demo-title">
