@@ -18,6 +18,8 @@ The project contains two Gno realms, a typed transaction adapter, and a React ap
 
 The production build displays a read-only walkthrough from retained receipts. It needs Node.js 26.13 or newer and npm.
 
+For a five-minute judge script and concise answers to likely questions, see the [judge kit](docs/build/JUDGE-KIT.md).
+
 ```sh
 npm ci
 npm run build

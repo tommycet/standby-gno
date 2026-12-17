@@ -17,6 +17,7 @@ The film uses mGNOT (1 mGNOT = 0.001 GNOT). It does not imply instant redemption
 
 ## Files and checks
 
+- [Five-minute judge script and Q&A](JUDGE-KIT.md)
 - [Submission film](../media/standby-judge-film.mp4)
 - [Timed captions](../media/standby-judge-film.vtt)
 - [Render procedure and verification](VIDEO-CLARITY.md)
