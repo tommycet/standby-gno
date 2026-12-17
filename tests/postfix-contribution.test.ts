@@ -13,21 +13,21 @@ function openingContribution(source: string) {
   const captions = [...action[1].matchAll(/<span>([^<]*)<\/span>/g)];
   assert.equal(captions.length, 1, 'one plain caption must sit beside the CTA');
   const caption = captions[0][1].replace(/\s+/g, ' ').trim();
-  for (const required of [/two team-authored Gno realms/i, /\bstandby_source\b/, /\bstandby\b/, /native custody/i, /exact three-party settlement/i]) {
-    assert.match(caption, required, 'opening action must name both authored realms and their specific contribution');
+  for (const required of [/two Gno realms/i, /settle exact terms/i, /source dates stay fixed/i]) {
+    assert.match(caption, required, 'opening action must explain the Gno mechanism in product language');
   }
   return caption;
 }
 
-test('opening action identifies both authored Gno realms, native custody and exact three-party settlement', () => {
+test('opening action explains the product and names its Gno implementation', () => {
   openingContribution(readFileSync('apps/web/Judge.tsx', 'utf8'));
 });
 
 test('synthetic only: the placement oracle accepts a complete caption and rejects omissions or a footer-only contribution', () => {
-  const sentence = 'Two team-authored Gno realms, standby_source and standby, compose native custody and exact three-party settlement.';
+  const sentence = 'Two Gno realms settle exact terms while source dates stay fixed.';
   const fixture = (caption: string, footer = '') => '<div className="j-intro-copy"><div className="j-hero-action"><button>See the recorded exchange</button><span>' + caption + '</span></div><footer>' + footer + '</footer></div>';
   assert.equal(openingContribution(fixture(sentence)), sentence);
-  for (const omitted of ['Two team-authored Gno realms', 'standby_source', 'standby,', 'native custody', 'exact three-party settlement']) {
+  for (const omitted of ['Two Gno realms', 'settle exact terms', 'source dates stay fixed']) {
     assert.throws(() => openingContribution(fixture(sentence.replace(omitted, ''))), assert.AssertionError, omitted);
   }
   assert.throws(() => openingContribution(fixture('One real run. Five inspectable checkpoints.', sentence)), assert.AssertionError);

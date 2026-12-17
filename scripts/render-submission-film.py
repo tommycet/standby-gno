@@ -1,7 +1,8 @@
-"""Render a clearer captioned edit of the archived Onyx run; no network or signing.
+"""Render a product-first edit of the archived Onyx run; no network or signing.
 
 Requires FFmpeg/FFprobe and Pillow. Keeps the original 62-second film untouched.
-Cards are explicitly labelled summaries derived from the retained evidence.
+The silent film has a separate timed WebVTT caption track. Cards are labelled
+summaries derived from the retained evidence.
 """
 from pathlib import Path
 import argparse
@@ -14,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/media/standby-film'
 FILM = ROOT / 'docs/media/standby-judge-film.mp4'
+VTT = ROOT / 'docs/media/standby-judge-film.vtt'
 BASE = ROOT / 'research/final-qa'
 FONT_DIR = Path('/usr/share/fonts/truetype/dejavu')
 W, H, FPS = 1920, 1080, 24
@@ -50,15 +52,15 @@ def lines(draw, value, xy, size=34, width=52, color=INK, bold=False, gap=12):
 def canvas(title, description, card=False):
     image = Image.new('RGBA', (W, H), BG)
     draw = ImageDraw.Draw(image)
-    draw.text((64, 30), 'STANDBY  /  CHANGE WHO WAITS', font=font(26, True), fill=ACCENT)
-    draw.text((1100, 34), 'RECORDED ONYX RUN / 7 DEC 2026', font=font(23), fill=MUTED)
+    draw.text((64, 30), 'STANDBY  /  GNO DEPOSIT RIGHTS', font=font(26, True), fill=ACCENT)
+    draw.text((1100, 34), 'ONYX TESTNET ARCHIVE / 7 DEC 2026', font=font(23), fill=MUTED)
     lines(draw, title, (64, 90), size=46, width=67, bold=True)
     if description:
         lines(draw, description, (64, 250), size=33, width=38 if not card else 85)
     draw.line((64, 938, 1856, 938), fill='#c5d4cf', width=2)
-    draw.text((64, 956), 'Edited archive, not live execution. Actual footage and captured states; summary cards are labelled.', font=font(23), fill=INK)
-    draw.text((64, 993), 'All amounts: mGNOT. 1 mGNOT = 0.001 GNOT. Prefunded fixture; gross payouts, not net profit.', font=font(23), fill=INK)
-    draw.text((64, 1030), 'Native chain costs exceed these small payouts. All demo accounts share one local adapter.', font=font(23), fill=INK)
+    draw.text((64, 956), 'READ-ONLY PLAYBACK  ·  TEAM-CONTROLLED FIXTURE  ·  NO LIVE EXECUTION', font=font(23, True), fill=INK)
+    draw.text((64, 993), 'Amounts are mGNOT (1 mGNOT = 0.001 GNOT). Reward funding is prefunded.', font=font(23), fill=INK)
+    draw.text((64, 1030), 'Gross payouts are shown; native chain costs exceed these small fixture amounts.', font=font(23), fill=INK)
     return image
 
 
@@ -75,12 +77,33 @@ def summary_card(title, items):
     return image
 
 
+def vtt_time(seconds):
+    millis = round(seconds * 1000)
+    hours, millis = divmod(millis, 3_600_000)
+    minutes, millis = divmod(millis, 60_000)
+    secs, millis = divmod(millis, 1000)
+    return f'{hours:02d}:{minutes:02d}:{secs:02d}.{millis:03d}'
+
+
+def caption_track(rows):
+    chunks = ['WEBVTT', '']
+    offset = 0
+    for index, row in enumerate(rows, 1):
+        end = offset + row['durationSeconds']
+        chunks.extend([str(index), f'{vtt_time(offset)} --> {vtt_time(end)}', row['captionText'], ''])
+        offset = end
+    return '\n'.join(chunks)
+
+
 def check():
     m = json.loads((OUT / 'manifest.json').read_text())
     assert sha(FILM) == m['sha256'], 'film hash drift'
+    assert sha(VTT) == m['captionsSha256'], 'caption track hash drift'
     assert sha(BASE / 'standby-captioned-demo.mp4') == m['originalFilmSha256'], 'original film changed'
     assert sha(BASE / 'flow-evidence-onyx.json') == m['evidenceSha256'], 'source evidence changed'
     assert len(m['scenes']) == 10
+    vtt = VTT.read_text()
+    assert vtt.startswith('WEBVTT\n\n') and vtt.count('-->') == len(m['scenes']), 'caption cue count or format drift'
     total = sum(s['durationSeconds'] for s in m['scenes'])
     meta = metadata(FILM)
     assert abs(float(meta['format']['duration']) - total) < 0.05
@@ -91,7 +114,8 @@ def check():
         assert row['durationSeconds'] >= 7
     run(['ffmpeg', '-v', 'error', '-i', str(FILM), '-f', 'null', '-'])
     print(json.dumps({'verified': True, 'durationSeconds': total, 'scenes': len(m['scenes']),
-        'file': str(FILM), 'sha256': m['sha256'], 'originalFilmUnchanged': True}))
+        'file': str(FILM), 'sha256': m['sha256'], 'captions': str(VTT),
+        'captionsSha256': m['captionsSha256'], 'originalFilmUnchanged': True}))
 
 
 def render():
@@ -117,11 +141,11 @@ def render():
     earlier = deposit(before, 'firstId')['releaseAt']
     later = deposit(before, 'laterId')['releaseAt']
     assert earlier != later
-    open_card = summary_card('Mara needs an earlier release. The source date stays fixed.', [
-        ('Mara', '100 later; needs 65 earlier', 'Without exchange, the original 100 stays at its original release.'),
-        ('Alice', '40 earlier', 'May accept a longer wait for separately funded compensation.'),
-        ('Bob', '30 earlier', 'May move part of his principal and keep the remainder earlier.')])
-    deal_card = summary_card('One exact agreement changes all three positions.', [
+    open_card = summary_card('Move collection rights between locked Gno deposits.', [
+        ('RIGHTS', 'Holders agree on a transfer', 'Collection rights change after source maturity.'),
+        ('DATES', 'Each source keeps its date', 'The exchange does not redeem a source early.'),
+        ('REWARDS', 'Original beneficiary stays attached', 'Rewards remain tied to their source depositor.')])
+    deal_card = summary_card('A three-party settlement changes the holders.', [
         ('Mara', '65 earlier + 35 later', 'Pays 0.90 to Alice, 0.60 to Bob and a 0.10 application fee.'),
         ('Alice', '40 later + 0.90 compensation', 'Original source reward stays hers; no earlier source release.'),
         ('Bob', '25 later + 5 earlier + 0.60', 'Source dates do not move. Chain costs are additional.')])
@@ -131,14 +155,25 @@ def render():
     scenes = [
         ('need', OUT / 'need.png', 0, 8, True, '', ''),
         ('bargain', OUT / 'bargain.png', 0, 12, True, '', ''),
-        ('consent', ROOT / original['consent']['source'], 38, 8, False, 'Three exact grants. Separately funded compensation.', 'Actual archived consent footage.\nThe source principal is not spent as compensation.'),
-        ('exchange', ROOT / original['exchange']['source'], 46, 8, False, 'The rights moved. Principal is not paid yet.', '65 earlier; 35 later.\nAlice and Bob take later rights.\nNo early source redemption.'),
-        ('fee', ROOT / original['fee-control']['source'], 24, 8, False, 'Change only the fee: refused. Original terms: accepted.', 'Same proof batch.\nSame attached payment.\nRefusal still costs a chain fee.'),
-        ('collection', ROOT / original['collection']['source'], 28, 7, False, 'Actual source maturity, then collection.', 'Elapsed-time cut.\nNo chain-clock acceleration.\nWhole sources fund the tagged payouts and rewards.'),
+        ('consent', ROOT / original['consent']['source'], 38, 8, False, 'Three exact approvals. Separately funded compensation.', 'Actual archived consent footage.\nSource principal is not used as compensation.'),
+        ('exchange', ROOT / original['exchange']['source'], 46, 8, False, 'Collection rights change. Principal is not paid yet.', '65 earlier; 35 later.\nAlice and Bob take later rights.\nNo early source redemption.'),
+        ('fee', ROOT / original['fee-control']['source'], 24, 8, False, 'A changed fee is refused. The accepted terms succeed.', 'Same proof batch.\nSame attached payment.\nThe refusal still costs a chain fee.'),
+        ('collection', ROOT / original['collection']['source'], 28, 7, False, 'Source maturity comes before collection.', 'Elapsed-time cut.\nNo chain-clock acceleration.\nWhole sources fund tagged payouts and rewards.'),
         ('principal', ROOT / original['paid']['source'], 0, 9, True, 'Mara received 65 mGNOT gross principal.', 'Native receipt: block 1695975.\nBob retains a tagged 5 reserve.\nAt this recorded point, later 100 is uncollected.'),
         ('reward', ROOT / original['recovery']['source'], 0, 12, True, 'Alice: zero original principal. Her reward still paid.', 'A principal holder collected the source first.\nThen Alice withdrew the funded 2 reward through another client.\nBoth clients are team-authored.'),
         ('receipt', ROOT / original['receipt']['source'], 0, 10, True, 'The reward committed. The receipt was recovered.', 'Block 1695976, index 2.\n2,000 ugnot paid to Alice.\nRead-only reconciliation: no second payment.'),
-        ('close', ROOT / original['recovery']['source'], 0, 8, True, 'Her principal moved. The original reward stayed hers.', 'Recorded prototype, not market demand.\nAll public source dates have now passed.\nInspect exact snapshots and native receipts.')]
+        ('close', ROOT / original['recovery']['source'], 0, 8, True, 'STANDBY is a recorded Gno prototype.', 'Source custody and exchange logic run in separate realms.\nThis recording establishes no outside demand or independent adoption.\nInspect the snapshots and native receipts.')]
+    caption_text = {
+        'need': 'STANDBY moves collection rights between locked Gno deposits. Each source keeps its release date, and the original reward beneficiary stays attached.',
+        'bargain': 'A recorded team-controlled example shows three holders approving one settlement. Amounts are in mGNOT; native chain fees are additional.',
+        'consent': 'Three exact approvals authorize separately funded compensation. The source principal is not used as compensation.',
+        'exchange': 'The agreement changes collection rights before principal is paid. The source dates remain fixed, and no source is redeemed early.',
+        'fee': 'A changed application fee is refused while the accepted terms succeed. Both calls use the same proof batch and attached payment.',
+        'collection': 'Collection follows actual source maturity. The edit marks the elapsed wait and does not accelerate the chain clock.',
+        'principal': 'Mara receives 65 mGNOT gross principal. Bob retains a tagged 5 mGNOT reserve; the later 100 mGNOT source is uncollected at this recorded point.',
+        'reward': 'Alice has no original principal. After a principal holder collects the source, Alice withdraws her original funded reward through another team-authored client.',
+        'receipt': 'The reward committed in block 1695976, transaction index 2. Read-only reconciliation recovered the receipt without repeating payment.',
+        'close': 'STANDBY is a recorded Gno prototype with separate source-custody and exchange realms. This recording does not establish outside demand or independent adoption.'}
     rows = []
     for index, (name, source, start, duration, still, title, description) in enumerate(scenes):
         dest = OUT / f'{index:02d}-{name}.mp4'
@@ -158,13 +193,17 @@ def render():
         run(args)
         rows.append({'scene': name, 'source': str(source.relative_to(ROOT)), 'sourceSha256': sha(source),
             'startSeconds': start, 'durationSeconds': duration, 'still': still, 'title': title,
-            'caption': description, 'segment': dest.name, 'presentation': 'summary card' if not title else 'archived footage/state beside explanatory text',
+            'caption': description, 'captionText': caption_text[name], 'segment': dest.name, 'presentation': 'summary card' if not title else 'archived footage/state beside explanatory text',
             'heldFinalFrame': not still})
     (OUT / 'concat.txt').write_text(''.join(f"file '{s['segment']}'\n" for s in rows))
     run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(OUT / 'concat.txt'), '-c', 'copy', '-movflags', '+faststart', str(FILM)])
-    manifest = {'description': 'Captioned explanatory re-edit of the real recovered December 7 Onyx run. Two labelled evidence-summary cards; archived footage and paid-state/receipt captures. Some final clip frames are held. No new execution, narration, timing measurement or chain write.',
+    VTT.write_text(caption_track(rows))
+    manifest = {'description': 'Product-first silent explanatory re-edit of the real recovered December 7 Onyx run. A product summary and a labelled team-controlled example precede archived footage and paid-state/receipt captures. Some final clip frames are held. No new execution, spoken narration, timing measurement or chain write.',
         'evidenceSha256': sha(evidence_path), 'originalFilmSha256': old['sha256'], 'scenes': rows,
-        'output': str(FILM.relative_to(ROOT)), 'sha256': sha(FILM), 'metadata': metadata(FILM)}
+        'output': str(FILM.relative_to(ROOT)), 'sha256': sha(FILM),
+        'captionsOutput': str(VTT.relative_to(ROOT)), 'captionsSha256': sha(VTT),
+        'audio': 'none; silent explanatory edit', 'captionFormat': 'WebVTT sidecar, one timed cue per scene',
+        'metadata': metadata(FILM)}
     (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     check()
 

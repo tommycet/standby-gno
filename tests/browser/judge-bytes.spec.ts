@@ -18,7 +18,7 @@ for (const name of ['flow-evidence-onyx.json','verification.json']) {
   await expect(page.locator('.j-proof')).toHaveCount(0);
   bad=false;await page.getByRole('button',{name:'Retry recorded evidence'}).click();
   await expect(ready).toBeVisible();
-  await expect(page.getByTestId('judge-stage')).toContainText('A recorded exchange of waiting time.');
+  await expect(page.getByTestId('judge-stage')).toContainText('One agreement changes collection rights.');
   expect(api).toBe(0);
  });
 }

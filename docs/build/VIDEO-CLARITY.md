@@ -1,30 +1,15 @@
-# Clearer captioned film: local alternate
+# Submission film
 
-Official video requirement: show the working project. No official duration cap, audio requirement, specific host or file-size cap was verified in the December 10 event review. Public hosting stays owner-controlled.
+The 90-second submission film opens with the product: STANDBY moves collection rights between locked Gno deposits while each source keeps its release date and original reward beneficiary. A short, labelled example follows, then the edit shows archived consent, settlement, fee control, maturity, principal payment, reward withdrawal, and receipt recovery.
 
-This alternate keeps the original 62-second film unchanged. It uses larger explanatory text, a symmetric three-holder deal summary and a longer original-reward reveal. It is not a new transaction recording. It uses the actual December 7 recovered run, labelled summary cards and captured paid-state/receipt images; some final clip frames are held. It makes no latency claim. No narration or generated product screen is added.
+The edit is silent. It has no spoken narration or audio track. Timed explanatory captions are supplied as a [WebVTT sidecar](../media/standby-judge-film.vtt); the key labels are also visible in the film. Include both files when submitting or hosting the video.
 
-## Beat sheet
+The footage documents the recovered December 7, 2026 Onyx testnet run. The opening product card and the example terms are summaries derived from the retained snapshots. All demo signers share team control; reward funding is prefunded. Amounts are mGNOT (1 mGNOT = 0.001 GNOT), and native chain costs exceed the small fixture payouts. The film does not claim immediate redemption, positive net return, independent consent, outside demand, or third-party adoption. It makes no fresh chain call or transaction.
 
-| Beat | Seconds | On screen | Source |
-| --- | --- | --- | --- |
-| Need | 8 | Mara's changed date need; original Alice/Bob principal | beforeExchange snapshot |
-| Exact bargain | 12 | All three resulting principal positions, separate compensation and application fee | exchanged snapshot and execute receipt |
-| Consent | 8 | Actual archived consent clip beside large explanation | original consent source/window |
-| Exchange | 8 | Actual archived exchange clip; rights change before payment | original exchange source/window |
-| Refusal/control | 8 | Actual archived proof; same batch/funds, changed fee refused | feeProof and original proof clip |
-| Maturity | 7 | Actual archived collection; real elapsed wait cut | original collection clip |
-| Principal | 9 | Captured paid state; 65 gross, tagged 5, uncollected later 100 at recording | paid snapshot/native receipt |
-| Reward | 12 | Zero original principal; funded 2 reward paid after principal-holder collection | rewarded snapshot and captured paid reward state |
-| Receipt | 10 | Reward native receipt and read-only reconciliation | block 1695976 index 2 capture |
-| Close | 8 | Surviving original right and limits | same actual recorded evidence |
+## Rebuild and verify
 
-Each scene visibly labels the archived testnet date, mGNOT conversion, prefunded/common-control fixture and gross-versus-net limitation. All public source dates have now passed.
+From the project root, run python3 scripts/render-submission-film.py with FFmpeg, FFprobe, and Pillow installed. The renderer checks the source evidence and footage hashes, writes the video and VTT files, and records both output hashes in docs/media/standby-film/manifest.json.
 
-## Reproduce and check
+Run python3 scripts/render-submission-film.py --check-only to verify the source and output hashes, the VTT cue count, the 90-second duration, 1920 by 1080 H.264 video, and complete MP4 decoding. The original 62-second archive at research/final-qa/standby-captioned-demo.mp4 is retained unchanged.
 
-Run `python3 scripts/render-submission-film.py` from the project root with FFmpeg/FFprobe and Pillow. The generator verifies canonical source hashes and writes an input/output manifest. `--check-only` checks duration, dimensions, all input/output hashes, original-film preservation and full decoding. The actual render runs through the `standby-film-clarity-20261210` memdoor command workflow, not a model-authored film claim.
-
-The generator produced a 90-second, ten-scene H.264 1920 by 1080 video-only alternate at `docs/media/standby-judge-film.mp4`. The actual memdoor run `standby-film-clarity-20261210-20261210-201522` completed its command gate. Parent reran `--check-only`: full decoding, duration/dimensions and all manifest hashes passed; original-film hash was unchanged. Full-resolution encoded-frame visual review remains a separate gate.
-
-Acceptance was specified before generation: absent output failed its initial check. The script and this beat sheet do not claim public hosting, fresh execution or a human watch.
+The film and caption file are local submission assets. They are not hosted or attached to an entry by this renderer.

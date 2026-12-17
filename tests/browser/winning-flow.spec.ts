@@ -28,7 +28,7 @@ test('the browser verifies principal and Alice’s retained reward, with fee pro
   for (const address of Object.values(empty.accounts)) expect(BigInt(empty.bankBalances[address])).toBeGreaterThan(scale(340_000_000n));
 
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: 'Change who waits.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Exchange deposit collection rights.' })).toBeVisible();
   await page.screenshot({ path: testInfo.outputPath('01-empty-desktop.png'), fullPage: true });
   if (!resume) {
     await page.getByTestId('setup').click();

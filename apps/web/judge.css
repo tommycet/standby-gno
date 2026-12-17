@@ -207,10 +207,11 @@
   .judge *, .judge *::before, .judge *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
 
-/* Complete priced evidence stays beside the first action. */
-.j-bargain { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--j-line); font-size: 14px; line-height: 1.45; }
+/* The example follows the product explanation in the recorded walkthrough. */
+.j-bargain { margin-top: 8px; padding: 18px 20px; border: 1px solid var(--j-line); background: #fff; font-size: 14px; line-height: 1.5; }
 .j-bargain p + p { margin-top: 4px; }
 .j-bargain strong { display: inline-block; min-width: 43px; }
+.j-bargain .j-kicker { margin-bottom: 12px; }
 .j-bargain-time { color: var(--j-muted); font-size: 12px; }
 .j-cost-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; }
 .j-cash-costs { scroll-margin-top: 24px; }
@@ -233,7 +234,7 @@
   .j-boundary strong { font-size: 13px; }
   .j-boundary p { margin-top: 5px !important; }
   .j-boundary summary { padding-top: 6px; min-height: 36px; }
-  .j-bargain { margin-top: 12px; padding-top: 10px; font-size: 13px; line-height: 1.4; }
+  .j-bargain { margin-top: 8px; padding: 16px; font-size: 13px; line-height: 1.45; }
   .j-bargain p + p { margin-top: 3px; }
   .j-bargain-time { font-size: 12px; }
   .j-hero-action { margin-top: 12px; gap: 5px; }
@@ -254,4 +255,34 @@
  .j-cost > .j-net { font-size: 52px; }
  .j-payoff > p { margin-top: 12px; }
  .j-fee-comparison { gap: 12px; }
+}
+
+/* Let the opening read as one agreement beside one release timeline. */
+.j-rails {
+  padding: 4px 0 4px 25px;
+  border: 0;
+  border-left: 2px solid #c3d1bf;
+  border-radius: 0;
+  background: transparent;
+}
+.j-rails figcaption h2 { font-size: clamp(28px,2.8vw,36px); }
+.j-rail { margin-top: 23px; }
+.j-rail-holders { gap: 10px 20px; }
+.j-rail-holders b { font-size: 25px; }
+.j-reward-symbol { display: none; }
+.j-intro:has(.j-return) { grid-template-columns: minmax(0,1fr); max-width: 900px; }
+.j-intro:has(.j-return) .j-rails { display: none; }
+.j-route button[aria-current=step] { background: transparent; }
+.j-route button[aria-current=step] > span { color: var(--j-green); font-weight: 700; }
+.j-deal article, .j-deal article:first-child { border-left: 0; padding: 22px 20px; }
+.j-deal article:first-child { padding-left: 0; }
+.j-position b { font-size: 34px; }
+.j-receipt { padding: 0; background: transparent; }
+.j-receipt summary { font-weight: 550; }
+
+@media(max-width:700px) {
+  .j-rails { padding: 0 0 0 17px; }
+  .j-rails figcaption h2 { font-size: 30px; }
+  .j-rail { margin-top: 20px; }
+  .j-deal article, .j-deal article:first-child { padding: 20px 0; }
 }

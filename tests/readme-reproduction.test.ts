@@ -6,13 +6,14 @@ import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import test from 'node:test';
 
-// Run the README itself. All external recipe commands are explicit logging
+// Run the development guide linked by the README. All external recipe commands are explicit logging
 // fixtures; filesystem effects are confined to disposable synthetic directories.
 // npm/node never install, launch a service, contact a network or sign anything.
 // Keep every fixture, including failed cases, for inspection.
 const root = resolve(import.meta.dirname, '..');
 const readme = readFileSync(join(root, 'README.md'), 'utf8');
-const blocks = [...readme.matchAll(/^([~\x60]{3,})sh\n([\s\S]*?)^\1\s*$/gm)].map(match => match[2]);
+const development = readFileSync(join(root, 'docs/build/DEVELOPMENT.md'), 'utf8');
+const blocks = [...development.matchAll(/^([~\x60]{3,})sh\n([\s\S]*?)^\1\s*$/gm)].map(match => match[2]);
 function blockContaining(marker: string) {
   const found = blocks.filter(block => block.includes(marker));
   assert.equal(found.length, 1, 'one exact fenced shell block must contain ' + marker);
@@ -27,6 +28,7 @@ mkdirSync(artifactParent, { recursive: true });
 const artifacts = mkdtempSync(join(artifactParent, 'readme-offline-'));
 const sha = (bytes: string | Buffer) => createHash('sha256').update(bytes).digest('hex');
 writeFileSync(join(artifacts, 'README.md'), readme);
+writeFileSync(join(artifacts, 'DEVELOPMENT.md'), development);
 console.log('OFFLINE README FIXTURES (retained): ' + artifacts);
 
 type Entry = { tool: string; cwd: string; args: string[] };
@@ -94,7 +96,7 @@ function exercise(recipe: keyof typeof recipes, mode: string) {
     writeFileSync(join(bin, name), '#!' + process.execPath + '\n' + readFileSync(driver, 'utf8'), { mode: 0o755 });
   }
   // The test builtin is wrapped only to model unavailable /proc or ownership.
-  // The extracted README text is never rewritten or replaced by a proposal.
+  // The extracted guide text is never rewritten or replaced by a proposal.
   const wrapper = [
     'test() {',
     '  if [ "$1" = -r ]; then',
@@ -122,7 +124,7 @@ function exercise(recipe: keyof typeof recipes, mode: string) {
   const calls: Entry[] = existsSync(callsPath) ? readFileSync(callsPath, 'utf8').trim().split('\n').filter(Boolean).map(line => JSON.parse(line)) : [];
   const record = {
     fixture: 'logging-only offline tools; no real npm/node/native/network/signing', recipe, mode,
-    snippetSha256: sha(recipes[recipe]), readmeSha256: sha(readme),
+    snippetSha256: sha(recipes[recipe]), readmeSha256: sha(readme), developmentSha256: sha(development),
     exitCode: result.status, error: result.error?.message, signal: result.signal,
     stdoutSha256: sha(result.stdout || ''), stderrSha256: sha(result.stderr || ''), calls,
     callerSentinelBefore: sentinelBefore, callerSentinelAfter: sha(readFileSync(sentinel)),
@@ -202,26 +204,27 @@ test('exact live-local block permits readable Linux and preserves install/test/s
 });
 
 test('production scope has an explicit two-terminal strict-port preview prerequisite', () => {
-  const verify = readme.split('## Verify it\n')[1]!.split('## What is implemented')[0]!;
+  const verify = development.split('## Verify it\n')[1]!;
   const first = [...verify.matchAll(/^([~\x60]{3,})sh\n([\s\S]*?)^\1\s*$/gm)][0]![2]!;
   assert.doesNotMatch(first, /^\s*npm run test:e2e:production\s*(?:#.*)?$/m, 'initial checklist must not invoke tests before a preview exists');
   const production = blockContaining('# Terminal A');
   const [terminalA, terminalB] = production.split('# Terminal B');
   assert.match(terminalA!, /npm run build[\s\S]*vite preview[^\n]*--port 4173[^\n]*--strictPort/);
   assert.match(terminalB!, /npm run test:e2e:production/);
-  assert.match(readme, /two-terminal production instructions/);
+  assert.match(development, /two-terminal production instructions/);
 });
 
-test('README separates read-only receipt evidence, held-writer resolution and the historical signed public replay', () => {
-  assert.match(readme, /\[[^\]]+\]\(docs\/release\/APPLICATION-RECOVERY\.md\)/);
-  assert.match(readme, /does not clear[^.\n]*writer hold/);
-  assert.match(readme, /independent[^.\n]*exit/i);
-  assert.match(readme, /exact[^.\n]*outcome/i);
-  assert.match(readme, /restart[^.\n]*in-memory hold/i);
-  assert.match(readme, /historical fixture-specific/i);
-  assert.match(readme, /new signed refused reward replay/i);
-  assert.match(readme, /explicit public authorization/i);
-  assert.match(readme, /resolved writer hold/i);
+test('README links the tested guide, which separates receipt evidence, held-writer resolution and the historical signed public replay', () => {
+  assert.match(readme, /\[[^\]]+\]\(docs\/build\/DEVELOPMENT\.md\)/);
+  assert.match(development, /\[[^\]]+\]\(\.\.\/release\/APPLICATION-RECOVERY\.md\)/);
+  assert.match(development, /does not clear[^.\n]*writer hold/);
+  assert.match(development, /independent[^.\n]*exit/i);
+  assert.match(development, /exact[^.\n]*outcome/i);
+  assert.match(development, /restart[^.\n]*in-memory hold/i);
+  assert.match(development, /historical fixture-specific/i);
+  assert.match(development, /new signed refused reward replay/i);
+  assert.match(development, /explicit public authorization/i);
+  assert.match(development, /resolved writer hold/i);
 });
 
 test('owner step six names the persistent post-reward accounting disclosure and preserves core-flow-first boundaries', () => {

@@ -1,27 +1,33 @@
 # STANDBY demonstration
 
-The owner will shoot the final video. This document retains historical execution provenance; it does not authorize new media generation. Use the [owner recording handoff](../release/OWNER-RECORDING.md) for the current manual walkthrough. Existing films remain unchanged reference archives.
+The submission film is a 90-second, silent edit with timed WebVTT captions. It starts with the product, then shows a labelled example and archived Onyx testnet footage of consent, settlement, fee control, maturity, principal collection, reward withdrawal, and receipt recovery. It is a re-edit of the recovered December 7, 2026 run, not a new live take.
 
-The outcome to prove: Mara receives 65 earlier without changing the source’s release dates; Alice then collects her original funded reward even though her principal moved. Keep local/testnet identity visible throughout. The full local narrative uses GNOT. The public Onyx functional demonstration uses mGNOT everywhere (1 mGNOT = 1000 ugnot); its native gas/storage fees may exceed the gross payout, and no net wallet gain is claimed.
+STANDBY reallocates collection rights through exact holder approvals. Each source keeps its release date, and a funded reward remains with its original depositor. The recorded accounts and fixtures are team-controlled; amounts are small and prefunded. Native chain costs exceed the example payouts, so the film makes no profit claim.
 
-1. **The changed need.** Show Mara100 later, Alice40 earlier and Bob30 earlier. Explain the requested65 and separately funded1.60. The original source dates are fixed.
-2. **The complete agreement.** Show exact batch ID, source deposit IDs, expiry and0.90/0.60/0.10 payments. Authorize all three named test accounts. Execute once. Show65/35, Alice40 later and Bob25 later+5 earlier. The rights changed; no principal is received yet.
-3. **Exact consent under challenge.** Expand the separate funded proof batch. Authorize it. Both execution requests attach1.60; only the accepted fee argument changes from0.100000 to0.100001 GNOT locally. On the scaled public example,100→101 ugnot means0.100000→0.101000 mGNOT; the attached payment remains1.60 mGNOT. Inspect its refused committed result, unchanged realm/source/grants and chain-fee-only wallet delta. Show the successful original-fee control on that exact same batch. Download the evidence.
-4. **Real maturity and payment.** Wait for actual committed chain time. Collect the main early sources. Inspect the73.5 total source payout:70 principal+3.5 prefunded rewards. Show65 to Mara,5 principal reserved for Bob and3.5 reward credits. The main later100 remains uncollected and backed in the source. Inspect the native receipt, not only the headline.
-5. **The memorable reveal.** Open `/rewards` in a fresh browser context. Alice’s original deposit shows principal0, funded reward2. Withdraw it. Show the native2 transfer, credit0 and rewardPaid2; a second withdrawal refuses. No new marketplace grant is requested.
+## What the recording shows
 
-Record honest chain time. If editing the wait out of a video, visibly label the elapsed wait; never accelerate the chain clock or imply instant redemption. A short edited explanation can target180seconds, but the official source did not establish a three-minute limit. Automated recordings are execution evidence, not a narrated submission video. The reward client has its own recorded browser context and post-payment screenshot. The first public browser run stopped on a denomination-label test assertion after the exchange committed; its trace and snapshots are preserved. The resumed run continues those exact positions without replaying setup or settlement. Alice’s payment then committed before an RPC receipt-read failure; its exact block/hash was recovered read-only, and the final clean browser recovery check passed without repeating either payout. Label any final edit as recovered public execution; retain the original interrupted recordings. Present that provenance honestly rather than claiming one uninterrupted public take.
+1. **Product and terms.** A later-dated deposit exchanges collection rights for earlier-dated principal. The labelled example shows the agreed principal split, separately funded compensation, and application fee.
+2. **Consent and settlement.** Holders authorize the exact agreement. The exchange changes collection rights without redeeming a source or changing its release date.
+3. **Fee control.** An altered application fee is refused; the accepted fee succeeds on the same proof batch. Both calls attach the same payment, and the refusal still incurs a chain fee.
+4. **Maturity and principal.** Collection occurs after the recorded source maturity. The receipt distinguishes principal, prefunded rewards, and the tagged reserve. The later source remains uncollected at the snapshot shown.
+5. **Original reward.** A principal holder collects the source first. The original reward depositor then withdraws the funded reward through the second team-authored client, despite having no remaining principal.
+6. **Receipt recovery.** The recorded reward payment is reconciled from its native receipt without sending a second payment.
 
-The reason for Gno in this exhibit is one authoritative public program enforcing both clients’ rights and actual native custody. Both clients are authored here; do not present the second as independent third-party adoption. No confirmed judge identities, prize probability, validated customer demand or issuer partnership are implied.
+The film uses mGNOT (1 mGNOT = 0.001 GNOT). It does not imply instant redemption, independent consent, outside demand, third-party adoption, or positive net returns. Its archived chain dates have passed; the public execution cannot be replayed. The separate `/judge` view is read-only and displays retained receipts without a wallet or signer.
 
-Sources: [official event](https://dorahacks.io/hackathon/gnome-tavern/detail), [dated requirements](../release/EVENT.md), [implemented contract](CONTRACT.md), [verification](VERIFICATION.md).
+## Files and checks
 
-## Clearer alternate and recorded browser path
+- [Submission film](../media/standby-judge-film.mp4)
+- [Timed captions](../media/standby-judge-film.vtt)
+- [Render procedure and verification](VIDEO-CLARITY.md)
+- [Execution verification](VERIFICATION.md)
+- [Product contract](CONTRACT.md)
+- [Read-only browser walkthrough and evidence boundary](../release/JUDGE.md) — `/judge` in development; the production build opens this view by default.
 
-A separate [90-second explanatory edit](../media/standby-judge-film.mp4) now uses larger symmetric deal summaries and a longer original-reward reveal. It preserves the original film and records exact input/output hashes. It is still an edited recovered archive, not a new live take. [Generation and checks](VIDEO-CLARITY.md).
+To regenerate the film, install FFmpeg, FFprobe, and Pillow, then run `python3 scripts/render-submission-film.py` from the repository root. Run `python3 scripts/render-submission-film.py --check-only` to verify source hashes, output hashes, caption cues, duration, video format, and full decoding. The original 62-second archive remains at `research/final-qa/standby-captioned-demo.mp4`.
 
-The production browser build also provides a manual read-only recorded walkthrough without a local chain or signer. In development it is at `/judge`; production defaults to that view on every route. [Mode and evidence boundary](../release/JUDGE.md).
+The video and caption files are local submission assets. They still need public hosting and attachment to the BUIDL entry.
 
-## Prepared film
+## Earlier archive
 
-[Captioned public-run edit](../../research/final-qa/standby-captioned-demo.mp4): 62seconds,1920×1080,H.264,video-only. Actual consent,exchange,fee-control,collection and reward footage is joined to captured paid-state and receipt images. Source windows, hashes and captions are in the [edit manifest](../../research/final-qa/video-edit/edit-manifest.json). The [reproduction script](../../research/final-qa/video-edit/render.py) needs FFmpeg/FFprobe and Python Pillow; run it from any directory. The edit explicitly labels the recovered public run, real wait cuts, small gross fixture amounts and receipt recovery without a second payment. Public hosting is a separate submission step.
+[Earlier 62-second public-run archive](../../research/final-qa/standby-captioned-demo.mp4): video-only, 1920×1080 H.264. It records actual consent, exchange, fee-control, collection and reward footage with captured paid-state and receipt images. It is retained as historical evidence; the current submission film and captions are listed above.

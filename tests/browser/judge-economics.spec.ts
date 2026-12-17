@@ -14,7 +14,7 @@ test.use({ baseURL: process.env.JUDGE_BASE_URL ?? 'http://127.0.0.1:4190', video
 test('accepted overview uses the supported recorded heading', async ({ page }) => {
   await page.goto('/judge');
   await expect(page.getByTestId('judge-ready')).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'A recorded exchange of waiting time.', exact: true })).toBeVisible({ timeout: 2000 });
+  await expect(page.getByRole('heading', { name: 'One agreement changes collection rights.', exact: true })).toBeVisible({ timeout: 2000 });
 });
 
 for (const [width, height] of [[320,800], [390,844], [768,1024], [1440,1000]]) {
@@ -56,6 +56,7 @@ for (const [width,height] of [[320,800],[390,844]]) {
     await page.goto('/judge');
     await expect(page.getByTestId('judge-ready')).toBeVisible();
     const bargain=page.getByTestId('priced-bargain');
+    await page.getByRole('button',{name:'See the recorded exchange',exact:true}).click();
     await expect(bargain).toBeVisible();
     await expect(bargain).toContainText('65 earlier + 35 later');
     await expect(bargain).toContainText('40 later + 0.9 compensation');
@@ -64,10 +65,8 @@ for (const [width,height] of [[320,800],[390,844]]) {
     await expect(bargain).toContainText('57-minute');
     await expect(bargain).toContainText('extra native chain costs');
     const box=await bargain.boundingBox();
-    const action=await page.getByRole('button',{name:'See the recorded exchange',exact:true}).boundingBox();
     expect(box!.y).toBeGreaterThanOrEqual(0);
     expect(box!.y+box!.height).toBeLessThanOrEqual(height);
-    expect(action!.y+action!.height).toBeLessThanOrEqual(height);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   });
 }
@@ -81,11 +80,13 @@ test('payout totals put native cost and net change beside gross before receipts'
     const receipt=await page.locator('.j-stage .j-receipt').boundingBox();
     expect(cost!.y+cost!.height).toBeLessThan(receipt!.y);
   }
-  await expect(page.locator('.j-payoff')).toContainText('requires prior source collection by a principal holder');
+ await page.getByRole('button',{name:'Principal paid',exact:false}).last().click();
+ await expect(page.getByTestId('main-execution-delta')).toContainText('receipt cash delta is -354.1 mGNOT');
+ await expect(page.getByTestId('main-execution-delta')).toContainText('after attached funding and native fees');
 });
 test('fee comparison exposes actual unchanged rights source and grants',async({page})=>{
  await page.goto('/judge'); await expect(page.getByTestId('judge-ready')).toBeVisible();
- await page.getByRole('button',{name:'Exact consent',exact:false}).last().click();
+ await page.getByRole('button',{name:'Fee control',exact:false}).last().click();
  const proof=page.getByTestId('fee-comparison');
  const fees=recorded.challenged.feeProof;
  await expect(proof).toContainText('Accepted application fee'); await expect(proof).toContainText(`${milli(fees.acceptedFee)} mGNOT (${fees.acceptedFee} ugnot)`);

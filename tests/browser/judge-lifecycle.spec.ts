@@ -36,6 +36,7 @@ for (const [width, height] of [[1440, 1000], [320, 800], [390, 844]]) {
     await page.goto('/judge');
     await expect(page.getByTestId('judge-ready')).toBeVisible();
     const cta = page.getByRole('button', { name: 'See the recorded exchange', exact: true });
+    await cta.click();
     const bargain = page.getByTestId('priced-bargain');
     const link = page.getByRole('link', { name: 'Recorded cash costs', exact: true });
     await expect(link, 'The priced bargain needs a real recorded cash-cost explanation link').toBeVisible();
@@ -48,14 +49,14 @@ for (const [width, height] of [[1440, 1000], [320, 800], [390, 844]]) {
     const summary = disclosure.locator(':scope > summary');
     await expect(summary, 'The below-walkthrough ledger needs a semantic disclosure control').toHaveCount(1);
     await expect(disclosure).not.toHaveAttribute('open', '');
-    const bounds = await Promise.all([cta, bargain, page.locator('.j-boundary'), link].map(async locator => {
+    const bounds = await Promise.all([bargain, link].map(async locator => {
       const box = await locator.boundingBox(); expect(box).not.toBeNull();
       expect(box!.x).toBeGreaterThanOrEqual(0); expect(box!.x + box!.width).toBeLessThanOrEqual(width);
       expect(box!.y).toBeGreaterThanOrEqual(0); expect(box!.y + box!.height).toBeLessThanOrEqual(height);
       return box!;
     }));
     await page.screenshot({ path: info.outputPath('costs-closed-' + width + '.png'), fullPage: true });
-    await cta.focus(); await page.keyboard.press('Tab'); await expect(link).toBeFocused();
+    await link.focus(); await expect(link).toBeFocused();
     await page.keyboard.press('Enter');
     await expect(disclosure).toHaveAttribute('open', '');
     await expect(summary).toBeFocused();
@@ -85,7 +86,7 @@ for (const [width, height] of [[1440, 1000], [320, 800], [390, 844]]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.screenshot({ path: info.outputPath('costs-open-' + width + '.png'), fullPage: true });
     const disclosureBounds = await disclosure.boundingBox();
-    await info.attach('cost-bounds.json', { body: JSON.stringify({ width, height, cta: bounds[0], bargain: bounds[1], boundary: bounds[2], link: bounds[3], ledgerBounds, disclosureBounds }, null, 2), contentType: 'application/json' });
+    await info.attach('cost-bounds.json', { body: JSON.stringify({ width, height, bargain: bounds[0], link: bounds[1], ledgerBounds, disclosureBounds }, null, 2), contentType: 'application/json' });
     const mara = page.getByTestId('cash-ledger-mara');
     await mara.screenshot({ path: info.outputPath('ledger-mara-' + width + '.png') });
     const pairs = await mara.locator('dl > div').evaluateAll(elements => elements.map(element => {

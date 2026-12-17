@@ -20,7 +20,7 @@ test('release prose records approved MIT application licensing and verified publ
   assert.match(attribution, /not a legal clearance/);
   assert.match(attribution, /GNO-LICENSE-NOTICE\.txt/);
   assert.match(attribution, /THIRD-PARTY-LICENSES\.txt/);
-  assert.match(briefing, /upstream Gno\/dependency terms and notices/);
-  assert.match(briefing, /Owner-shot final video/);
+  assert.match(briefing, /upstream Gno and dependency terms and notices/i);
+  assert.match(briefing, /local 90-second film and timed captions are ready/);
   assert.match(briefing, /actual entry confirmation/);
 });

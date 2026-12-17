@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+STANDBY moves collection rights between locked Gno deposits. Each source keeps its release date, and the original reward beneficiary stays attached.
+
+2
+00:00:08.000 --> 00:00:20.000
+A recorded team-controlled example shows three holders approving one settlement. Amounts are in mGNOT; native chain fees are additional.
+
+3
+00:00:20.000 --> 00:00:28.000
+Three exact approvals authorize separately funded compensation. The source principal is not used as compensation.
+
+4
+00:00:28.000 --> 00:00:36.000
+The agreement changes collection rights before principal is paid. The source dates remain fixed, and no source is redeemed early.
+
+5
+00:00:36.000 --> 00:00:44.000
+A changed application fee is refused while the accepted terms succeed. Both calls use the same proof batch and attached payment.
+
+6
+00:00:44.000 --> 00:00:51.000
+Collection follows actual source maturity. The edit marks the elapsed wait and does not accelerate the chain clock.
+
+7
+00:00:51.000 --> 00:01:00.000
+Mara receives 65 mGNOT gross principal. Bob retains a tagged 5 mGNOT reserve; the later 100 mGNOT source is uncollected at this recorded point.
+
+8
+00:01:00.000 --> 00:01:12.000
+Alice has no original principal. After a principal holder collects the source, Alice withdraws her original funded reward through another team-authored client.
+
+9
+00:01:12.000 --> 00:01:22.000
+The reward committed in block 1695976, transaction index 2. Read-only reconciliation recovered the receipt without repeating payment.
+
+10
+00:01:22.000 --> 00:01:30.000
+STANDBY is a recorded Gno prototype with separate source-custody and exchange realms. This recording does not establish outside demand or independent adoption.

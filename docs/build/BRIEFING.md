@@ -2,11 +2,13 @@
 
 ## One sentence
 
-Change who waits without changing the source's release dates or the original reward owner.
+STANDBY lets deposit holders reassign principal collection rights through exact multi-holder consent while keeping source maturity and funded reward ownership unchanged.
+
+The application uses the owner-approved MIT license. Source publication was approved, and the public repository was verified from a signed-out clone.
 
 ## Speakable example
 
-Mara committed 100 for later, then needed 65 at an earlier release. Alice and Bob agreed to wait longer for separately funded compensation. One Gno transaction exchanged their exact principal rights. At the unchanged early release, Mara received 65. Alice had sold all principal in her original deposit, but another client could still discover and pay her original funded 2 reward.
+The recorded example has one holder exchange part of a later-dated deposit for earlier collection rights. Two holders approve the exact terms and receive separately funded compensation. One Gno transaction records the new rights without changing any source date. After maturity, principal is collected; a funded reward remains claimable by its original depositor even if collection rights moved.
 
 The complete local example uses GNOT. Public Onyx execution uses mGNOT: 1 mGNOT = 0.001 GNOT. Public chain costs exceed these deliberately small gross payouts. This is execution proof, not profitable economics.
 
@@ -42,8 +44,8 @@ Does it support an arbitrary issuer, BUBBLE or market yield? No. This is an auth
 
 Can the public run restart? No. It is completed archived execution; current source dates have passed. Reproduce new writes only in a fresh local deployment. The read-only walkthrough does not sign anything.
 
-What remains before submission? STANDBY's application source and documentation have an owner-approved MIT [LICENSE](../../LICENSE), and clean-source publication was approved on December 12, 2026. The public repository was verified from a signed-out clone; separate upstream Gno/dependency terms and notices still apply. The owner-shot final video, reviewer-accessible video link, authenticated eligibility/team/contact answers and actual entry confirmation remain outstanding. Mainnet deployment is conditionally authorized after the same testnet deployer receives GNOT on `gnoland-1`; its current funding condition is unmet. [Publication record](../release/PUBLICATION.md) · [Attribution and upstream notices](../release/ATTRIBUTION.md) · [Recording handoff](../release/OWNER-RECORDING.md).
+What remains before submission? Upstream Gno and dependency terms and notices still apply. The local 90-second film and timed captions are ready; they still need public hosting and attachment. Mainnet funding, a reviewed mainnet path, and exact package simulations are also outstanding. The owner must complete authenticated eligibility/team/contact fields and retain the actual entry confirmation.
 
-## AI disclosure
-
+## Team and project history
+The owner provides team identity, eligibility, contact and project-history answers directly in the entry.
 Codex and Hermes-assisted workflows researched, implemented, tested and reviewed the project. Separate agent reviews are simulated perspectives, not actual judges or a third-party security audit. The owner chose direction and retains all personal attestations and publication decisions.

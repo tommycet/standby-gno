@@ -11,7 +11,7 @@ for (const [width, height] of [[390, 844], [320, 800], [768, 1024], [1440, 1000]
     await page.goto('/judge');
     await expect(page.getByTestId('judge-ready')).toBeVisible({ timeout: 3000 });
     const contribution = page.locator('.j-hero-action > span');
-    await expect(contribution).toContainText('Two team-authored Gno realms, standby_source and standby, compose native custody and exact three-party settlement.');
+    await expect(contribution).toContainText('Two Gno realms settle exact terms while source dates stay fixed.');
     await expect(contribution).toBeVisible();
     if (width === 1440) await expect(contribution).toBeInViewport({ ratio: 1 });
     const action = page.getByRole('button', { name: 'See the recorded exchange', exact: true });
@@ -33,7 +33,7 @@ for (const [width, height] of [[390, 844], [320, 800], [768, 1024], [1440, 1000]
     await page.keyboard.press('Enter');
     await expect(page.locator('#judge-main')).toBeFocused();
     expect(await page.getByRole('link', { name: 'Skip to walkthrough' }).evaluate(element => element.getBoundingClientRect().bottom <= 0)).toBe(true);
-    for (const label of ['The bargain', 'Rights exchanged', 'Exact consent', 'Principal paid', 'Original reward']) {
+    for (const label of ['Agreement', 'Rights changed', 'Fee control', 'Principal paid', 'Original reward']) {
       await page.getByRole('button', { name: label, exact: false }).last().click();
       await expect(page.getByTestId('judge-stage')).toBeVisible();
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -52,7 +52,7 @@ for (const [width, height] of [[320, 800], [390, 844]]) {
     await page.setViewportSize({ width, height });
     await page.goto('/judge');
     await expect(page.getByTestId('judge-ready')).toBeVisible();
-    await page.getByRole('button', { name: 'Exact consent', exact: false }).last().click();
+    await page.getByRole('button', { name: 'Fee control', exact: false }).last().click();
     const previous = page.getByRole('button', { name: 'Previous checkpoint', exact: true });
     const next = page.getByRole('button', { name: 'Next: principal paid', exact: false });
     const previousBox = await previous.boundingBox();

@@ -50,3 +50,53 @@
   .reward-metrics span { font-size: 12px; }
   .source-grid dt,.source-grid dd,.unit-note { font-size: 12px; }
 }
+
+/* Live exchange: let the allocation and next available action carry the page. */
+.workspace { grid-template-columns: 190px minmax(0, 1fr) 350px; min-height: 0; }
+.context-rail { padding: 36px 22px 24px; background: #f1f3ed; }
+.context-rail h1 { margin-top: 16px; }
+.steps { margin: 30px 0 24px; gap: 0; border-top: 1px solid var(--line); }
+.steps li { min-height: 44px; align-items: center; gap: 9px; border-bottom: 1px solid var(--line); }
+.steps li span { min-width: 22px; padding-top: 0; }
+.steps li.current span { margin-left: 0; padding: 2px 4px; }
+.rail-bottom { display: none; }
+.main-work { padding: 36px 34px 28px; }
+.outcome { padding: 28px 0 22px; }
+.outcome-explanation { margin-top: 14px; }
+.ledger { margin-top: 24px; }
+.ledger-head > span:not(:first-child), .ledger-value { border-left: 0; }
+.ledger-head > span:not(:first-child), .ledger-value { padding-left: 12px; }
+.ledger-value { padding-right: 8px; }
+.ledger-value.highlight { background: transparent; box-shadow: inset 3px 0 #6e9b7a; }
+.ledger-row { min-height: 84px; }
+.ledger-person span { font-size: 11px; }
+.ledger-person code { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.review-sheet { background: #f8f9f5; padding: 36px 24px 26px; }
+.review-sheet h2 { margin-top: 16px; }
+.authorization { gap: 9px; }
+.authorization code { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.authorization-actions { width: 122px; }
+.authorize-button { max-width: none; }
+.reward-teaser { margin-top: 24px; padding-top: 20px; }
+.reward-deposit { box-shadow: none; }
+.source-panel summary, .proof-panel summary { padding-top: 18px; padding-bottom: 18px; }
+.receipt-section { margin: 34px 0; }
+.receipt summary { gap: 14px; }
+
+@media (max-width: 1179px) {
+  .workspace { grid-template-columns: 190px minmax(0, 1fr); }
+  .main-work { padding: 32px 28px; }
+  .review-sheet { padding: 24px 28px; }
+}
+@media (max-width: 767px) {
+  .workspace { display: flex; flex-direction: column; }
+  .context-rail { padding: 22px 18px 10px; }
+  .steps, .rail-bottom { display: none; }
+  .main-work { padding: 20px 18px 26px; }
+  .outcome { padding: 22px 0 20px; }
+  .ledger-row { min-height: 78px; }
+  .ledger-person code { font-size: 9px; }
+  .review-sheet { padding: 24px 18px 28px; }
+  .authorization-actions { width: 122px; }
+  .reward-teaser { margin-top: 20px; }
+}
